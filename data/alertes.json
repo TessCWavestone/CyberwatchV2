@@ -1,6 +1,46 @@
 {
- "mise_a_jour": "2026-11-25T17:22+00:00",
+ "mise_a_jour": "2026-11-30T22:13+00:00",
  "alertes": [
+  {
+   "id": "k85feb7d48ce",
+   "type": "proposition",
+   "texte": "",
+   "inconnu": false,
+   "zone": "Grèce",
+   "detecte_le": "2026-11-09",
+   "maj_le": "2026-11-09",
+   "date": "2026-11-09",
+   "fin": "2026-12-07",
+   "version": "2026-11-09-1000",
+   "version_maj": "2026-11-09-1000",
+   "articles": [
+    {
+     "id": "9e2d3c0dd564",
+     "titre": "Νομοθεσία 09.11.2026 Σε διαβούλευση το νομοσχέδιο για τη χρήση Τεχνητής Νοημοσύνης στην αγορά εργασίας Ενίσχυση της διαφάνειας στην αλγοριθμική διαχείριση της εργασίας και επιβολή ανθρώπινης εποπτείας στη λήψη σημαντικών αποφάσεων",
+     "langue": "el",
+     "trad": {
+      "en": {
+       "titre": "Legislation 09.11.2026 In consultation with the Law on the Use of Artificial Intelligence in the Labour Market Strengthening transparency in algorithmic labour management and imposing human supervision in making important decisions"
+      },
+      "fr": {
+       "titre": "Législation 09.11.2026 En consultation avec la loi sur l'utilisation de l'intelligence artificielle sur le marché du travail Renforcer la transparence dans la gestion algorithmique du travail et imposer une supervision humaine dans la prise de décisions importantes"
+      }
+     },
+     "lien": "https://www.lawspot.gr/nomika-nea/se-diabouleuse-to-nomoskhedio-gia-te-khrese-tekhnetes-noemosunes-sten-agora-ergasias/",
+     "source": "Lawspot — législation",
+     "zone": "Grèce",
+     "date": "2026-11-09",
+     "detecte_le": "2026-11-09",
+     "version": "2026-11-09-1000",
+     "statut": "consultation",
+     "nature": "presse",
+     "a_verifier": true
+    }
+   ],
+   "nb_articles": 1,
+   "a_verifier": true,
+   "active": true
+  },
   {
    "id": "k0ba12006753",
    "type": "proposition",
@@ -80,6 +120,9 @@
     "en": "…to express their interest to the AI Office by 4 December 2026 . Depending on the number of expressions of…"
    },
    "lies": [
+    "83741ea31cfd",
+    "ecaa1c15d777",
+    "880f357d29dc",
     "de0631b84987",
     "3a7f33f38ef4",
     "d860738eb403",
@@ -90,6 +133,7 @@
     "21490a6f9177",
     "66c7ed5e550a",
     "b241a110efeb",
+    "1a63adf99d50",
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
@@ -147,7 +191,7 @@
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 66,
+   "nb_lies": 70,
    "active": true
   },
   {
@@ -188,6 +232,9 @@
     "en": "…or not yet in force., Date of effect: 01/12/2026 ELI:…"
    },
    "lies": [
+    "83741ea31cfd",
+    "ecaa1c15d777",
+    "880f357d29dc",
     "de0631b84987",
     "3a7f33f38ef4",
     "d860738eb403",
@@ -198,6 +245,7 @@
     "21490a6f9177",
     "66c7ed5e550a",
     "b241a110efeb",
+    "1a63adf99d50",
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
@@ -255,7 +303,7 @@
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 66,
+   "nb_lies": 70,
    "active": true
   },
   {
@@ -384,6 +432,362 @@
    "active": true
   },
   {
+   "id": "kbd2b70db692",
+   "type": "a_qualifier",
+   "texte": "",
+   "inconnu": true,
+   "zone": "France",
+   "detecte_le": "2026-11-30",
+   "maj_le": "2026-11-30",
+   "date": "2026-11-27",
+   "fin": "2026-12-28",
+   "version": "2026-11-30-2213",
+   "version_maj": "2026-11-30-2213",
+   "articles": [
+    {
+     "id": "60b3a53b8b2b",
+     "titre": "Décret n° 2026-1087 du 26 novembre 2026 relatif à l'autorité de référence de l'intelligence artificielle et du numérique de l'Etat",
+     "langue": "fr",
+     "trad": {
+      "en": {
+       "titre": "Decree No. 2026-1087 of 26 November 2026 on the reference authority for artificial intelligence and digital intelligence of the State"
+      }
+     },
+     "lien": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055150073",
+     "source": "Légifrance",
+     "zone": "France",
+     "date": "2026-11-27",
+     "detecte_le": "2026-11-30",
+     "version": "2026-11-30-2213",
+     "statut": "adopte",
+     "nature": "officielle",
+     "a_verifier": true
+    }
+   ],
+   "nb_articles": 1,
+   "a_verifier": true,
+   "active": true
+  },
+  {
+   "id": "ka0d6f48800d",
+   "type": "adopte",
+   "texte": "AI Act",
+   "inconnu": false,
+   "zone": "Europe",
+   "detecte_le": "2026-11-30",
+   "maj_le": "2026-11-30",
+   "date": "2026-11-27",
+   "fin": "2026-12-28",
+   "version": "2026-11-30-2213",
+   "version_maj": "2026-11-30-2213",
+   "articles": [
+    {
+     "id": "ecaa1c15d777",
+     "titre": "AI Act – nowe zasady korzystania ze sztucznej inteligencji od 2 grudnia",
+     "langue": "pl",
+     "trad": {
+      "en": {
+       "titre": "AI Act – new rules for the use of artificial intelligence from 2 December"
+      },
+      "fr": {
+       "titre": "IA Act – nouvelles règles pour l'utilisation de l'intelligence artificielle à partir du 2 décembre"
+      }
+     },
+     "lien": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
+     "source": "Ministère du numérique",
+     "zone": "Pologne",
+     "date": "2026-11-27",
+     "detecte_le": "2026-11-30",
+     "version": "2026-11-30-2213",
+     "statut": "en_vigueur",
+     "nature": "officielle"
+    }
+   ],
+   "nb_articles": 1,
+   "a_verifier": false,
+   "concernes": {
+    "acteurs": [
+     "ia"
+    ],
+    "source": "Ministère du numérique",
+    "lien": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia"
+   },
+   "lies": [
+    "83741ea31cfd",
+    "880f357d29dc",
+    "de0631b84987",
+    "3a7f33f38ef4",
+    "d860738eb403",
+    "7108d7b0f249",
+    "865b8da0807f",
+    "0cc2e548167c",
+    "047226550e09",
+    "238ab1a64736",
+    "21490a6f9177",
+    "66c7ed5e550a",
+    "b241a110efeb",
+    "1a63adf99d50",
+    "20e0311aca88",
+    "972c08c416af",
+    "a51c198f8174",
+    "4a12feee644a",
+    "a65c7d292a39",
+    "3f3ef2f516fa",
+    "3bf1ea9c7894",
+    "0e4c0e246757",
+    "1716a3aa61eb",
+    "e7cf601e0390",
+    "898334da6753",
+    "5d608ae28055",
+    "48fdc42e3885",
+    "8d1a4865f535",
+    "b9d9c30b9808",
+    "fb4d2e75e70b",
+    "de1007551d4e",
+    "1ac275ccc7c9",
+    "7387d4c99a44",
+    "f3d4873a81b7",
+    "313241488e16",
+    "8b6b7e958d72",
+    "26e9aff4b41d",
+    "6bdc6a33a46b",
+    "9418f10b2b76",
+    "2f68fe179d07",
+    "52bda5032918",
+    "169a517ea976",
+    "f77c0f6f8867",
+    "45fae9319d74",
+    "5ffddb2e4496",
+    "584a6d7587ff",
+    "286954db7e79",
+    "a6192df23a8c",
+    "cfcaf530206e",
+    "02f30a061fdf",
+    "8e3bac64ee48",
+    "7fefa889ba8b",
+    "aa7b33850e7b",
+    "e7644651c602",
+    "4d5d44c7f9f5",
+    "013bf27dc688",
+    "82e0544acf38",
+    "d4f499c564f0",
+    "f3e7fa6afdb6",
+    "ff28a2c4c662",
+    "fe189ad21034",
+    "41c06504ff92",
+    "7c70632e2fb7",
+    "59ab50bc51b1",
+    "14c9a9382c17",
+    "89c67897fb74",
+    "3c0781745af0",
+    "e6d4e8e8345e",
+    "93541a6b0c64",
+    "8ec25e1d0626"
+   ],
+   "nb_lies": 70,
+   "active": true
+  },
+  {
+   "id": "k58f1d5ced42",
+   "type": "proposition",
+   "texte": "PIPEDA / réforme de la vie privée (Canada)",
+   "inconnu": false,
+   "zone": "Canada",
+   "detecte_le": "2026-11-30",
+   "maj_le": "2026-11-30",
+   "date": "2026-10-27",
+   "fin": "2026-12-08",
+   "version": "2026-11-30-2213",
+   "version_maj": "2026-11-30-2213",
+   "articles": [
+    {
+     "id": "9345ec493953",
+     "titre": "News release: Privacy Commissioner of Canada to investigate data breach involving Crime Stoppers",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Communiqué : Commissaire à la protection de la vie privée du Canada pour enquêter sur la violation des données concernant les arrêts de la criminalité"
+      }
+     },
+     "lien": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261027/",
+     "source": "Commissariat à la protection de la vie privée du Canada",
+     "zone": "Canada",
+     "date": "2026-10-27",
+     "detecte_le": "2026-11-30",
+     "version": "2026-11-30-2213",
+     "statut": "lignes_directrices",
+     "nature": "officielle"
+    }
+   ],
+   "nb_articles": 1,
+   "a_verifier": false,
+   "lies": [
+    "4beb55ce26fb"
+   ],
+   "nb_lies": 1,
+   "active": true
+  },
+  {
+   "id": "k63762671069",
+   "type": "proposition",
+   "texte": "",
+   "inconnu": false,
+   "zone": "Canada",
+   "detecte_le": "2026-11-30",
+   "maj_le": "2026-11-30",
+   "date": "2026-10-23",
+   "fin": "2026-12-04",
+   "version": "2026-11-30-2213",
+   "version_maj": "2026-11-30-2213",
+   "articles": [
+    {
+     "id": "734f6e644f4b",
+     "titre": "News release: Office of the Privacy Commissioner of Canada publishes comments to government consultation on AI transparency",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Communiqué : Le Commissariat à la protection de la vie privée du Canada publie des commentaires à la consultation gouvernementale sur la transparence IA"
+      }
+     },
+     "lien": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261023/",
+     "source": "Commissariat à la protection de la vie privée du Canada",
+     "zone": "Canada",
+     "date": "2026-10-23",
+     "detecte_le": "2026-11-30",
+     "version": "2026-11-30-2213",
+     "statut": "consultation",
+     "nature": "officielle",
+     "a_verifier": true
+    }
+   ],
+   "nb_articles": 1,
+   "a_verifier": true,
+   "active": true
+  },
+  {
+   "id": "kd3c0107e89a",
+   "type": "echeance",
+   "texte": "AI Act",
+   "inconnu": false,
+   "zone": "Pologne",
+   "detecte_le": "2026-11-30",
+   "maj_le": "2026-11-30",
+   "date": "2026-11-27",
+   "fin": "2026-12-28",
+   "version": "2026-11-30-2213",
+   "version_maj": "2026-11-30-2213",
+   "articles": [
+    {
+     "id": "ecaa1c15d777",
+     "titre": "AI Act – nowe zasady korzystania ze sztucznej inteligencji od 2 grudnia",
+     "langue": "pl",
+     "trad": {
+      "en": {
+       "titre": "AI Act – new rules for the use of artificial intelligence from 2 December"
+      },
+      "fr": {
+       "titre": "IA Act – nouvelles règles pour l'utilisation de l'intelligence artificielle à partir du 2 décembre"
+      }
+     },
+     "lien": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia",
+     "source": "Ministère du numérique",
+     "zone": "Pologne",
+     "date": "2026-11-27",
+     "detecte_le": "2026-11-30",
+     "version": "2026-11-30-2213",
+     "statut": "en_vigueur",
+     "nature": "officielle"
+    }
+   ],
+   "nb_articles": 1,
+   "a_verifier": false,
+   "echeance": "2026-12-02",
+   "extrait": {
+    "en": "…of the EU artificial intelligence regulation (AI Act), which will begin to apply on 2 December 2026..."
+   },
+   "concernes": {
+    "acteurs": [
+     "ia"
+    ],
+    "source": "Ministère du numérique",
+    "lien": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia"
+   },
+   "lies": [
+    "83741ea31cfd",
+    "880f357d29dc",
+    "de0631b84987",
+    "3a7f33f38ef4",
+    "d860738eb403",
+    "7108d7b0f249",
+    "865b8da0807f",
+    "0cc2e548167c",
+    "047226550e09",
+    "238ab1a64736",
+    "21490a6f9177",
+    "66c7ed5e550a",
+    "b241a110efeb",
+    "1a63adf99d50",
+    "20e0311aca88",
+    "972c08c416af",
+    "a51c198f8174",
+    "4a12feee644a",
+    "a65c7d292a39",
+    "3f3ef2f516fa",
+    "3bf1ea9c7894",
+    "0e4c0e246757",
+    "1716a3aa61eb",
+    "e7cf601e0390",
+    "898334da6753",
+    "5d608ae28055",
+    "48fdc42e3885",
+    "8d1a4865f535",
+    "b9d9c30b9808",
+    "fb4d2e75e70b",
+    "de1007551d4e",
+    "1ac275ccc7c9",
+    "7387d4c99a44",
+    "f3d4873a81b7",
+    "313241488e16",
+    "8b6b7e958d72",
+    "26e9aff4b41d",
+    "6bdc6a33a46b",
+    "9418f10b2b76",
+    "2f68fe179d07",
+    "52bda5032918",
+    "169a517ea976",
+    "f77c0f6f8867",
+    "45fae9319d74",
+    "5ffddb2e4496",
+    "584a6d7587ff",
+    "286954db7e79",
+    "a6192df23a8c",
+    "cfcaf530206e",
+    "02f30a061fdf",
+    "8e3bac64ee48",
+    "7fefa889ba8b",
+    "aa7b33850e7b",
+    "e7644651c602",
+    "4d5d44c7f9f5",
+    "013bf27dc688",
+    "82e0544acf38",
+    "d4f499c564f0",
+    "f3e7fa6afdb6",
+    "ff28a2c4c662",
+    "fe189ad21034",
+    "41c06504ff92",
+    "7c70632e2fb7",
+    "59ab50bc51b1",
+    "14c9a9382c17",
+    "89c67897fb74",
+    "3c0781745af0",
+    "e6d4e8e8345e",
+    "93541a6b0c64",
+    "8ec25e1d0626"
+   ],
+   "nb_lies": 70,
+   "active": true
+  },
+  {
    "id": "k0171816af7f",
    "type": "proposition",
    "texte": "CRA",
@@ -480,6 +884,8 @@
    "nb_articles": 4,
    "a_verifier": false,
    "lies": [
+    "838b1fb127c6",
+    "11369dd99e46",
     "3a7f33f38ef4",
     "d9f940457de6",
     "08454282b33e",
@@ -557,11 +963,9 @@
     "nea67054bb06",
     "neabda431a4a",
     "nb45ccab90d3",
-    "n493da50c677",
-    "nf1e63dac1ec",
-    "n3c8dd3eff82"
+    "n493da50c677"
    ],
-   "nb_lies": 193,
+   "nb_lies": 195,
    "active": false
   },
   {
@@ -688,6 +1092,9 @@
    "nb_articles": 6,
    "a_verifier": false,
    "lies": [
+    "873b6dbd7ec4",
+    "4bcd1a61dcf5",
+    "458cfaad4bd2",
     "1aa7a856da9b",
     "f8c1236b452b",
     "0e0c2dd30403",
@@ -709,6 +1116,7 @@
     "65f1af6bc747",
     "21490a6f9177",
     "3184862c2743",
+    "6b06c10888d9",
     "6c7d7cbb6885",
     "403d3c77f9be",
     "4a14695e2129",
@@ -716,6 +1124,7 @@
     "d45e8ad52333",
     "ceea0ceffe69",
     "732d912784a7",
+    "70686ef59960",
     "fce32e65c7fc",
     "9a90e564b411",
     "44cbedf38fef",
@@ -762,14 +1171,9 @@
     "68a948e73ad7",
     "46d2573c978e",
     "df4c72d0f724",
-    "b8d75fed0df3",
-    "dff4b49c90b1",
-    "bff38b55d133",
-    "db32deacbe64",
-    "5ce085118802",
-    "b5259f4b3963"
+    "b8d75fed0df3"
    ],
-   "nb_lies": 111,
+   "nb_lies": 116,
    "active": false
   },
   {
@@ -886,6 +1290,9 @@
    "nb_articles": 5,
    "a_verifier": false,
    "lies": [
+    "873b6dbd7ec4",
+    "4bcd1a61dcf5",
+    "458cfaad4bd2",
     "1aa7a856da9b",
     "f8c1236b452b",
     "0e0c2dd30403",
@@ -907,6 +1314,7 @@
     "65f1af6bc747",
     "21490a6f9177",
     "3184862c2743",
+    "6b06c10888d9",
     "6c7d7cbb6885",
     "403d3c77f9be",
     "4a14695e2129",
@@ -914,6 +1322,7 @@
     "d45e8ad52333",
     "ceea0ceffe69",
     "732d912784a7",
+    "70686ef59960",
     "fce32e65c7fc",
     "9a90e564b411",
     "44cbedf38fef",
@@ -960,14 +1369,9 @@
     "96980f15d193",
     "46d2573c978e",
     "df4c72d0f724",
-    "54e666f6c580",
-    "b8d75fed0df3",
-    "dff4b49c90b1",
-    "bff38b55d133",
-    "db32deacbe64",
-    "5ce085118802"
+    "54e666f6c580"
    ],
-   "nb_lies": 112,
+   "nb_lies": 117,
    "active": false
   },
   {
@@ -1099,6 +1503,9 @@
    "nb_articles": 3,
    "a_verifier": false,
    "lies": [
+    "83741ea31cfd",
+    "ecaa1c15d777",
+    "880f357d29dc",
     "de0631b84987",
     "3a7f33f38ef4",
     "d860738eb403",
@@ -1109,6 +1516,7 @@
     "21490a6f9177",
     "66c7ed5e550a",
     "b241a110efeb",
+    "1a63adf99d50",
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
@@ -1164,7 +1572,7 @@
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 64,
+   "nb_lies": 68,
    "active": false
   },
   {
@@ -1259,6 +1667,9 @@
    "nb_articles": 4,
    "a_verifier": false,
    "lies": [
+    "873b6dbd7ec4",
+    "4bcd1a61dcf5",
+    "458cfaad4bd2",
     "1aa7a856da9b",
     "f8c1236b452b",
     "0e0c2dd30403",
@@ -1280,6 +1691,7 @@
     "65f1af6bc747",
     "21490a6f9177",
     "3184862c2743",
+    "6b06c10888d9",
     "6c7d7cbb6885",
     "403d3c77f9be",
     "4a14695e2129",
@@ -1287,6 +1699,7 @@
     "d45e8ad52333",
     "ceea0ceffe69",
     "732d912784a7",
+    "70686ef59960",
     "fce32e65c7fc",
     "9a90e564b411",
     "44cbedf38fef",
@@ -1333,14 +1746,9 @@
     "68a948e73ad7",
     "46d2573c978e",
     "df4c72d0f724",
-    "54e666f6c580",
-    "b8d75fed0df3",
-    "dff4b49c90b1",
-    "bff38b55d133",
-    "db32deacbe64",
-    "5ce085118802"
+    "54e666f6c580"
    ],
-   "nb_lies": 113,
+   "nb_lies": 118,
    "active": false
   },
   {
@@ -1521,6 +1929,8 @@
    "nb_articles": 4,
    "a_verifier": false,
    "lies": [
+    "838b1fb127c6",
+    "11369dd99e46",
     "3a7f33f38ef4",
     "d9f940457de6",
     "08454282b33e",
@@ -1598,11 +2008,9 @@
     "nea67054bb06",
     "neabda431a4a",
     "nb45ccab90d3",
-    "n493da50c677",
-    "nf1e63dac1ec",
-    "n3c8dd3eff82"
+    "n493da50c677"
    ],
-   "nb_lies": 193,
+   "nb_lies": 195,
    "active": false
   },
   {
@@ -1694,12 +2102,14 @@
    "nb_articles": 4,
    "a_verifier": false,
    "lies": [
+    "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
     "330d6a1caece",
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
     "3901c91188d7",
@@ -1756,7 +2166,7 @@
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 61,
+   "nb_lies": 63,
    "active": false
   },
   {
@@ -1794,9 +2204,12 @@
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "ecaa1c15d777",
     "83d1b9737998",
     "d34efaa70621",
     "ceea0ceffe69",
+    "70686ef59960",
+    "ee17cf2f3fcd",
     "9a90e564b411",
     "3901c91188d7",
     "734c4d15d6b9",
@@ -1822,7 +2235,7 @@
     "233e75c7746f",
     "f34dcd685e44"
    ],
-   "nb_lies": 27,
+   "nb_lies": 30,
    "active": false
   },
   {
@@ -1903,12 +2316,14 @@
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
     "330d6a1caece",
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
     "3901c91188d7",
@@ -1968,7 +2383,7 @@
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 64,
+   "nb_lies": 66,
    "active": false
   },
   {
@@ -2009,12 +2424,14 @@
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
     "330d6a1caece",
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
     "3901c91188d7",
@@ -2074,7 +2491,7 @@
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 64,
+   "nb_lies": 66,
    "active": false
   },
   {
@@ -2113,12 +2530,14 @@
    "nb_articles": 1,
    "a_verifier": true,
    "lies": [
+    "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
     "330d6a1caece",
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
     "3901c91188d7",
@@ -2178,7 +2597,7 @@
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 64,
+   "nb_lies": 66,
    "active": false
   },
   {
@@ -2241,12 +2660,14 @@
    "nb_articles": 2,
    "a_verifier": false,
    "lies": [
+    "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
     "330d6a1caece",
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
     "3901c91188d7",
@@ -2305,7 +2726,7 @@
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 63,
+   "nb_lies": 65,
    "active": false
   },
   {
@@ -2400,6 +2821,9 @@
    "nb_articles": 2,
    "a_verifier": false,
    "lies": [
+    "83741ea31cfd",
+    "ecaa1c15d777",
+    "880f357d29dc",
     "de0631b84987",
     "3a7f33f38ef4",
     "d860738eb403",
@@ -2411,6 +2835,7 @@
     "21490a6f9177",
     "66c7ed5e550a",
     "b241a110efeb",
+    "1a63adf99d50",
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
@@ -2466,7 +2891,7 @@
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 65,
+   "nb_lies": 69,
    "active": false
   },
   {
@@ -2544,6 +2969,9 @@
     "en": "…will need to comply with this obligation as of 2 December 2027. The draft template is accompanied by a draft…"
    },
    "lies": [
+    "83741ea31cfd",
+    "ecaa1c15d777",
+    "880f357d29dc",
     "de0631b84987",
     "3a7f33f38ef4",
     "d860738eb403",
@@ -2554,6 +2982,7 @@
     "21490a6f9177",
     "66c7ed5e550a",
     "b241a110efeb",
+    "1a63adf99d50",
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
@@ -2611,7 +3040,7 @@
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 66,
+   "nb_lies": 70,
    "active": false
   },
   {
@@ -2668,6 +3097,8 @@
    "a_verifier": false,
    "echeance": "2027-12-11",
    "lies": [
+    "838b1fb127c6",
+    "11369dd99e46",
     "3a7f33f38ef4",
     "d9f940457de6",
     "08454282b33e",
@@ -2745,11 +3176,9 @@
     "n7172eaa00e7",
     "nea67054bb06",
     "neabda431a4a",
-    "nb45ccab90d3",
-    "n493da50c677",
-    "nf1e63dac1ec"
+    "nb45ccab90d3"
    ],
-   "nb_lies": 196,
+   "nb_lies": 198,
    "active": false
   },
   {
@@ -2792,12 +3221,14 @@
     "en": "Austria: NISG 2026 applies from 1 October 2026 – registration by 31 December 2026. The WKO notes that NISG 2026 (NIS2 transposition, published in the BGBl on 23 December…"
    },
    "lies": [
+    "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
     "330d6a1caece",
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
     "3901c91188d7",
@@ -2858,7 +3289,7 @@
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 65,
+   "nb_lies": 67,
    "active": false
   },
   {
@@ -2901,12 +3332,14 @@
     "en": "…the Federal Cybersecurity Office by 31 December 2026 and submit a self-declaration by 30 September 2027; registration arrangements and some requirements are still to be set by regulation.…"
    },
    "lies": [
+    "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
     "330d6a1caece",
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
     "3901c91188d7",
@@ -2967,7 +3400,7 @@
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 65,
+   "nb_lies": 67,
    "active": false
   },
   {
@@ -3010,12 +3443,14 @@
     "en": "…prior suspicion, and the sanctioning procedure). The clarifications come ahead of the 31 October 2026 deadline for adopting baseline security measures (determination 379907/2025), which ends…"
    },
    "lies": [
+    "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
     "330d6a1caece",
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
     "3901c91188d7",
@@ -3076,7 +3511,7 @@
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 65,
+   "nb_lies": 67,
    "active": false
   },
   {
@@ -3118,6 +3553,8 @@
     "en": "…Cybersecurity Authority's EL-CSIRT. Essential requirements and CE marking apply from 11 December 2027."
    },
    "lies": [
+    "838b1fb127c6",
+    "11369dd99e46",
     "3a7f33f38ef4",
     "d9f940457de6",
     "08454282b33e",
@@ -3195,11 +3632,9 @@
     "n221e0f6e9e6",
     "n7172eaa00e7",
     "nea67054bb06",
-    "neabda431a4a",
-    "nb45ccab90d3",
-    "n493da50c677"
+    "neabda431a4a"
    ],
-   "nb_lies": 197,
+   "nb_lies": 199,
    "active": false
   },
   {
@@ -3282,6 +3717,9 @@
     "en": "…AI interaction and make synthetic content identifiable (machine-readable marking by 2 December 2026 for systems already on the market); deployers must disclose emotion recognition and…"
    },
    "lies": [
+    "83741ea31cfd",
+    "ecaa1c15d777",
+    "880f357d29dc",
     "de0631b84987",
     "3a7f33f38ef4",
     "d860738eb403",
@@ -3293,6 +3731,7 @@
     "21490a6f9177",
     "66c7ed5e550a",
     "b241a110efeb",
+    "1a63adf99d50",
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
@@ -3350,7 +3789,7 @@
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 67,
+   "nb_lies": 71,
    "active": false
   },
   {
@@ -3393,6 +3832,9 @@
     "en": "…mostly entered into force on 11 August 2026, with full implementation scheduled for 28 October 2026. KRiBSI is the supervisory authority and national contact point; financial penalty…"
    },
    "lies": [
+    "83741ea31cfd",
+    "ecaa1c15d777",
+    "880f357d29dc",
     "de0631b84987",
     "3a7f33f38ef4",
     "d860738eb403",
@@ -3404,6 +3846,7 @@
     "21490a6f9177",
     "66c7ed5e550a",
     "b241a110efeb",
+    "1a63adf99d50",
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
@@ -3461,7 +3904,7 @@
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 67,
+   "nb_lies": 71,
    "active": false
   },
   {
@@ -3522,6 +3965,9 @@
     "en": "…systems must comply by 2 December 2027 and those embedded in Annex I products by 2 August 2028."
    },
    "lies": [
+    "83741ea31cfd",
+    "ecaa1c15d777",
+    "880f357d29dc",
     "de0631b84987",
     "3a7f33f38ef4",
     "d860738eb403",
@@ -3533,6 +3979,7 @@
     "21490a6f9177",
     "66c7ed5e550a",
     "b241a110efeb",
+    "1a63adf99d50",
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
@@ -3590,7 +4037,7 @@
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 67,
+   "nb_lies": 71,
    "active": false
   },
   {
@@ -3673,6 +4120,8 @@
     "en": "…horizontal type A and B standards to 31 October 2026, vertical type C standards to 31 December 2026. No CRA harmonised standard had yet been cited in the OJ."
    },
    "lies": [
+    "838b1fb127c6",
+    "11369dd99e46",
     "3a7f33f38ef4",
     "d9f940457de6",
     "08454282b33e",
@@ -3750,11 +4199,9 @@
     "n221e0f6e9e6",
     "n7172eaa00e7",
     "nea67054bb06",
-    "neabda431a4a",
-    "nb45ccab90d3",
-    "n493da50c677"
+    "neabda431a4a"
    ],
-   "nb_lies": 197,
+   "nb_lies": 199,
    "active": false
   },
   {
@@ -3797,6 +4244,8 @@
     "en": "…postponing CRA harmonised standard deadlines: horizontal type A and B standards to 31 October 2026, vertical type C standards to 31 December 2026. No CRA harmonised standard had yet been…"
    },
    "lies": [
+    "838b1fb127c6",
+    "11369dd99e46",
     "3a7f33f38ef4",
     "d9f940457de6",
     "08454282b33e",
@@ -3874,11 +4323,9 @@
     "n221e0f6e9e6",
     "n7172eaa00e7",
     "nea67054bb06",
-    "neabda431a4a",
-    "nb45ccab90d3",
-    "n493da50c677"
+    "neabda431a4a"
    ],
-   "nb_lies": 197,
+   "nb_lies": 199,
    "active": false
   },
   {
@@ -3921,6 +4368,8 @@
     "en": "…Notifying-authority rules apply from 11 June 2026; market surveillance and fines from 11 December 2027. Fines: up to EUR 15m or 2.5% of global turnover (essential requirements), EUR 10m or…"
    },
    "lies": [
+    "838b1fb127c6",
+    "11369dd99e46",
     "3a7f33f38ef4",
     "d9f940457de6",
     "08454282b33e",
@@ -3998,11 +4447,9 @@
     "n221e0f6e9e6",
     "n7172eaa00e7",
     "nea67054bb06",
-    "neabda431a4a",
-    "nb45ccab90d3",
-    "n493da50c677"
+    "neabda431a4a"
    ],
-   "nb_lies": 197,
+   "nb_lies": 199,
    "active": false
   },
   {
@@ -4045,6 +4492,8 @@
     "en": "…bodies may apply for authorisation from 11 June 2026 and all products must comply by 11 December 2027."
    },
    "lies": [
+    "838b1fb127c6",
+    "11369dd99e46",
     "3a7f33f38ef4",
     "d9f940457de6",
     "08454282b33e",
@@ -4122,11 +4571,9 @@
     "n221e0f6e9e6",
     "n7172eaa00e7",
     "nea67054bb06",
-    "neabda431a4a",
-    "nb45ccab90d3",
-    "n493da50c677"
+    "neabda431a4a"
    ],
-   "nb_lies": 197,
+   "nb_lies": 199,
    "active": false
   },
   {
@@ -4171,53 +4618,6 @@
    "active": false
   },
   {
-   "id": "k980377f1af2",
-   "type": "echeance",
-   "texte": "IVDR",
-   "inconnu": false,
-   "zone": "Europe",
-   "detecte_le": "2026-09-24",
-   "maj_le": "2026-09-24",
-   "date": "2026-05-28",
-   "fin": "2026-07-09",
-   "version": "",
-   "version_maj": "",
-   "articles": [
-    {
-     "id": "be6e1bd53f5f",
-     "titre": "EUDAMED : utilisation obligatoire de quatre modules pour les DM et DIV à partir du 28 mai 2026",
-     "langue": "fr",
-     "trad": {
-      "en": {
-       "titre": "EUDAMED: mandatory use of four modules for medical devices and IVDs from 28 May 2026"
-      }
-     },
-     "lien": "https://www.osborneclarke.com/insights/eu-triggers-mandatory-eudamed-use-diagnostics-and-medtech-may-2026",
-     "source": "Osborne Clarke",
-     "zone": "Europe",
-     "date": "2026-05-28",
-     "detecte_le": "2026-09-24",
-     "version": "base",
-     "statut": "en_vigueur",
-     "nature": "cabinet"
-    }
-   ],
-   "nb_articles": 1,
-   "a_verifier": false,
-   "echeance": "2026-11-28",
-   "extrait": {
-    "fr": "…le 28 mai 2026. Les dispositifs déjà sur le marché doivent être enregistrés avant le 28 novembre 2026, les certificats existants avant le 28 mai 2027 ; les nouveaux dispositifs avant leur…",
-    "en": "…become mandatory on 28 May 2026. Devices already on the market must be registered by 28 November 2026, existing certificates by 28 May 2027; new devices before placing on the market."
-   },
-   "lies": [
-    "ne900756ad12",
-    "f22f5783f38a",
-    "1de3670a1438"
-   ],
-   "nb_lies": 3,
-   "active": false
-  },
-  {
    "id": "k636afc3027b",
    "type": "echeance",
    "texte": "IVDR",
@@ -4255,6 +4655,53 @@
    "extrait": {
     "fr": "…doivent être enregistrés avant le 28 novembre 2026, les certificats existants avant le 28 mai 2027 ; les nouveaux dispositifs avant leur mise sur le marché.",
     "en": "…already on the market must be registered by 28 November 2026, existing certificates by 28 May 2027; new devices before placing on the market."
+   },
+   "lies": [
+    "ne900756ad12",
+    "f22f5783f38a",
+    "1de3670a1438"
+   ],
+   "nb_lies": 3,
+   "active": false
+  },
+  {
+   "id": "k980377f1af2",
+   "type": "echeance",
+   "texte": "IVDR",
+   "inconnu": false,
+   "zone": "Europe",
+   "detecte_le": "2026-09-24",
+   "maj_le": "2026-09-24",
+   "date": "2026-05-28",
+   "fin": "2026-07-09",
+   "version": "",
+   "version_maj": "",
+   "articles": [
+    {
+     "id": "be6e1bd53f5f",
+     "titre": "EUDAMED : utilisation obligatoire de quatre modules pour les DM et DIV à partir du 28 mai 2026",
+     "langue": "fr",
+     "trad": {
+      "en": {
+       "titre": "EUDAMED: mandatory use of four modules for medical devices and IVDs from 28 May 2026"
+      }
+     },
+     "lien": "https://www.osborneclarke.com/insights/eu-triggers-mandatory-eudamed-use-diagnostics-and-medtech-may-2026",
+     "source": "Osborne Clarke",
+     "zone": "Europe",
+     "date": "2026-05-28",
+     "detecte_le": "2026-09-24",
+     "version": "base",
+     "statut": "en_vigueur",
+     "nature": "cabinet"
+    }
+   ],
+   "nb_articles": 1,
+   "a_verifier": false,
+   "echeance": "2026-11-28",
+   "extrait": {
+    "fr": "…le 28 mai 2026. Les dispositifs déjà sur le marché doivent être enregistrés avant le 28 novembre 2026, les certificats existants avant le 28 mai 2027 ; les nouveaux dispositifs avant leur…",
+    "en": "…become mandatory on 28 May 2026. Devices already on the market must be registered by 28 November 2026, existing certificates by 28 May 2027; new devices before placing on the market."
    },
    "lies": [
     "ne900756ad12",
@@ -4345,12 +4792,14 @@
     "en": "…sets a phased timeline for entities registered in 2026 (baseline security measures by 31 July 2027, CSIRT contact by end-2026); 127437/2026 requires NIS entities to report their 'relevant…"
    },
    "lies": [
+    "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
     "330d6a1caece",
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
     "3901c91188d7",
@@ -4411,7 +4860,7 @@
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 65,
+   "nb_lies": 67,
    "active": false
   },
   {
@@ -4453,12 +4902,14 @@
     "en": "…Ministry of Digital Affairs register by 3 October 2026, implement security measures by 3 April 2027, and essential entities must complete a first audit by 3 April 2028; administrative…"
    },
    "lies": [
+    "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
     "330d6a1caece",
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
     "3901c91188d7",
@@ -4519,7 +4970,7 @@
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 65,
+   "nb_lies": 67,
    "active": false
   },
   {
@@ -4561,12 +5012,14 @@
     "en": "…security measures by 3 April 2027, and essential entities must complete a first audit by 3 April 2028; administrative fines can only be imposed after that date. The law establishes…"
    },
    "lies": [
+    "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
     "330d6a1caece",
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
     "3901c91188d7",
@@ -4627,7 +5080,7 @@
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 65,
+   "nb_lies": 67,
    "active": false
   },
   {
@@ -4745,12 +5198,14 @@
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
     "330d6a1caece",
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
     "3901c91188d7",
@@ -4810,7 +5265,7 @@
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 64,
+   "nb_lies": 66,
    "active": false
   },
   {
@@ -4939,6 +5394,8 @@
    "a_verifier": true,
    "echeance": "2026-09-11",
    "lies": [
+    "838b1fb127c6",
+    "11369dd99e46",
     "3a7f33f38ef4",
     "d9f940457de6",
     "08454282b33e",
@@ -5016,11 +5473,9 @@
     "n221e0f6e9e6",
     "n7172eaa00e7",
     "nea67054bb06",
-    "neabda431a4a",
-    "nb45ccab90d3",
-    "n493da50c677"
+    "neabda431a4a"
    ],
-   "nb_lies": 191,
+   "nb_lies": 193,
    "active": false
   },
   {
@@ -5059,12 +5514,14 @@
    "a_verifier": true,
    "echeance": "2027-04-18",
    "lies": [
+    "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
     "330d6a1caece",
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
     "3901c91188d7",
@@ -5124,7 +5581,7 @@
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 64,
+   "nb_lies": 66,
    "active": false
   },
   {
@@ -5162,6 +5619,8 @@
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "838b1fb127c6",
+    "11369dd99e46",
     "3a7f33f38ef4",
     "d9f940457de6",
     "08454282b33e",
@@ -5239,11 +5698,9 @@
     "n7172eaa00e7",
     "nea67054bb06",
     "neabda431a4a",
-    "nb45ccab90d3",
-    "n493da50c677",
-    "nf1e63dac1ec"
+    "nb45ccab90d3"
    ],
-   "nb_lies": 196,
+   "nb_lies": 198,
    "active": false
   },
   {
@@ -5280,6 +5737,7 @@
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "458cfaad4bd2",
     "6e320c730dd2",
     "2716ce3d7107",
     "99834fa440c1",
@@ -5297,7 +5755,7 @@
     "85816f532617",
     "b328c0a69f47"
    ],
-   "nb_lies": 16,
+   "nb_lies": 17,
    "active": false
   },
   {
@@ -5334,6 +5792,7 @@
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "458cfaad4bd2",
     "6e320c730dd2",
     "2716ce3d7107",
     "99834fa440c1",
@@ -5348,7 +5807,7 @@
     "af5d98081af4",
     "85816f532617"
    ],
-   "nb_lies": 13,
+   "nb_lies": 14,
    "active": false
   },
   {
@@ -5395,6 +5854,8 @@
     "en": "...September 2026, the other commitments from December 11, 2027. [1] The doorbell from the example comes up..."
    },
    "lies": [
+    "838b1fb127c6",
+    "11369dd99e46",
     "3a7f33f38ef4",
     "d9f940457de6",
     "08454282b33e",
@@ -5472,11 +5933,9 @@
     "n7172eaa00e7",
     "nea67054bb06",
     "neabda431a4a",
-    "nb45ccab90d3",
-    "n493da50c677",
-    "nf1e63dac1ec"
+    "nb45ccab90d3"
    ],
-   "nb_lies": 196,
+   "nb_lies": 198,
    "active": false
   },
   {
@@ -5541,11 +6000,12 @@
     "09a466399d4c",
     "f5fbbdae4b1b",
     "b241a110efeb",
+    "8ba2e87d95a5",
     "5d608ae28055",
     "cb7ec8841f49",
     "de76db758bed"
    ],
-   "nb_lies": 6,
+   "nb_lies": 7,
    "active": false
   },
   {
@@ -5635,11 +6095,12 @@
     "09a466399d4c",
     "f5fbbdae4b1b",
     "b241a110efeb",
+    "8ba2e87d95a5",
     "5d608ae28055",
     "cb7ec8841f49",
     "de76db758bed"
    ],
-   "nb_lies": 7,
+   "nb_lies": 8,
    "active": false
   },
   {
@@ -5736,6 +6197,9 @@
    "nb_articles": 4,
    "a_verifier": false,
    "lies": [
+    "83741ea31cfd",
+    "ecaa1c15d777",
+    "880f357d29dc",
     "de0631b84987",
     "3a7f33f38ef4",
     "7108d7b0f249",
@@ -5745,6 +6209,7 @@
     "21490a6f9177",
     "66c7ed5e550a",
     "b241a110efeb",
+    "1a63adf99d50",
     "20e0311aca88",
     "a51c198f8174",
     "4a12feee644a",
@@ -5800,7 +6265,7 @@
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 63,
+   "nb_lies": 67,
    "active": false
   },
   {
@@ -5928,12 +6393,14 @@
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
     "330d6a1caece",
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "ee17cf2f3fcd",
     "f25f99dd226e",
     "3901c91188d7",
     "734c4d15d6b9",
@@ -5993,7 +6460,7 @@
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 64,
+   "nb_lies": 66,
    "active": false
   },
   {
@@ -6039,12 +6506,14 @@
     "en": "...and technical President UKE extends the deadline until 30 November 2026 to submit candidates to the National Council for..."
    },
    "lies": [
+    "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
     "330d6a1caece",
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "ee17cf2f3fcd",
     "f25f99dd226e",
     "3901c91188d7",
     "734c4d15d6b9",
@@ -6104,7 +6573,7 @@
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 64,
+   "nb_lies": 66,
    "active": false
   },
   {

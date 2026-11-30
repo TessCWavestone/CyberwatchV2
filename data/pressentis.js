@@ -1,6 +1,39 @@
 window.VEILLE_PRESSENTIS = {
- "mise_a_jour": "2026-11-25T17:22+00:00",
+ "mise_a_jour": "2026-11-30T22:13+00:00",
  "sujets": [
+  {
+   "id": "pb90f1f7033e",
+   "sorte": "evolution",
+   "texte": "HIPAA (États-Unis)",
+   "nom": "",
+   "zone": "Europe",
+   "premier_signal": "2026-11-20",
+   "dernier_signal": "2026-11-20",
+   "articles": [
+    {
+     "id": "7566b300cd7c",
+     "titre": "HHS Finalizes Changes to the HIPAA Privacy Rule",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "HHS Finalise les modifications apportées à la règle de confidentialité HIPAA"
+      }
+     },
+     "lien": "https://www.insideprivacy.com/health-privacy/hhs-finalizes-changes-to-the-hipaa-privacy-rule/",
+     "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+     "zone": "Worldwide",
+     "date": "2026-11-20",
+     "detecte_le": "2026-11-23",
+     "version": "2026-11-23-1601",
+     "nature": "opinion",
+     "a_verifier": true,
+     "expert": true
+    }
+   ],
+   "nb_articles": 1,
+   "nb_sources": 1,
+   "statut": "pressenti"
+  },
   {
    "id": "pd61e171d30e",
    "sorte": "evolution",
@@ -245,6 +278,206 @@ window.VEILLE_PRESSENTIS = {
    "statut": "pressenti"
   },
   {
+   "id": "p4ce3842b7fa",
+   "sorte": "pressenti",
+   "texte": "",
+   "nom": "",
+   "zone": "Italie",
+   "premier_signal": "2026-11-10",
+   "dernier_signal": "2026-11-10",
+   "articles": [
+    {
+     "id": "d605eb146f1a",
+     "titre": "Intelligenza artificiale nella PA. Sì condizionato alla Provincia autonoma di Trento",
+     "langue": "it",
+     "trad": {
+      "en": {
+       "titre": "Artificial intelligence in PA. Yes conditioned to the Autonomous Province of Trento"
+      },
+      "fr": {
+       "titre": "Intelligence artificielle en PA. Oui conditionné à la Province autonome de Trente"
+      }
+     },
+     "lien": "https://www.gpdp.it/garante/doc.jsp?ID=10318565",
+     "source": "Garante per la Protezione dei Dati Personali",
+     "zone": "Italie",
+     "date": "2026-11-10",
+     "detecte_le": "2026-11-18",
+     "version": "2026-11-18-1016",
+     "nature": "officielle"
+    }
+   ],
+   "nb_articles": 1,
+   "nb_sources": 1,
+   "statut": "pressenti"
+  },
+  {
+   "id": "p4471959ad47",
+   "sorte": "pressenti",
+   "texte": "",
+   "nom": "",
+   "zone": "Pologne",
+   "premier_signal": "2026-11-09",
+   "dernier_signal": "2026-11-09",
+   "articles": [
+    {
+     "id": "fef005d27a58",
+     "titre": "Ochrona danych osobowych w budżetach obywatelskich i inicjatywach uchwałodawczych 04.11.2026",
+     "langue": "pl",
+     "trad": {
+      "en": {
+       "titre": "Protection of personal data in civil budgets and legislative initiatives 04.11.2026"
+      },
+      "fr": {
+       "titre": "Protection des données à caractère personnel dans les budgets civils et les initiatives législatives 04.11.2026"
+      }
+     },
+     "lien": "https://uodo.gov.pl/pl/138/4652",
+     "source": "UODO (Office for Personal Data Protection)",
+     "zone": "Pologne",
+     "date": "2026-11-09",
+     "detecte_le": "2026-11-09",
+     "version": "2026-11-09-1000",
+     "nature": "officielle"
+    }
+   ],
+   "nb_articles": 1,
+   "nb_sources": 1,
+   "statut": "pressenti"
+  },
+  {
+   "id": "pa51d1e9914b",
+   "sorte": "pressenti",
+   "texte": "",
+   "nom": "Pennsylvania Enacts Artificial Intelligence Deceptive Advertising Act",
+   "zone": "Worldwide",
+   "premier_signal": "2026-11-09",
+   "dernier_signal": "2026-11-09",
+   "articles": [
+    {
+     "id": "f516aeff1d0b",
+     "titre": "Pennsylvania Enacts Artificial Intelligence Deceptive Advertising Act",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Pennsylvania entérine l'intelligence artificielle Loi sur la publicité trompeuse"
+      }
+     },
+     "lien": "https://www.insideprivacy.com/artificial-intelligence/pennsylvania-enacts-artificial-intelligence-deceptive-advertising-act/",
+     "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+     "zone": "Worldwide",
+     "date": "2026-11-09",
+     "detecte_le": "2026-11-18",
+     "version": "2026-11-18-1016",
+     "statut": "projet",
+     "nature": "opinion",
+     "expert": true
+    }
+   ],
+   "nb_articles": 1,
+   "nb_sources": 1,
+   "statut": "pressenti"
+  },
+  {
+   "id": "pade8f439a7d",
+   "sorte": "evolution",
+   "texte": "CCPA / CPRA (Californie)",
+   "nom": "",
+   "zone": "Europe",
+   "premier_signal": "2026-11-04",
+   "dernier_signal": "2026-11-04",
+   "articles": [
+    {
+     "id": "0d4aee6ed993",
+     "titre": "CPPA Proposes Amendments to Opt-Out Preference Signal Regulations",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "CPPA Propose des modifications au Règlement sur les signaux de préférences de retrait"
+      }
+     },
+     "lien": "https://www.insideprivacy.com/ccpa/cppa-proposes-amendments-to-opt-out-preference-signal-regulations/",
+     "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+     "zone": "Worldwide",
+     "date": "2026-11-04",
+     "detecte_le": "2026-11-09",
+     "version": "2026-11-09-1000",
+     "statut": "projet",
+     "nature": "opinion",
+     "a_verifier": true,
+     "expert": true
+    }
+   ],
+   "nb_articles": 1,
+   "nb_sources": 1,
+   "statut": "pressenti"
+  },
+  {
+   "id": "p240c04c6c23",
+   "sorte": "pressenti",
+   "texte": "",
+   "nom": "",
+   "zone": "Pays-Bas",
+   "premier_signal": "2026-10-29",
+   "dernier_signal": "2026-10-29",
+   "articles": [
+    {
+     "id": "d12cd5024c49",
+     "titre": "EFF wil dat Apple en Google gebruikers meer controle over AI-features geven",
+     "langue": "nl",
+     "trad": {
+      "en": {
+       "titre": "EFF wants Apple and Google to give users more control over AI-features"
+      },
+      "fr": {
+       "titre": "EFF veut qu'Apple et Google donnent aux utilisateurs plus de contrôle sur AI-features"
+      }
+     },
+     "lien": "https://www.security.nl/posting/959537/EFF+wil+dat+Apple+en+Google+gebruikers+meer+controle+over+AI-features+geven?channel=rss",
+     "source": "Security.NL",
+     "zone": "Pays-Bas",
+     "date": "2026-10-29",
+     "detecte_le": "2026-10-30",
+     "version": "2026-10-30-1705",
+     "nature": "presse"
+    }
+   ],
+   "nb_articles": 1,
+   "nb_sources": 1,
+   "statut": "pressenti"
+  },
+  {
+   "id": "p9822c61bd46",
+   "sorte": "pressenti",
+   "texte": "",
+   "nom": "CISA Unveils New Strategy",
+   "zone": "États-Unis",
+   "premier_signal": "2026-10-26",
+   "dernier_signal": "2026-10-26",
+   "articles": [
+    {
+     "id": "4928ea86940c",
+     "titre": "CISA Unveils New Strategy to Strengthen National Cyber Defense and Critical Infrastructure Security",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "CISA dévoile une nouvelle stratégie pour renforcer la cyberdéfense nationale et la sécurité des infrastructures essentielles"
+      }
+     },
+     "lien": "https://www.cisa.gov/news-events/news/cisa-unveils-new-strategy-strengthen-national-cyber-defense-and-critical-infrastructure-security",
+     "source": "CISA — actualités (politique et réglementation cyber fédérale)",
+     "zone": "États-Unis",
+     "date": "2026-10-26",
+     "detecte_le": "2026-11-30",
+     "version": "2026-11-30-2213",
+     "nature": "officielle"
+    }
+   ],
+   "nb_articles": 1,
+   "nb_sources": 1,
+   "statut": "pressenti"
+  },
+  {
    "id": "p48a69fff37c",
    "sorte": "pressenti",
    "texte": "",
@@ -468,6 +701,38 @@ window.VEILLE_PRESSENTIS = {
    "statut": "pressenti"
   },
   {
+   "id": "pf1edf68468b",
+   "sorte": "pressenti",
+   "texte": "",
+   "nom": "FBI’s New Cyber Strategy",
+   "zone": "Worldwide",
+   "premier_signal": "2026-09-30",
+   "dernier_signal": "2026-09-30",
+   "articles": [
+    {
+     "id": "74419c2b9660",
+     "titre": "Key Takeaways for Private Sector Entities from the FBI’s New Cyber Strategy",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Takeaways clés pour les entités du secteur privé de la nouvelle stratégie Cyber FBI"
+      }
+     },
+     "lien": "https://www.insideprivacy.com/u-s-national-cybersecurity-strategy/key-takeaways-for-private-sector-entities-from-the-fbis-new-cyber-strategy/",
+     "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+     "zone": "Worldwide",
+     "date": "2026-09-30",
+     "detecte_le": "2026-10-30",
+     "version": "2026-10-30-1705",
+     "nature": "opinion",
+     "expert": true
+    }
+   ],
+   "nb_articles": 1,
+   "nb_sources": 1,
+   "statut": "pressenti"
+  },
+  {
    "id": "p3dbb8544ca1",
    "sorte": "pressenti",
    "texte": "",
@@ -584,6 +849,110 @@ window.VEILLE_PRESSENTIS = {
     }
    ],
    "nb_articles": 1,
+   "nb_sources": 1,
+   "statut": "pressenti"
+  },
+  {
+   "id": "pb365fcec985",
+   "sorte": "avis",
+   "texte": "CCPA / CPRA (Californie)",
+   "nom": "",
+   "zone": "Europe",
+   "premier_signal": "2026-11-24",
+   "dernier_signal": "2026-11-24",
+   "articles": [
+    {
+     "id": "6547d4a26404",
+     "titre": "California Regulators Focus on CCPA Opt-Out Compliance",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Les régulateurs de Californie mettent l'accent sur la conformité au CCPA"
+      }
+     },
+     "lien": "https://www.insideprivacy.com/state-privacy/california-regulators-focus-on-ccpa-opt-out-compliance/",
+     "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+     "zone": "Worldwide",
+     "date": "2026-11-24",
+     "detecte_le": "2026-11-25",
+     "version": "2026-11-25-1722",
+     "nature": "opinion",
+     "a_verifier": true,
+     "expert": true
+    }
+   ],
+   "nb_articles": 1,
+   "nb_sources": 1,
+   "statut": "pressenti"
+  },
+  {
+   "id": "p6f3d1013366",
+   "sorte": "avis",
+   "texte": "HIPAA (États-Unis)",
+   "nom": "",
+   "zone": "Europe",
+   "premier_signal": "2026-09-22",
+   "dernier_signal": "2026-11-20",
+   "articles": [
+    {
+     "id": "d2e8b02f9c2f",
+     "titre": "HHS Finalizes HIPAA Privacy Rule: Melissa Levine in Privacy Daily",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "HHS Finalise la règle de confidentialité HIPAA : Melissa Levine dans la confidentialité quotidienne"
+      }
+     },
+     "lien": "https://www.hlc.com/en/news/hhs-finalizes-hipaa-privacy-rule-melissa-levine-in-privacy-daily",
+     "source": "Hogan Lovells (HLC) - Our thinking",
+     "zone": "Worldwide",
+     "date": "2026-11-20",
+     "detecte_le": "2026-11-25",
+     "version": "2026-11-25-1722",
+     "nature": "opinion",
+     "a_verifier": true,
+     "expert": true
+    },
+    {
+     "id": "1a47a76ea059",
+     "titre": "HHS finalizes long-awaited HIPAA Privacy Rule changes: What regulated entities need to know",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "HHS finalise les changements de règles de confidentialité de HIPAA tant attendus : Ce que les entités réglementées doivent savoir"
+      }
+     },
+     "lien": "https://www.hlc.com/en/publications/hhs-finalizes-longawaited-hipaa-privacy-rule-changes-what-regulated-entities-need-to-know",
+     "source": "Hogan Lovells (HLC) - Our thinking",
+     "zone": "Worldwide",
+     "date": "2026-11-19",
+     "detecte_le": "2026-11-23",
+     "version": "2026-11-23-1601",
+     "nature": "opinion",
+     "a_verifier": true,
+     "expert": true
+    },
+    {
+     "id": "5e31ebc428c8",
+     "titre": "Your HIPAA compliance program is about to change",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Votre programme de conformité HIPAA va changer"
+      }
+     },
+     "lien": "https://www.hlc.com/en/publications/your-hipaa-compliance-program-is-about-to-change",
+     "source": "Hogan Lovells (HLC) - Our thinking",
+     "zone": "Worldwide",
+     "date": "2026-09-22",
+     "detecte_le": "2026-11-18",
+     "version": "2026-11-18-1016",
+     "nature": "opinion",
+     "a_verifier": true,
+     "expert": true
+    }
+   ],
+   "nb_articles": 3,
    "nb_sources": 1,
    "statut": "pressenti"
   },
@@ -1459,119 +1828,6 @@ window.VEILLE_PRESSENTIS = {
    "nb_articles": 2,
    "nb_sources": 1,
    "statut": "pressenti"
-  },
-  {
-   "id": "p12d9ddbf6c8",
-   "sorte": "evolution",
-   "texte": "AI Act",
-   "nom": "",
-   "zone": "Europe",
-   "premier_signal": "2026-02-11",
-   "dernier_signal": "2026-06-11",
-   "articles": [
-    {
-     "id": "ec27ca7f8476",
-     "titre": "AI Omnibus deal: EU lawmakers should reject a rollback of AI safeguards",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "IA accord Omnibus: les législateurs UE devraient rejeter un retour en arrière des garanties IA"
-      }
-     },
-     "lien": "https://edri.org/our-work/ai-omnibus-deal-eu-lawmakers-should-reject-a-rollback-of-ai-safeguards/",
-     "source": "EDRi (European Digital Rights)",
-     "zone": "Europe",
-     "date": "2026-06-11",
-     "detecte_le": "2026-09-25",
-     "version": "2026-09-25-1456",
-     "nature": "opinion",
-     "a_verifier": true,
-     "expert": true
-    },
-    {
-     "id": "38cc65510ee5",
-     "titre": "Colorado Revises Its AI Act: What Changed and Why",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "Le Colorado révise sa loi IA : ce qui a changé et pourquoi"
-      }
-     },
-     "lien": "https://fpf.org/blog/colorado-revises-its-ai-act-what-changed-and-why/",
-     "source": "Future of Privacy Forum (FPF)",
-     "zone": "Worldwide",
-     "date": "2026-05-19",
-     "detecte_le": "2026-09-25",
-     "version": "2026-09-25-1456",
-     "nature": "opinion",
-     "a_verifier": true,
-     "expert": true
-    },
-    {
-     "id": "05a05ce28ba5",
-     "titre": "EU legislators agree to delay for high-risk AI rules",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "Les législateurs de UE conviennent de retarder les règles IA à haut risque"
-      }
-     },
-     "lien": "https://www.hlc.com/en/publications/eu-legislators-agree-to-delay-for-highrisk-ai-rules",
-     "source": "Hogan Lovells (HLC) - Our thinking",
-     "zone": "Worldwide",
-     "date": "2026-05-07",
-     "detecte_le": "2026-09-25",
-     "version": "2026-09-25-1456",
-     "statut": "projet",
-     "nature": "opinion",
-     "a_verifier": true,
-     "expert": true
-    },
-    {
-     "id": "594d7456f012",
-     "titre": "Red Lines under the EU AI Act: Unpacking the Prohibition of Individual Risk Assessment for the Prediction of Criminal Offences",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "Lignes rouges en vertu de la Loi UE IA : Déballage de l'interdiction de l'évaluation du risque individuel pour la prévision d'infractions criminelles"
-      }
-     },
-     "lien": "https://fpf.org/blog/red-lines-under-the-eu-ai-act-unpacking-the-prohibition-of-individual-risk-assessment-for-the-prediction-of-criminal-offences/",
-     "source": "Future of Privacy Forum (FPF)",
-     "zone": "Worldwide",
-     "date": "2026-03-11",
-     "detecte_le": "2026-09-25",
-     "version": "2026-09-25-1456",
-     "nature": "opinion",
-     "a_verifier": true,
-     "expert": true
-    },
-    {
-     "id": "3b3d6722a2c8",
-     "titre": "AI Omnibus: Reject the proposals to undermine transparency in the AI Act",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "IA Omnibus: Rejeter les propositions visant à saper la transparence dans la loi IA"
-      }
-     },
-     "lien": "https://edri.org/our-work/ai-omnibus-reject-the-proposals-to-undermine-transparency-in-the-ai-act/",
-     "source": "EDRi (European Digital Rights)",
-     "zone": "Europe",
-     "date": "2026-02-11",
-     "detecte_le": "2026-09-25",
-     "version": "2026-09-25-1456",
-     "statut": "projet",
-     "nature": "opinion",
-     "a_verifier": true,
-     "expert": true
-    }
-   ],
-   "nb_articles": 5,
-   "nb_sources": 3,
-   "statut": "devenu_projet",
-   "devenu_le": "2026-10-30",
-   "alerte": "kb263c585b20"
   }
  ]
 };

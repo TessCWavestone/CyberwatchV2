@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-11-25T17:22+00:00",
+ "mise_a_jour": "2026-11-30T22:13+00:00",
  "articles": [
   {
    "id": "cf9dee9a8108",
@@ -7911,6 +7911,696 @@
     "fr": {
      "titre": "Les procureurs généraux pourraient-ils renforcer le DPF après l'abattage ?",
      "resume": "Le débat sur le EU-U.S. Data Privacy Framework a développé une nouvelle dimension institutionnelle à la suite de la Cour suprême des États-Unis..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "5c510726b83c",
+   "titre": "The Dobrindt Doctrine Reshapes the EU Cyber Calculus",
+   "lien": "https://ecipe.org/insights/the-dobrindt-doctrine-reshapes-the-eu-cyber-calculus/",
+   "resume": "The German Minister of Interior could shift the political burden onto European governments without touching EU regulations On 29 September, Germany notified the European Commission of its preparatory work to update the security catalogue, designating radio access networks (RAN) as … Continued",
+   "date": "2026-11-30",
+   "date_estimee": false,
+   "detecte_le": "2026-11-30",
+   "version": "2026-11-30-2213",
+   "source": "ECIPE (European Centre for International Political Economy)",
+   "zone": "Europe",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "filtre_pertinence": true,
+   "score_cyber": 0.47,
+   "score_bruit": 0.399,
+   "score": 0.47,
+   "themes": [
+    "cra",
+    "infra_critiques"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "moyenne",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "La Doctrine Dobrindt remodele le Cyber Calcul UE",
+     "resume": "Le ministre allemand de l'Intérieur pourrait déplacer la charge politique sur les gouvernements européens sans toucher à la réglementation UE Le 29 septembre, l'Allemagne a notifié à la Commission européenne ses travaux préparatoires visant à mettre à jour le catalogue de sécurité, en désignant les réseaux d'accès radio (RAN) comme étant ..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "307a1f08d21a",
+   "titre": "FDA robotic surgery discussion paper focuses on autonomy, remote teleoperation risks",
+   "lien": "https://www.hlc.com/en/publications/fda-robotic-surgery-discussion-paper-focuses-on-autonomy-remote-teleoperation-risks",
+   "resume": "The U.S. Food and Drug Administration (FDA) published a discussion paper on “Evaluating Benefit-Risk in Robotic Medical Devices with Autonomous or Remote Teleoperation Capabilities,” in...",
+   "date": "2026-11-23",
+   "date_estimee": false,
+   "detecte_le": "2026-11-30",
+   "version": "2026-11-30-2213",
+   "source": "Hogan Lovells (HLC) - Our thinking",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "secteur",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "Dispositifs médicaux"
+   ],
+   "groupes": [
+    "Termes santé"
+   ],
+   "amende": null,
+   "score_cyber": 0.485,
+   "score_bruit": 0.513,
+   "score": 0.565,
+   "themes": [
+    "ia",
+    "dm_div"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "moyenne",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "texte à portée mondiale",
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "Le document de travail sur la chirurgie robotique FDA porte sur l'autonomie, les risques de téléopération à distance",
+     "resume": "La Food and Drug Administration des États-Unis (FDA) a publié un document de travail sur l'évaluation des avantages-risques dans les dispositifs médicaux robotiques avec des capacités de téléopération..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "6547d4a26404",
+   "titre": "California Regulators Focus on CCPA Opt-Out Compliance",
+   "lien": "https://www.insideprivacy.com/state-privacy/california-regulators-focus-on-ccpa-opt-out-compliance/",
+   "resume": "Recent enforcement actions by California regulators signal continued scrutiny of businesses’ compliance with opt-out requirements under the California Consumer Privacy Act (“CCPA”). On October 29, 2026, California Attorney General Rob Bonta announced a $1.8 million settlement with Lyft, Inc. (“Lyft”). The settlement resolves allegations that Lyft violated the CCPA by allegedly failing to provide consumers...…",
+   "date": "2026-11-24",
+   "date_estimee": false,
+   "detecte_le": "2026-11-25",
+   "version": "2026-11-25-1722",
+   "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "filtre_pertinence": true,
+   "score_cyber": 0.418,
+   "score_bruit": 0.297,
+   "score": 0.418,
+   "themes": [
+    "donnees",
+    "large"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": true,
+   "textes_cles": [
+    "CCPA / CPRA (Californie)"
+   ],
+   "motif": "texte clé : CCPA / CPRA (Californie)",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "Les régulateurs de Californie mettent l'accent sur la conformité au CCPA",
+     "resume": "Les récentes mesures d'application prises par les organismes de réglementation de la Californie indiquent que les entreprises continuent d'examiner la conformité aux exigences de la California Consumer Privacy Act. Le 29 octobre 2026, le procureur général de la Californie Rob Bonta a annoncé un règlement de 1,8 million de dollars avec Lyft, Inc. Le règlement résout les allégations selon lesquelles Lyft aurait violé le CCPA en ne fournissant pas de consommateurs..."
+    }
+   },
+   "echeances": [
+    {
+     "date": "2026-10-29",
+     "approx": false,
+     "extrait": {
+      "en": "…with opt-out requirements under the California Consumer Privacy Act (“CCPA”). On October 29, 2026, California Attorney General Rob Bonta announced a $1.8 million settlement with Lyft,…"
+     }
+    }
+   ],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "af19b3e99189",
+   "titre": "FTC Personalized Pricing Probe: Mark Brennan in Privacy Daily",
+   "lien": "https://www.hlc.com/en/news/ftc-personalized-pricing-probe-mark-brennan-in-privacy-daily",
+   "resume": "Mark Brennan, a global regulatory partner and Global Managing Partner for Digitalization at Hogan Lovells Cadwalader, is featured in Privacy Daily discussing the Federal Trade...",
+   "date": "2026-11-20",
+   "date_estimee": false,
+   "detecte_le": "2026-11-25",
+   "version": "2026-11-25-1722",
+   "source": "Hogan Lovells (HLC) - Our thinking",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "score_cyber": 0.458,
+   "score_bruit": 0.449,
+   "score": 0.458,
+   "themes": [
+    "donnees",
+    "nis2"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "moyenne",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "FTC Sonde personnalisée de prix: Mark Brennan dans l'intimité quotidienne",
+     "resume": "Mark Brennan, un partenaire réglementaire mondial et Global Managing Partner for Digitalization chez Hogan Lovells Cadwalader, est présenté dans Privacy Daily..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "d2e8b02f9c2f",
+   "titre": "HHS Finalizes HIPAA Privacy Rule: Melissa Levine in Privacy Daily",
+   "lien": "https://www.hlc.com/en/news/hhs-finalizes-hipaa-privacy-rule-melissa-levine-in-privacy-daily",
+   "resume": "Melissa Levine, a global regulatory partner at Hogan Lovells Cadwalader, is featured in Privacy Daily discussing the Department of Health and Human Services’ final rule updating the...",
+   "date": "2026-11-20",
+   "date_estimee": false,
+   "detecte_le": "2026-11-25",
+   "version": "2026-11-25-1722",
+   "source": "Hogan Lovells (HLC) - Our thinking",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "HIPAA"
+   ],
+   "groupes": [
+    "Secteur santé : mots clés spécifiques"
+   ],
+   "amende": null,
+   "score_cyber": 0.461,
+   "score_bruit": 0.44,
+   "score": 0.541,
+   "themes": [
+    "donnees"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": true,
+   "textes_cles": [
+    "HIPAA (États-Unis)"
+   ],
+   "motif": "texte clé : HIPAA (États-Unis)",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "HHS Finalise la règle de confidentialité HIPAA : Melissa Levine dans la confidentialité quotidienne",
+     "resume": "Melissa Levine, une partenaire de réglementation mondiale chez Hogan Lovells Cadwalader, est présentée dans Privacy Daily discutant du ministère de la Santé et des Services..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "7566b300cd7c",
+   "titre": "HHS Finalizes Changes to the HIPAA Privacy Rule",
+   "lien": "https://www.insideprivacy.com/health-privacy/hhs-finalizes-changes-to-the-hipaa-privacy-rule/",
+   "resume": "On November 19, 2026, the U.S. Department of Health and Human Services (“HHS”) published a final rule making several changes to the HIPAA Privacy Rule intended to facilitate individuals’ access to protected health information (“PHI”) and care coordination. The final rule adopts many of the changes HHS proposed in January 2021 and also appears to... Continue Reading…",
+   "date": "2026-11-20",
+   "date_estimee": false,
+   "detecte_le": "2026-11-23",
+   "version": "2026-11-23-1601",
+   "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "HIPAA"
+   ],
+   "groupes": [
+    "Secteur santé : mots clés spécifiques"
+   ],
+   "amende": null,
+   "filtre_pertinence": true,
+   "score_cyber": 0.419,
+   "score_bruit": 0.446,
+   "score": 0.499,
+   "themes": [
+    "donnees"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": true,
+   "textes_cles": [
+    "HIPAA (États-Unis)"
+   ],
+   "motif": "texte clé : HIPAA (États-Unis)",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "HHS Finalise les modifications apportées à la règle de confidentialité HIPAA",
+     "resume": "Le 19 novembre 2026, le Department of Health and Human Services des États-Unis a publié une règle finale qui apporte plusieurs modifications à la règle de confidentialité HIPAA visant à faciliter l'accès des personnes à des renseignements médicaux protégés et à la coordination des soins. La règle finale adopte beaucoup des changements HHS proposés en janvier 2021 et semble également... Continue Reading..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "1a47a76ea059",
+   "titre": "HHS finalizes long-awaited HIPAA Privacy Rule changes: What regulated entities need to know",
+   "lien": "https://www.hlc.com/en/publications/hhs-finalizes-longawaited-hipaa-privacy-rule-changes-what-regulated-entities-need-to-know",
+   "resume": "New changes to HIPAA will require regulated entities to modify their policies, processes, notices, and implement new compliance measures and documentation. The HHS Office for Civil Rights...",
+   "date": "2026-11-19",
+   "date_estimee": false,
+   "detecte_le": "2026-11-23",
+   "version": "2026-11-23-1601",
+   "source": "Hogan Lovells (HLC) - Our thinking",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "HIPAA"
+   ],
+   "groupes": [
+    "Secteur santé : mots clés spécifiques"
+   ],
+   "amende": null,
+   "score_cyber": 0.46,
+   "score_bruit": 0.329,
+   "score": 0.54,
+   "themes": [
+    "donnees"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": true,
+   "textes_cles": [
+    "HIPAA (États-Unis)"
+   ],
+   "motif": "texte clé : HIPAA (États-Unis)",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "HHS finalise les changements de règles de confidentialité de HIPAA tant attendus : Ce que les entités réglementées doivent savoir",
+     "resume": "De nouveaux changements à HIPAA obligeront les entités réglementées à modifier leurs politiques, leurs processus, leurs avis et à mettre en oeuvre de nouvelles mesures de conformité et de nouveaux documents. Le Bureau des droits civils HHS..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "f516aeff1d0b",
+   "titre": "Pennsylvania Enacts Artificial Intelligence Deceptive Advertising Act",
+   "lien": "https://www.insideprivacy.com/artificial-intelligence/pennsylvania-enacts-artificial-intelligence-deceptive-advertising-act/",
+   "resume": "On October 22, 2026, the Governor of Pennsylvania signed the Artificial Intelligence Deceptive Advertising Act (Senate Bill 806) (“Act”) into law. The Act joins a growing number of state laws focused on the use of AI in advertising. However, unlike the laws in New York and California, Pennsylvania’s disclosure requirement is not limited to AI-generated... Continue Reading…",
+   "date": "2026-11-09",
+   "date_estimee": false,
+   "detecte_le": "2026-11-18",
+   "version": "2026-11-18-1016",
+   "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "filtre_pertinence": true,
+   "score_cyber": 0.485,
+   "score_bruit": 0.352,
+   "score": 0.485,
+   "themes": [
+    "ia"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "moyenne",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "statut": "projet",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "Pennsylvania entérine l'intelligence artificielle Loi sur la publicité trompeuse",
+     "resume": "Le 22 octobre 2026, le gouverneur de Pennsylvanie a signé la loi sur la publicité trompeuse en matière d'intelligence artificielle (projet de loi du Sénat 806). La loi rejoint un nombre croissant de lois de l'État axées sur l'utilisation de IA dans la publicité. Cependant, contrairement aux lois de New York et de Californie, l'exigence de divulgation de la Pennsylvanie n'est pas limitée à AI-generated... Continue Reading..."
+    }
+   },
+   "echeances": [
+    {
+     "date": "2026-10-22",
+     "approx": false,
+     "extrait": {
+      "fr": "Pennsylvania entérine l'intelligence artificielle Loi sur la publicité trompeuse. Le 22 octobre 2026, le gouverneur de Pennsylvanie a signé la loi sur la publicité trompeuse en matière…"
+     },
+     "publication": true
+    }
+   ],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "5e31ebc428c8",
+   "titre": "Your HIPAA compliance program is about to change",
+   "lien": "https://www.hlc.com/en/publications/your-hipaa-compliance-program-is-about-to-change",
+   "resume": "For years, HIPAA Privacy Rule compliance has been a relatively stable exercise. That may be about to change. The U.S. Department of Health and Human Services (HHS) appears poised to...",
+   "date": "2026-09-22",
+   "date_estimee": false,
+   "detecte_le": "2026-11-18",
+   "version": "2026-11-18-1016",
+   "source": "Hogan Lovells (HLC) - Our thinking",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "HIPAA"
+   ],
+   "groupes": [
+    "Secteur santé : mots clés spécifiques"
+   ],
+   "amende": null,
+   "score_cyber": 0.385,
+   "score_bruit": 0.336,
+   "score": 0.465,
+   "themes": [
+    "donnees",
+    "sante_donnees"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": true,
+   "textes_cles": [
+    "HIPAA (États-Unis)"
+   ],
+   "motif": "texte clé : HIPAA (États-Unis)",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "Votre programme de conformité HIPAA va changer",
+     "resume": "Depuis des années, la conformité aux règles de confidentialité HIPAA est un exercice relativement stable. C'est peut-être sur le point de changer. Le Department of Health and Human Services (HHS) des États-Unis semble..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "0d4aee6ed993",
+   "titre": "CPPA Proposes Amendments to Opt-Out Preference Signal Regulations",
+   "lien": "https://www.insideprivacy.com/ccpa/cppa-proposes-amendments-to-opt-out-preference-signal-regulations/",
+   "resume": "The California Privacy Protection Agency (“CPPA” or “Agency”) staff has released a package of proposed amendments to the California Consumer Privacy Act (“CCPA”) regulations governing opt-out preference signals (“OOPS”). The proposal would expressly identify the Global Privacy Control (“GPC”) as an example of a signal that businesses selling or sharing personal information must process as... Continue Reading…",
+   "date": "2026-11-04",
+   "date_estimee": false,
+   "detecte_le": "2026-11-09",
+   "version": "2026-11-09-1000",
+   "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [
+    "amendment"
+   ],
+   "groupes": [
+    "Nouveaux textes réglementaires"
+   ],
+   "amende": null,
+   "filtre_pertinence": true,
+   "score_cyber": 0.427,
+   "score_bruit": 0.371,
+   "score": 0.457,
+   "themes": [
+    "donnees",
+    "fournisseurs_publics"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": true,
+   "textes_cles": [
+    "CCPA / CPRA (Californie)"
+   ],
+   "motif": "texte clé : CCPA / CPRA (Californie)",
+   "statut": "projet",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "CPPA Propose des modifications au Règlement sur les signaux de préférences de retrait",
+     "resume": "Le personnel de l'Agence de protection de la vie privée de la Californie a publié un ensemble de modifications proposées aux règlements de la California Consumer Privacy Act ('CCPA') régissant les signaux de préférence opt-out ('OOPS'). La proposition identifierait expressément le Contrôle global de la confidentialité (....GPC/) comme un exemple de signal que les entreprises qui vendent ou partagent des renseignements personnels doivent traiter comme... Continue Reading..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "1670df3a8975",
+   "titre": "New AI Transparency Requirements Enacted for Advertisers and Deployers",
+   "lien": "https://www.insideprivacy.com/advertising-marketing/new-ai-transparency-requirements-enacted-for-advertisers-and-deployers/",
+   "resume": "State legislatures have passed new laws focused on disclosing the use of AI in advertisements or depictions of individuals. On September 16, California Governor Gavin Newsom signed SB 1050, a new law requiring disclosures when certain advertisements prominently feature a “synthetic performer.” This was one of several AI-related measures signed by Governor Newsom this year,... Continue Reading…",
+   "date": "2026-10-14",
+   "date_estimee": false,
+   "detecte_le": "2026-10-30",
+   "version": "2026-10-30-1705",
+   "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "filtre_pertinence": true,
+   "score_cyber": 0.627,
+   "score_bruit": 0.405,
+   "score": 0.627,
+   "themes": [
+    "ia"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "Nouvelles exigences de transparence IA pour les annonceurs et les déployers",
+     "resume": "Les parlements des États ont adopté de nouvelles lois visant à divulguer l'utilisation de IA dans les publicités ou les représentations de particuliers. Le 16 septembre, le gouverneur de la Californie Gavin Newsom a signé SB 1050, une nouvelle loi exigeant des divulgations lorsque certaines annonces présentent en évidence un interprète --synthétique. C'était l'une des mesures AI-related signées par le gouverneur Newsom cette année,... Continue Reading..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "5944b0b8d465",
+   "titre": "CISA Submits Final CIRCIA Rule for OMB Review",
+   "lien": "https://www.insideprivacy.com/critical-infrastructure/cisa-submits-final-circia-rule-for-omb-review/",
+   "resume": "On October 1, 2026, the U.S. Cybersecurity and Infrastructure Security Agency (“CISA”) submitted a draft of the Final Rule implementing the Cyber Incident Reporting for Critical Infrastructure Act of 2022 (“CIRCIA”) to the Office of Information and Regulatory Affairs (“OIRA”) for interagency review, marking one of the final steps before the Final Rule will be... Continue Reading…",
+   "date": "2026-10-09",
+   "date_estimee": false,
+   "detecte_le": "2026-10-30",
+   "version": "2026-10-30-1705",
+   "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "autres",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "Notification d'incident"
+   ],
+   "groupes": [
+    "Termes multilingues"
+   ],
+   "amende": null,
+   "filtre_pertinence": true,
+   "score_cyber": 0.57,
+   "score_bruit": 0.509,
+   "score": 0.65,
+   "themes": [
+    "nis2",
+    "normes"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "statut": "projet",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "CISA présente la règle finale CIRCIA pour l'examen OMB",
+     "resume": "Le 1er octobre 2026, l'Agence américaine pour la cybersécurité et la sécurité des infrastructures a soumis une ébauche de la règle finale mettant en œuvre la CyberIncident Reporting for Critical Infrastructure Act de 2022 (=CIRCIA=) au Bureau de l'information et des affaires réglementaires (==OIRA=) pour examen interagence, marquant l'une des dernières étapes avant la règle finale... Continue Reading..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "12bc0bced639",
+   "titre": "California Governor Signs Over 20 AI-related Bills into Law",
+   "lien": "https://www.insideprivacy.com/artificial-intelligence/california-governor-signs-over-20-ai-related-bills-into-law/",
+   "resume": "Governor Gavin Newsom of California signed over 20 AI-related bills into law in the final days of September. Several of these bills address topics such as frontier model and generative AI oversight, AI transparency, and new requirements for use of AI in particular industries, described below. In addition to these bills, Governor Newsom also signed... Continue Reading…",
+   "date": "2026-10-06",
+   "date_estimee": false,
+   "detecte_le": "2026-10-30",
+   "version": "2026-10-30-1705",
+   "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "filtre_pertinence": true,
+   "score_cyber": 0.59,
+   "score_bruit": 0.354,
+   "score": 0.59,
+   "themes": [
+    "ia"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "Le gouverneur de Californie signe plus de 20 projets de loi AI-related",
+     "resume": "Le gouverneur Gavin Newsom de Californie a signé plus de 20 projets de loi AI-related dans les derniers jours de septembre. Plusieurs de ces projets de loi traitent de sujets tels que le modèle de frontière et la surveillance générique IA, la transparence IA et les nouvelles exigences relatives à l'utilisation de IA dans des industries particulières, décrites ci-dessous. En plus de ces projets de loi, le gouverneur Newsom a également signé... Continue Reading..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "dd3119ef7ae8",
+   "titre": "New California AI Employment Laws: Key Requirements for Employers",
+   "lien": "https://www.insideprivacy.com/state-privacy/new-california-ai-employment-laws-key-requirements-for-employers/",
+   "resume": "On September 30, California Governor Gavin Newsom signed three laws that will regulate the use of AI in the employment context, starting in the new year. Below, we briefly summarize these developments, which we discuss in greater detail in our prior blog post. These laws join an existing body of California AI employment regulations. SB... Continue Reading…",
+   "date": "2026-10-02",
+   "date_estimee": false,
+   "detecte_le": "2026-10-30",
+   "version": "2026-10-30-1705",
+   "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "filtre_pertinence": true,
+   "score_cyber": 0.552,
+   "score_bruit": 0.366,
+   "score": 0.552,
+   "themes": [
+    "ia"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "New California IA Loi sur l'emploi : Exigences clés pour les employeurs",
+     "resume": "Le 30 septembre, le gouverneur de Californie Gavin Newsom a signé trois lois qui régiront l'utilisation de IA dans le contexte de l'emploi, à compter de la nouvelle année. Ci-dessous, nous résumons brièvement ces développements, dont nous discutons plus en détail dans notre blog précédent. Ces lois rejoignent un organisme de réglementation de l'emploi de la Californie IA. SB... Continuer la lecture..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "74419c2b9660",
+   "titre": "Key Takeaways for Private Sector Entities from the FBI’s New Cyber Strategy",
+   "lien": "https://www.insideprivacy.com/u-s-national-cybersecurity-strategy/key-takeaways-for-private-sector-entities-from-the-fbis-new-cyber-strategy/",
+   "resume": "On September 9, 2026, the U.S. Federal Bureau of Investigation (“FBI”) announced the publication of the FBI Cyber Strategy (the “Strategy”). The Strategy, which “provides a roadmap for defending the American people and the nation’s critical infrastructure in cyberspace,” is broken into four pillars: The Strategy may be of interest to organizations as they develop... Continue Reading…",
+   "date": "2026-09-30",
+   "date_estimee": false,
+   "detecte_le": "2026-10-30",
+   "version": "2026-10-30-1705",
+   "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "filtre_pertinence": true,
+   "score_cyber": 0.563,
+   "score_bruit": 0.54,
+   "score": 0.563,
+   "themes": [
+    "nis2"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "moyenne",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "Takeaways clés pour les entités du secteur privé de la nouvelle stratégie Cyber FBI",
+     "resume": "Le 9 septembre 2026, le Federal Bureau of Investigation des États-Unis a annoncé la publication de la cyberstratégie FBI (la stratégie). La Stratégie, qui fournit une feuille de route pour la défense du peuple américain et des infrastructures essentielles de la nation dans le cyberespace, se divise en quatre piliers: La Stratégie peut intéresser les organisations au fur et à mesure... Continuer la lecture..."
     }
    },
    "echeances": [],

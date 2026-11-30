@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-11-25T17:22+00:00",
+ "mise_a_jour": "2026-11-30T22:13+00:00",
  "glossaire": {
   "ΓΚΠΔ": {
    "langues": [
@@ -149,14 +149,14 @@
    "groupe": "textes",
    "fr": "Cyber Resilience Act (CRA)",
    "en": "Cyber Resilience Act (CRA)",
-   "nb_articles": 197,
+   "nb_articles": 199,
    "exemple": {
-    "date": "2026-11-25",
-    "lien": "https://www.recht.bund.de/eli/bund/bgbl-1/2026/355",
-    "titre": "Gesetz zur Durchführung der Verordnung (EU) 2024/2847 über horizontale Cybersicherheitsanforderungen für Produkte mit digitalen Elementen (Cyberresilienz-Verordnung)",
-    "langue": "de",
-    "titre_fr": "Loi d'application du règlement (UE) 2024/2847 sur les exigences horizontales en matière de cybersécurité pour les produits à éléments numériques (Règlement sur la cyberrésilience)",
-    "titre_en": "Act implementing Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital elements (Cyberresilience Regulation)"
+    "date": "2026-11-30",
+    "lien": "https://www.security.nl/posting/963678/Minister%3A+koelsystemen+vallen+onder+CRA-wet%2C+maar+niet+als+kritiek+product?channel=rss",
+    "titre": "Minister: koelsystemen vallen onder CRA-wet, maar niet als kritiek product",
+    "langue": "nl",
+    "titre_fr": "Ministre : Les systèmes de refroidissement relèvent de CRA-wet, mais pas en tant que produit essentiel",
+    "titre_en": "Minister: Cooling systems fall under CRA-wet, but not as a critical product"
    }
   },
   {
@@ -164,7 +164,7 @@
    "groupe": "textes",
    "fr": "NIS2",
    "en": "NIS2",
-   "nb_articles": 92,
+   "nb_articles": 93,
    "exemple": {
     "date": "2026-11-23",
     "lien": "https://www.hwsw.hu/go/hw6af45cafcf9a4",
@@ -179,13 +179,13 @@
    "groupe": "textes",
    "fr": "AI Act (règlement IA)",
    "en": "AI Act",
-   "nb_articles": 82,
+   "nb_articles": 85,
    "exemple": {
-    "date": "2026-11-25",
-    "lien": "https://digital-strategy.ec.europa.eu/en/news/ai-act-scientific-panel-holds-second-regular-meeting",
-    "titre": "AI Act scientific panel holds second regular meeting",
+    "date": "2026-11-27",
+    "lien": "https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk",
+    "titre": "Call for participants: workshop on embedded evaluations of GPAI models with systemic risk",
     "langue": "en",
-    "titre_fr": "Le groupe scientifique de la loi IA tient une deuxième réunion ordinaire",
+    "titre_fr": "Appel aux participants : atelier sur les évaluations intégrées des modèles GPAI présentant un risque systémique",
     "titre_en": ""
    }
   },
@@ -194,14 +194,14 @@
    "groupe": "textes",
    "fr": "RGPD",
    "en": "GDPR",
-   "nb_articles": 72,
+   "nb_articles": 77,
    "exemple": {
-    "date": "2026-11-25",
-    "lien": "https://iapp.org/news/a/how-to-track-ai-use-and-meet-gdpr-obligations-effectively",
-    "titre": "How to track AI use and meet GDPR obligations effectively",
-    "langue": "en",
-    "titre_fr": "Comment suivre efficacement l'utilisation de IA et respecter les obligations de RGPD",
-    "titre_en": ""
+    "date": "2026-11-30",
+    "lien": "https://www.ictrecht.nl/blog/adverteren-tijdens-de-feestdagen-4-privacy-aandachtspunten",
+    "titre": "Blog 30 november 2026 Data & privacy AVG Adverteren tijdens de feestdagen: 4 privacy-aandachtspunten Lees meer",
+    "langue": "nl",
+    "titre_fr": "Blog 30 novembre 2026 Données et confidentialité RGPD Publicité pendant les vacances: 4 points de confidentialité Lire plus",
+    "titre_en": "Blog 30 November 2026 Data & privacy GDPR Advertising during the holidays: 4 privacy points Read more"
    }
   },
   {
@@ -209,14 +209,14 @@
    "groupe": "textes",
    "fr": "Cybersecurity Act (certification UE)",
    "en": "Cybersecurity Act (EU certification)",
-   "nb_articles": 28,
+   "nb_articles": 29,
    "exemple": {
-    "date": "2026-10-21",
-    "lien": "https://www.lupa.cz/aktuality/jak-zvladnout-novy-zakon-o-kyberbezpecnosti-stat-ukazal-jak-spravne-nastavit-rizeni-rizik/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-    "titre": "Jak zvládnout nový zákon o kyberbezpečnosti? Stát ukázal, jak správně nastavit řízení rizik",
+    "date": "2026-10-26",
+    "lien": "https://www.lupa.cz/aktuality/pozor-na-cast-noveho-zakona-ceskym-firmam-hrozi-nuceny-prodej-podilu-i-stopka-pro-investory/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+    "titre": "Pozor na část nového zákona. Českým firmám hrozí nucený prodej podílu i stopka pro investory",
     "langue": "cs",
-    "titre_fr": "Comment gérer la nouvelle loi sur la cybersécurité? L'État a montré comment bien gérer les risques",
-    "titre_en": "How to handle the new cyber security bill? State has shown how to properly set risk management"
+    "titre_fr": "Méfiez-vous d'une nouvelle loi. Les entreprises tchèques sont menacées par la vente forcée d'actions et arrêtent le signe pour les investisseurs",
+    "titre_en": "Watch out for some new law. Czech companies are threatened by forced sale of shares and stop sign for investors"
    }
   },
   {
@@ -254,7 +254,7 @@
    "groupe": "textes",
    "fr": "Omnibus numérique",
    "en": "Digital Omnibus",
-   "nb_articles": 11,
+   "nb_articles": 12,
    "exemple": {
     "date": "2026-11-19",
     "lien": "https://iapp.org/news/a/one-year-on-digital-omnibus-may-face-delays",
@@ -400,6 +400,21 @@
    }
   },
   {
+   "code": "NIST",
+   "groupe": "textes",
+   "fr": "NIST (CSF, SP 800)",
+   "en": "NIST (CSF, SP 800)",
+   "nb_articles": 4,
+   "exemple": {
+    "date": "2026-11-19",
+    "lien": "https://csrc.nist.gov/pubs/sp/1800/42/2pd",
+    "titre": "SP 1800-42, Digital Identities – Mobile Driver’s License (mDL)2nd Public Draft",
+    "langue": "en",
+    "titre_fr": "SP 1800-42, Identités numériques – Licence de pilote mobile (mDL)2e ébauche publique",
+    "titre_en": ""
+   }
+  },
+  {
    "code": "MDR",
    "groupe": "textes",
    "fr": "MDR (dispositifs médicaux)",
@@ -457,21 +472,6 @@
     "langue": "fr",
     "titre_fr": "",
     "titre_en": "HDS certification scheme v2.1 announced by the French Digital Health Agency (ANS)"
-   }
-  },
-  {
-   "code": "NIST",
-   "groupe": "textes",
-   "fr": "NIST (CSF, SP 800)",
-   "en": "NIST (CSF, SP 800)",
-   "nb_articles": 3,
-   "exemple": {
-    "date": "2026-09-24",
-    "lien": "https://www.incibe.es/incibe-cert/blog/mapping-entre-el-nist-fw-y-la-iec-62443-2-1",
-    "titre": "Mapping entre el NIST FW y la IEC 62443 2-1",
-    "langue": "es",
-    "titre_fr": "Cartographie entre NIST FW et IEC 62443 2-1",
-    "titre_en": "Mapping between NIST FW and IEC 62443 2-1"
    }
   },
   {
@@ -644,13 +644,13 @@
    "groupe": "autorites",
    "fr": "CEPD / EDPB",
    "en": "EDPB",
-   "nb_articles": 64,
+   "nb_articles": 65,
    "exemple": {
-    "date": "2026-11-19",
-    "lien": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-private-individual-for-credit-check-and-publication-of-personal-data_en",
-    "titre": "Norwegian DPA fines private individual for credit check and publication of personal data without a lawful basis",
+    "date": "2026-11-25",
+    "lien": "https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en",
+    "titre": "Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches",
     "langue": "en",
-    "titre_fr": "Norwegian DPA amende une personne privée pour vérification du crédit et publication de données personnelles sans base légale",
+    "titre_fr": "Hellenic DPA amende Téléperformance Grèce EUR 100 000 pour violation RGPD",
     "titre_en": ""
    }
   },
@@ -659,14 +659,14 @@
    "groupe": "autorites",
    "fr": "NCSC (Royaume-Uni, Pays-Bas, Suisse…)",
    "en": "NCSC (UK, NL, CH…)",
-   "nb_articles": 52,
+   "nb_articles": 53,
    "exemple": {
-    "date": "2026-11-18",
-    "lien": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-atlassian-producten-installeer-de-updates",
-    "titre": "Kwetsbaarheden in Atlassian-producten: installeer de updates",
-    "langue": "nl",
-    "titre_fr": "Vulnérabilités dans les produits Atlassian : installer les mises à jour",
-    "titre_en": "Vulnerabilities in Atlassian products: install the updates"
+    "date": "2026-11-27",
+    "lien": "https://www.ncsc.se/sv/aktuellt/ai-assisterade-cyberangrepp/",
+    "titre": "AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete",
+    "langue": "sv",
+    "titre_fr": "La cyberattaque AI-assisterade et l'importance de la cybersécurité de base",
+    "titre_en": "AI-assisterade cyber attack and the importance of basic cybersecurity"
    }
   },
   {
@@ -674,7 +674,7 @@
    "groupe": "autorites",
    "fr": "CNIL",
    "en": "CNIL",
-   "nb_articles": 49,
+   "nb_articles": 51,
    "exemple": {
     "date": "2026-11-24",
     "lien": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
@@ -715,6 +715,21 @@
    }
   },
   {
+   "code": "Garante",
+   "groupe": "autorites",
+   "fr": "Garante privacy (Italie)",
+   "en": "Garante privacy (Italy)",
+   "nb_articles": 24,
+   "exemple": {
+    "date": "2026-11-17",
+    "lien": "https://www.gpdp.it/garante/doc.jsp?ID=Sanzionata Techpartner per 25mila euro: violati i diritti di un ex dipendente",
+    "titre": "Sanzionata Techpartner per 25mila euro: violati i diritti di un ex dipendente",
+    "langue": "it",
+    "titre_fr": "Techpartner sanctionné pour 25 mille euros: a violé les droits d'un ancien employé",
+    "titre_en": "Sanctioned Techpartner for 25 thousand euros: violated the rights of a former employee"
+   }
+  },
+  {
    "code": "NÚKIB",
    "groupe": "autorites",
    "fr": "NÚKIB (Tchéquie)",
@@ -745,33 +760,18 @@
    }
   },
   {
-   "code": "Garante",
-   "groupe": "autorites",
-   "fr": "Garante privacy (Italie)",
-   "en": "Garante privacy (Italy)",
-   "nb_articles": 22,
-   "exemple": {
-    "date": "2026-11-17",
-    "lien": "https://www.gpdp.it/garante/doc.jsp?ID=Sanzionata Techpartner per 25mila euro: violati i diritti di un ex dipendente",
-    "titre": "Sanzionata Techpartner per 25mila euro: violati i diritti di un ex dipendente",
-    "langue": "it",
-    "titre_fr": "Techpartner sanctionné pour 25 mille euros: a violé les droits d'un ancien employé",
-    "titre_en": "Sanctioned Techpartner for 25 thousand euros: violated the rights of a former employee"
-   }
-  },
-  {
    "code": "NKI",
    "groupe": "autorites",
    "fr": "NKI (Hongrie)",
    "en": "NKI (Hungary)",
-   "nb_articles": 14,
+   "nb_articles": 20,
    "exemple": {
-    "date": "2026-11-23",
-    "lien": "https://nki.gov.hu/it-biztonsag/hirek/ujabb-vedelmi-megoldas-erkezik-a-signalra/",
-    "titre": "Újabb védelmi megoldás érkezik a Signalra",
+    "date": "2026-11-27",
+    "lien": "https://nki.gov.hu/it-biztonsag/hirek/svajci-es-olasz-riasztas-az-automatizalt-mi-alapu-kibertamadasok-miatt/",
+    "titre": "Svájci és olasz riasztás az automatizált, MI-alapú kibertámadások miatt",
     "langue": "hu",
-    "titre_fr": "Une autre solution de défense pour les signaux.",
-    "titre_en": "Another defense solution for the Signals."
+    "titre_fr": "Alerte suisse et italienne pour les cyberattaques automatisées MI-alapú",
+    "titre_en": "Swiss and Italian alert for automated MI-alapú cyber attacks"
    }
   },
   {
@@ -779,14 +779,14 @@
    "groupe": "autorites",
    "fr": "MCF / MSB (Suède)",
    "en": "MCF / MSB (Sweden)",
-   "nb_articles": 13,
+   "nb_articles": 14,
    "exemple": {
-    "date": "2026-09-14",
-    "lien": "https://www.ncsc.se/sv/aktuellt/inga-storre-informations--eller-cyberangrepp-mot-svenska-valet/",
-    "titre": "Inga större informations- eller cyberangrepp mot svenska valet",
+    "date": "2026-11-27",
+    "lien": "https://www.ncsc.se/sv/aktuellt/ai-assisterade-cyberangrepp/",
+    "titre": "AI-assisterade cyberangrepp och vikten av grundläggande cybersäkerhetsarbete",
     "langue": "sv",
-    "titre_fr": "Aucune information importante ou cyberattaque contre les élections suédoises",
-    "titre_en": "No major information or cyber attacks against Swedish elections"
+    "titre_fr": "La cyberattaque AI-assisterade et l'importance de la cybersécurité de base",
+    "titre_en": "AI-assisterade cyber attack and the importance of basic cybersecurity"
    }
   },
   {
@@ -835,6 +835,21 @@
    }
   },
   {
+   "code": "BSI",
+   "groupe": "autorites",
+   "fr": "BSI (Allemagne)",
+   "en": "BSI (Germany)",
+   "nb_articles": 10,
+   "exemple": {
+    "date": "2026-11-04",
+    "lien": "https://nki.gov.hu/it-biztonsag/hirek/apple-kibertamadasok/",
+    "titre": "Az Apple kibertámadásokról küld figyelmeztetést a német politikusoknak",
+    "langue": "hu",
+    "titre_fr": "Apple envoie un avertissement aux politiciens allemands sur les cyberattaques",
+    "titre_en": "Apple sends a warning to German politicians about cyber attacks"
+   }
+  },
+  {
    "code": "CNPD",
    "groupe": "autorites",
    "fr": "CNPD (Portugal / Luxembourg)",
@@ -850,18 +865,18 @@
    }
   },
   {
-   "code": "BSI",
+   "code": "PTS",
    "groupe": "autorites",
-   "fr": "BSI (Allemagne)",
-   "en": "BSI (Germany)",
+   "fr": "PTS (Suède)",
+   "en": "PTS (Sweden)",
    "nb_articles": 9,
    "exemple": {
-    "date": "2026-09-25",
-    "lien": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/CRA-Konformitaet_BSI_DAkkS_260925.html",
-    "titre": "CRA-Konformität: BSI und DAkkS schaffen Prüfkompetenz für die Cybersicherheit",
-    "langue": "de",
-    "titre_fr": "CRA-Konformität: BSI et DAkkS créent une expertise d'audit pour la cybersécurité",
-    "titre_en": "CRA-Konformität: BSI and DAkkS create audit expertise for cybersecurity"
+    "date": "2026-11-01",
+    "lien": "https://pts.se/nyheter-och-pressmeddelanden/fran-1-november-2026-far-foretag-lamna-viss-information-till-pts-pa-svenska-eller-engelska/",
+    "titre": "Från 1 november 2026 får företag lämna viss information till PTS på svenska eller engelska",
+    "langue": "sv",
+    "titre_fr": "À partir du 1er novembre 2026, les entreprises peuvent fournir certaines informations à PTS en suédois ou en anglais.",
+    "titre_en": "From 1 November 2026, companies may provide certain information to PTS in Swedish or English."
    }
   },
   {
@@ -925,18 +940,18 @@
    }
   },
   {
-   "code": "PTS",
+   "code": "AEPD",
    "groupe": "autorites",
-   "fr": "PTS (Suède)",
-   "en": "PTS (Sweden)",
-   "nb_articles": 8,
+   "fr": "AEPD (Espagne)",
+   "en": "AEPD (Spain)",
+   "nb_articles": 7,
    "exemple": {
-    "date": "2026-10-19",
-    "lien": "https://pts.se/nyheter-och-pressmeddelanden/remissvar-pa-eu-kommissionens-forslag-till-forordning-om-moln-och-ai/",
-    "titre": "Remissvar på EU-kommissionens förslag till förordning om moln och AI",
-    "langue": "sv",
-    "titre_fr": "Responsabilité de la proposition EU-kommissionens pour un règlement cloud et IA",
-    "titre_en": "Responsibility of EU-kommissionens proposal for a cloud and AI regulation"
+    "date": "2026-10-28",
+    "lien": "https://www.redseguridad.com/actualidad/proteccion-de-datos-actualidad/la-aepd-supera-las-notificaciones-recibidas-de-brechas-de-datos-personales-del-ano-pasado-durante-el-primer-semestre-de-2026_20261028.html",
+    "titre": "La AEPD supera las notificaciones recibidas de brechas de datos personales del año pasado durante el primer semestre de 2026",
+    "langue": "es",
+    "titre_fr": "Le AEPD l'emporte sur les notifications reçues de l'an dernier au cours du premier semestre de 2026.",
+    "titre_en": "The AEPD outweighs notifications received from personal data gaps from last year during the first half of 2026"
    }
   },
   {
@@ -970,6 +985,21 @@
    }
   },
   {
+   "code": "AI Office",
+   "groupe": "autorites",
+   "fr": "Bureau de l'IA (UE)",
+   "en": "EU AI Office",
+   "nb_articles": 6,
+   "exemple": {
+    "date": "2026-11-27",
+    "lien": "https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk",
+    "titre": "Call for participants: workshop on embedded evaluations of GPAI models with systemic risk",
+    "langue": "en",
+    "titre_fr": "Appel aux participants : atelier sur les évaluations intégrées des modèles GPAI présentant un risque systémique",
+    "titre_en": ""
+   }
+  },
+  {
    "code": "ANS",
    "groupe": "autorites",
    "fr": "Agence du numérique en santé",
@@ -1000,33 +1030,33 @@
    }
   },
   {
-   "code": "AEPD",
+   "code": "ICO",
    "groupe": "autorites",
-   "fr": "AEPD (Espagne)",
-   "en": "AEPD (Spain)",
+   "fr": "ICO (Royaume-Uni)",
+   "en": "ICO (UK)",
    "nb_articles": 6,
    "exemple": {
-    "date": "2026-10-01",
-    "lien": "https://www.cnpd.pt/comunicacao-publica/noticias/cnpd-e-aepd-reforcam-cooperacao-e-partilham-experiencias-sobre-os-desafios-da-utilizacao-da-inteligencia-artificial-na-protecao-de-dados-pessoais/",
-    "titre": "01/10/2026 CNPD e AEPD reforçam cooperação e partilham experiências sobre os desafios da utilização da inteligência artificial na proteção de dados pessoais",
-    "langue": "pt",
-    "titre_fr": "01/10/2026 CNPD et AEPD renforcent la coopération et échangent des expériences sur les défis de l'utilisation de l'intelligence artificielle dans la protection des données personnelles",
-    "titre_en": "01/10/2026 CNPD and AEPD reinforce cooperation and share experiences on the challenges of using artificial intelligence in the protection of personal data"
+    "date": "2026-11-26",
+    "lien": "https://www.infosecurity-magazine.com/news/home-office-reprimanded-gdpr/",
+    "titre": "Home Office Reprimanded After GDPR Failure at the Border",
+    "langue": "en",
+    "titre_fr": "Ministère de l'Intérieur réprimandé après une défaillance de RGPD à la frontière",
+    "titre_en": ""
    }
   },
   {
-   "code": "AI Office",
+   "code": "Datatilsynet",
    "groupe": "autorites",
-   "fr": "Bureau de l'IA (UE)",
-   "en": "EU AI Office",
-   "nb_articles": 5,
+   "fr": "Datatilsynet (Norvège, Danemark)",
+   "en": "Datatilsynet (Norway, Denmark)",
+   "nb_articles": 6,
    "exemple": {
-    "date": "2026-10-21",
-    "lien": "https://digital-strategy.ec.europa.eu/en/library/requirements-qualified-independent-external-evaluators-general-purpose-ai-models",
-    "titre": "Requirements for qualified independent external evaluators of General-Purpose AI models",
-    "langue": "en",
-    "titre_fr": "Exigences pour les évaluateurs externes indépendants qualifiés des modèles IA à usage général",
-    "titre_en": ""
+    "date": "2026-11-26",
+    "lien": "https://www.version2.dk/artikel/ny-ai-broeler-i-nyborg-vaekker-bekymring-der-er-formentlig-ogsaa-tale-om-flere-databrud",
+    "titre": "Ny AI-brøler i Nyborg vækker bekymring: »Der er formentlig også tale om flere databrud«",
+    "langue": "da",
+    "titre_fr": "Le nouveau AI-brøler à Nyborg est préoccupant: \"Il y a probablement aussi plus de violations de données\"",
+    "titre_en": "New AI-brøler in Nyborg causes concern: \"There are probably also more data breaches\""
    }
   },
   {
@@ -1045,33 +1075,18 @@
    }
   },
   {
-   "code": "ICO",
+   "code": "HDPA",
    "groupe": "autorites",
-   "fr": "ICO (Royaume-Uni)",
-   "en": "ICO (UK)",
+   "fr": "Autorité grecque de protection des données",
+   "en": "Hellenic DPA",
    "nb_articles": 5,
    "exemple": {
-    "date": "2026-10-29",
-    "lien": "https://digitalpolicyalert.org/event/45261-information-commissions-office-adopted-updated-guidance-on-special-category-data-under-data-use-and-access-act",
-    "titre": "Information Commission’s Office adopted updated guidance on special category data under Data (Use and Access) Act",
-    "langue": "en",
-    "titre_fr": "Commission de l'information Le Bureau a adopté des directives actualisées sur les données de catégorie spéciale en vertu de la Loi sur les données (utilisation et accès)",
-    "titre_en": ""
-   }
-  },
-  {
-   "code": "Datatilsynet",
-   "groupe": "autorites",
-   "fr": "Datatilsynet (Norvège, Danemark)",
-   "en": "Datatilsynet (Norway, Denmark)",
-   "nb_articles": 5,
-   "exemple": {
-    "date": "2026-11-16",
-    "lien": "https://www.version2.dk/artikel/tilsyn-gaar-haardt-til-regeringens-ai-lov-der-skal-saette-persondataen-fri-her-er-de-tre-vigtigste",
-    "titre": "Tilsyn går hårdt til regeringens AI-lov, der skal sætte persondataen fri: Her er de tre vigtigste kritikpunkter",
-    "langue": "da",
-    "titre_fr": "La surveillance est difficile au AI-lov du gouvernement pour libérer les données personnelles: Voici les trois principales critiques",
-    "titre_en": "Oversight goes hard to the government's AI-lov to free the personal data: Here are the three main criticisms"
+    "date": "2026-10-20",
+    "lien": "https://www.dpa.gr/el/enimerwtiko/prakseisArxis/parabiasi-tis-arhis-tis-nomimotitas-toy-arthroy-5-par-1-stoih-toy-gkpd",
+    "titre": "Παραβίαση της αρχής της νομιμότητας του άρθρου 5 παρ. 1 στοιχ. α’ του ΓΚΠΔ από την εταιρεία με την επωνυμία ΑΜΕΡΙΚΑΝ ΚΟΜΠΙΟΥΤΕΡΣ ΚΑΙ ΕΝΤΖΙΝΙΕΡΣ ΕΛΛΑΣ – AMERICAN COMPUTERS & ENGINEERS HELLAS ΑΝΩΝΥΜΟΣ ΤΕΧΝΙΚΗ ΕΜΠΟΡΙΚΗ ΚΑΙ ΠΛΗΡΟΦΟΡΙΚΗ ΕΤΑΙΡΕΙΑ»",
+    "langue": "el",
+    "titre_fr": "Violation du principe de légalité de l'article 5, paragraphe 1, point a) RGPD (ΓΚΠΔ) par la société sous le nom de ΑΜΕΡΙΚΑΝ COMPUTERS ΚΑΙ ENJINIERS ΕΛΛΑΣ – AMERICAN COMPUTEURS & ENGINEERS HELLAS ΑΝΩΝΥΜΟΣ ΤΕΧΝΙΚΗ ΕΜΠΟΡΙΚΗ ΚΑΙ INFORMATION ΕΤΑΙΡΕΙΑ",
+    "titre_en": "Violation of the principle of legality of Article 5(1)(a) GDPR (ΓΚΠΔ) by the company under the name ΑΜΕΡΙΚΑΝ COMPUTERS ΚΑΙ ENJINIERS ΕΛΛΑΣ – AMERICAN COMPUTERS & ENGINEERS HELLAS ΑΝΩΝΥΜΟΣ ΤΕΧΝΙΚΗ ΕΜΠΟΡΙΚΗ ΚΑΙ INFORMATION ΕΤΑΙΡΕΙΑ’"
    }
   },
   {
@@ -1120,18 +1135,18 @@
    }
   },
   {
-   "code": "HDPA",
+   "code": "EOF",
    "groupe": "autorites",
-   "fr": "Autorité grecque de protection des données",
-   "en": "Hellenic DPA",
+   "fr": "EOF (Grèce)",
+   "en": "EOF (Greece)",
    "nb_articles": 4,
    "exemple": {
-    "date": "2026-10-20",
-    "lien": "https://www.dpa.gr/el/enimerwtiko/prakseisArxis/parabiasi-tis-arhis-tis-nomimotitas-toy-arthroy-5-par-1-stoih-toy-gkpd",
-    "titre": "Παραβίαση της αρχής της νομιμότητας του άρθρου 5 παρ. 1 στοιχ. α’ του ΓΚΠΔ από την εταιρεία με την επωνυμία ΑΜΕΡΙΚΑΝ ΚΟΜΠΙΟΥΤΕΡΣ ΚΑΙ ΕΝΤΖΙΝΙΕΡΣ ΕΛΛΑΣ – AMERICAN COMPUTERS & ENGINEERS HELLAS ΑΝΩΝΥΜΟΣ ΤΕΧΝΙΚΗ ΕΜΠΟΡΙΚΗ ΚΑΙ ΠΛΗΡΟΦΟΡΙΚΗ ΕΤΑΙΡΕΙΑ»",
+    "date": "2026-09-18",
+    "lien": "https://www.eof.gr/%ce%b1%ce%bd%ce%ac%ce%ba%ce%bb%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%cf%80%ce%b1%cf%81%cf%84%ce%af%ce%b4%ce%b1%cf%82-0366002724-%cf%84%ce%bf%cf%85-%ce%b9%ce%b1%cf%84%cf%81%ce%bf%cf%84%ce%b5%cf%87/",
+    "titre": "Ανάκληση της παρτίδας 0366002724 του Ιατροτεχνολογικού προϊόντος UR-TEST 120ml Sterile Ουροσυλλέκτης",
     "langue": "el",
-    "titre_fr": "Violation du principe de légalité de l'article 5, paragraphe 1, point a) RGPD (ΓΚΠΔ) par la société sous le nom de ΑΜΕΡΙΚΑΝ COMPUTERS ΚΑΙ ENJINIERS ΕΛΛΑΣ – AMERICAN COMPUTEURS & ENGINEERS HELLAS ΑΝΩΝΥΜΟΣ ΤΕΧΝΙΚΗ ΕΜΠΟΡΙΚΗ ΚΑΙ INFORMATION ΕΤΑΙΡΕΙΑ",
-    "titre_en": "Violation of the principle of legality of Article 5(1)(a) GDPR (ΓΚΠΔ) by the company under the name ΑΜΕΡΙΚΑΝ COMPUTERS ΚΑΙ ENJINIERS ΕΛΛΑΣ – AMERICAN COMPUTERS & ENGINEERS HELLAS ΑΝΩΝΥΜΟΣ ΤΕΧΝΙΚΗ ΕΜΠΟΡΙΚΗ ΚΑΙ INFORMATION ΕΤΑΙΡΕΙΑ’"
+    "titre_fr": "Retrait du lot 0366002724 du dispositif médical UR-TEST 120ml Urocallor stérile",
+    "titre_en": "Withdrawal of batch 0366002724 of the medical device UR-TEST 120ml Sterile Urocollector"
    }
   },
   {
@@ -1463,24 +1478,21 @@
     "titre_fr": "",
     "titre_en": "Norway: Norwegian Board of Health Supervision clarifies Digital Security Act requirements"
    }
-  },
-  {
-   "code": "EOF",
-   "groupe": "autorites",
-   "fr": "EOF (Grèce)",
-   "en": "EOF (Greece)",
-   "nb_articles": 1,
-   "exemple": {
-    "date": "2026-09-03",
-    "lien": "https://www.eof.gr/%ce%b1%ce%bd%ce%ac%ce%ba%ce%bb%ce%b7%cf%83%ce%b7-%cf%8c%ce%bb%cf%89%ce%bd-%cf%84%cf%89%ce%bd-%cf%80%ce%b1%cf%81%cf%84%ce%af%ce%b4%cf%89%ce%bd-%cf%84%ce%bf%cf%85-%cf%80%ce%b1%cf%81%ce%b1%ce%ba%ce%ac/",
-    "titre": "Ανάκληση όλων των παρτίδων του παρακάτω πίνακα, του Ιατροτεχνολογικού προϊόντος κατηγορίας MDD Class IIb, Σωλήνες τραχειοστομίας Hi-Lo με αεροθάλαμο Shiley",
-    "langue": "el",
-    "titre_fr": "Retrait de tous les lots du tableau ci-dessous de la catégorie d'instruments médicaux MDD Classe IIb, tubes de trachéostomie Hi-Lo avec sa sas Shiley",
-    "titre_en": "Withdrawal of all batches of the table below, of the medical device category MDD Class IIb, Hi-Lo tracheostomy tubes with Shiley airlock"
-   }
   }
  ],
  "candidats": [
+  {
+   "code": "DPA",
+   "nb_articles": 15,
+   "exemple": {
+    "date": "2026-11-25",
+    "lien": "https://www.edpb.europa.eu/news/hellenic-dpa-fines-teleperformance-greece-eur-100-000-for-gdpr-breaches_en",
+    "titre": "Hellenic DPA fines Teleperformance Greece EUR 100 000 for GDPR breaches",
+    "titre_fr": "Hellenic DPA amende Téléperformance Grèce EUR 100 000 pour violation RGPD",
+    "titre_en": "",
+    "langue": "en"
+   }
+  },
   {
    "code": "DSA",
    "nb_articles": 15,
@@ -1489,18 +1501,6 @@
     "lien": "https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-you-feed-breach-digital-services-act-harmful-rabbit-holes",
     "titre": "Commission preliminarily finds TikTok’s ‘For You’ feed in breach of Digital Services Act for harmful ‘rabbit holes’ effect",
     "titre_fr": "La Commission constate à titre préliminaire que TikToks «Pour vous» a enfreint la loi sur les services numériques en cas d'effets nocifs des «trous de lapin»",
-    "titre_en": "",
-    "langue": "en"
-   }
-  },
-  {
-   "code": "DPA",
-   "nb_articles": 14,
-   "exemple": {
-    "date": "2026-11-19",
-    "lien": "https://www.edpb.europa.eu/news/norwegian-dpa-fines-private-individual-for-credit-check-and-publication-of-personal-data_en",
-    "titre": "Norwegian DPA fines private individual for credit check and publication of personal data without a lawful basis",
-    "titre_fr": "Norwegian DPA amende une personne privée pour vérification du crédit et publication de données personnelles sans base légale",
     "titre_en": "",
     "langue": "en"
    }
@@ -1623,6 +1623,18 @@
     "titre_fr": "L'espagnol DPA amende Securitas Direct EUR 100 000 pour avoir rendu l'exercice des droits des personnes concernées plus difficile en orientant les personnes vers un numéro de téléphone payant",
     "titre_en": "",
     "langue": "en"
+   }
+  },
+  {
+   "code": "MDD",
+   "nb_articles": 3,
+   "exemple": {
+    "date": "2026-09-07",
+    "lien": "https://www.eof.gr/%ce%b1%ce%bd%ce%ac%ce%ba%ce%bb%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%cf%80%ce%b1%cf%81%cf%84%ce%af%ce%b4%cf%89%ce%bd-%cf%84%ce%bf%cf%85-%cf%83%cf%85%ce%bd%ce%b7%ce%bc%ce%bc%ce%ad%ce%bd%ce%bf%cf%85-11/",
+    "titre": "Ανάκληση των παρτίδων του συνημμένου πίνακα, του Ιατροτεχνολογικού προϊόντος κατηγορίας MDD Class I, NDI Passive Sphere & κιτ βελόνων βιοψίας.",
+    "titre_fr": "Retrait des lots du tableau ci-joint, de la trousse à aiguilles passives et biopsies de classe MDD classe I, NDI.",
+    "titre_en": "Withdrawal of batches of the attached table, the Class MDD Class I, NDI Passive Sphere & biopsy needle kit.",
+    "langue": "el"
    }
   },
   {

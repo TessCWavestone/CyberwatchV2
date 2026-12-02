@@ -31,14 +31,16 @@ def pays_suivis():
 
 
 ENTREPRISE = (
-    "{nom}, fabricant européen de diagnostic in vitro (DIV), présent dans les pays listés. Activités : "
+    "{nom}, fabricant de diagnostic in vitro (DIV) dont le siège est en Europe, avec des filiales, des sites et des "
+    "clients dans TOUS les pays suivis (Europe, Amérique du Nord, Asie-Pacifique…) : un texte d'un de ces pays la "
+    "concerne autant qu'un texte européen. Activités : "
     "diagnostic clinique (microbiologie, immunoessais, biologie moléculaire, tests rapides, sepsis, résistance aux "
     "antibiotiques), automates de laboratoire connectés et logiciels associés (logiciels de laboratoire et LIMS, "
     "connectivité et maintenance à distance des instruments, logiciels médicaux), et applications industrielles "
     "(contrôle qualité pharmaceutique et biopharmaceutique, sécurité alimentaire, microbiologie industrielle, tests "
     "de stérilité, surveillance environnementale). Elle traite des données de santé, fournit des hôpitaux et des "
-    "laboratoires (y compris publics), utilise le cloud et l'IA, et relève de NIS2 (fabrication de dispositifs "
-    "médicaux), du règlement DIV (IVDR) et du Cyber Resilience Act.")
+    "laboratoires (y compris publics), utilise le cloud et l'IA, et relève notamment, en Europe, de NIS2 "
+    "(fabrication de dispositifs médicaux), du règlement DIV (IVDR) et du Cyber Resilience Act.")
 
 CRITERES = """Tu fais une veille sur les RÉGLEMENTATIONS CYBER (cybersécurité, sécurité et protection des données,
 régulation de l'IA et du numérique) applicables à : {entreprise}
@@ -95,8 +97,8 @@ Analyse l'article en répondant à CINQ questions. Le classement final est calcu
 
 3. APPLICABLE à l'entreprise (oui / incertain / non) : « oui » si le texte vise toutes les entreprises, plusieurs
    secteurs dont la santé, le secteur santé, les dispositifs médicaux / DIV, les fabricants de produits connectés ou
-   de logiciels, les fournisseurs des hôpitaux et laboratoires ou le traitement de données, dans un pays suivi ou au
-   niveau européen. « oui » aussi si le texte vise le secteur public ET ses fournisseurs ou prestataires (services,
+   de logiciels, les fournisseurs des hôpitaux et laboratoires ou le traitement de données, dans un pays suivi (quel
+   que soit son continent) ou au niveau européen. « oui » aussi si le texte vise le secteur public ET ses fournisseurs ou prestataires (services,
    solutions ou systèmes informatiques). « incertain » si le texte vise SEULEMENT les administrations publiques, ou
    si l'article ne permet pas de savoir. « non » si le texte vise un autre secteur ou un pays non suivi (sauf portée mondiale).
 
@@ -122,7 +124,8 @@ Analyse l'article en répondant à CINQ questions. Le classement final est calcu
   coordinateurs pour les services numériques) : réseaux sociaux, moteurs de
   recherche, places de marché, modération des contenus, concurrence entre grandes plateformes (DSA, DMA…),
   publicité et protection des consommateurs en ligne, médias et audiovisuel ;
-- hors_europe : sujet hors des pays suivis sans portée mondiale.
+- hors_pays_suivis : sujet qui concerne SEULEMENT un pays ABSENT de la liste des pays suivis, sans portée mondiale.
+  Jamais pour un pays de la liste, quel que soit son continent.
 
 Réponds uniquement en JSON : {{"raison": "<une phrase courte>", "type": "<type>", "sujet": "oui|non",
 "applicable": "oui|incertain|non", "secteur_vise": "oui|non", "exclusion": "<exclusion>"}}."""
@@ -134,6 +137,9 @@ OFFICIELS = {"texte_officiel", "projet_consultation", "lignes_directrices", "obl
 A_SURVEILLER = {"politique", "etude_enquete"}
 EXCLUSIONS = ["aucune", "autre_secteur", "medicaments", "sante_hors_sujet", "societe_grand_public", "dsa_dma",
               "hors_europe"]
+# v18.1 (01/12/2026) : l'IA répond « hors_pays_suivis » (le nom « hors_europe » la poussait à écarter les pays suivis
+# hors d'Europe) ; la valeur enregistrée reste « hors_europe » pour les avis déjà donnés
+EXCLUSIONS_IA = EXCLUSIONS[:-1] + ["hors_pays_suivis"]
 
 MOTIFS = {
     "texte_officiel": "texte adopté, publié ou en vigueur",
@@ -174,7 +180,7 @@ SCHEMA = {"type": "object", "properties": {
     "sujet": {"type": "string", "enum": ["oui", "non"]},
     "applicable": {"type": "string", "enum": ["oui", "incertain", "non"]},
     "secteur_vise": {"type": "string", "enum": ["oui", "non"]},
-    "exclusion": {"type": "string", "enum": EXCLUSIONS}},
+    "exclusion": {"type": "string", "enum": EXCLUSIONS_IA}},
     "required": ["raison", "type", "sujet", "applicable", "secteur_vise", "exclusion"]}
 
 
@@ -189,7 +195,12 @@ TEXTES_CYBER = {"NIS2", "CRA", "AI Act", "RGPD / GDPR", "Data Act", "CER (entit�
                 # étape 3 (monde) : textes suivis des États-Unis et du Canada
                 "HIPAA (États-Unis)", "FDA — cybersécurité des dispositifs (section 524B)", "CCPA / CPRA (Californie)",
                 "PIPEDA / réforme de la vie privée (Canada)", "Loi 25 (Québec)", "Loi C-8 / cybersystèmes essentiels (Canada)",
-                "NIST CSF / SP 800 (États-Unis)"}
+                "NIST CSF / SP 800 (États-Unis)",
+                # étape 4 (monde) : Asie-Pacifique
+                "PIPL / DSL / CSL (Chine)", "APPI (Japon)", "PIPA (Corée du Sud)", "DPDP Act (Inde)",
+                "PDPA (Singapour / Malaisie / Thaïlande)", "Cyber Security Act (Singapour / Malaisie / Australie)",
+                "Privacy Act (Australie)", "UU PDP (Indonésie)", "Data Privacy Act (Philippines)",
+                "Loi sur les données personnelles (Vietnam)"}
 
 
 # --------------------------------------------------------------------------- décision v8 (retours du 20/10 et du 26/10)
@@ -317,7 +328,7 @@ def sonde(cfg, delai_s=2400):
                    "Rules-only sorting." % (r.returncode, (": " + detail) if detail else ""))
 
 
-def decider(d, textes_cles=(), titre=""):
+def decider(d, textes_cles=(), titre="", zone=""):
     """Classement calculé (et non choisi par l'IA) à partir de ses réponses : (avis, motif).
     Test du 16/10 : l'IA remplissait souvent « exclusion » même pour des articles pertinents (sanctions sur des
     données de santé, CRA…) ; l'exclusion ne compte donc que si le sujet ou l'applicabilité est déjà douteux.
@@ -335,6 +346,10 @@ def decider(d, textes_cles=(), titre=""):
             NUMERIQUE.search(titre) or TRANSPOSITION.search(titre)):
         sujet = "oui"
     exclusion = d["exclusion"]
+    if exclusion == "hors_europe" and zone and zone in _zones_suivies():
+        exclusion = "aucune"   # v18.1 : jamais « hors des pays suivis » pour un article d'un pays suivi
+    if exclusion == "hors_europe" and titre and _cite_pays_suivi(titre):
+        exclusion = "aucune"   # v18.2 : source mondiale dont le titre nomme un pays suivi (« China's PIPL at 5 »)
     if exclusion == "sante_hors_sujet" and titre and (not SANTE.search(titre) or NUMERIQUE.search(titre)):
         # v14 : pas de « santé sans lien cyber » pour un article qui ne parle pas de santé ;
         # v14.1 : ni pour un article qui parle de données ou de numérique (EHDS : « Health Data Space »)
@@ -378,6 +393,39 @@ def decider(d, textes_cles=(), titre=""):
     return "pas_pertinent", d["type"]
 
 
+def _zones_suivies():
+    import regles
+    return regles.ZONES_SUIVIES
+
+
+def _cite_pays_suivi(titre):
+    import regles
+    return bool(regles.PAYS_SUIVIS_SUJET.search(titre) or regles.EUROPE_SUJET.search(titre))
+
+
+def a_rejuger_monde(a):
+    """v18.1 (01/12/2026) : les consignes décrivaient un « fabricant européen » ; l'IA écartait des textes des pays
+    suivis hors d'Europe (essai ASPAC du 30/11 : normes cyber chinoises, consultation IA et données en Malaisie,
+    décret coréen sur les données personnelles, HIPAA…). On ne rejuge que ces articles-là (hors Europe, avis donné
+    avant la correction « m », et écartés pour « hors des pays suivis » ou comme texte non applicable / hors sujet),
+    sans changer VERSION : les articles européens ne sont pas rejugés."""
+    import regles
+    ia = a.get("ia") or {}
+    if ia.get("m") or ia.get("erreur") or a.get("zone") in regles.EUROPE:
+        return False
+    if ia.get("exclusion") == "hors_europe":
+        return True
+    return ia.get("type") in OFFICIELS | {"commentaire"} and (ia.get("applicable") == "non" or ia.get("sujet") == "non")
+
+
+def deja_juge(a):
+    """Déjà jugé avec cette version (et avec la page si on l'a), et pas à rejuger (v18.1)."""
+    ia = a.get("ia") or {}
+    if ia.get("v") != VERSION or (a.get("_texte") and not ia.get("page")):
+        return False
+    return not a_rejuger_monde(a)
+
+
 def reappliquer(a, textes_cles):
     """Recalcule l'avis à partir des réponses déjà enregistrées de l'IA (sans la relancer) : une évolution des
     règles de décision s'applique ainsi à tous les articles déjà jugés, dès la collecte suivante."""
@@ -386,7 +434,7 @@ def reappliquer(a, textes_cles):
         return   # réponses incomplètes (versions t1 à t3) : l'avis enregistré est gardé, l'IA les rejugera
     d = {"type": ia["type"], "sujet": ia.get("sujet", "non"), "applicable": ia.get("applicable", "incertain"),
          "secteur_vise": ia.get("secteur", "non"), "exclusion": ia.get("exclusion", "aucune")}
-    ia["avis"], ia["motif"] = decider(d, textes_cles, titres(a))
+    ia["avis"], ia["motif"] = decider(d, textes_cles, titres(a), a.get("zone", ""))
 
 
 # modèles possibles (licences permettant un usage professionnel) : (dépôt Hugging Face, fichier GGUF)
@@ -464,10 +512,12 @@ class TriIA:
             temperature=0, max_tokens=200, response_format={"type": "json_object", "schema": SCHEMA})
         d = json.loads(r["choices"][0]["message"]["content"])
         if d.get("type") not in TYPES or d.get("sujet") not in ("oui", "non") or \
-                d.get("applicable") not in ("oui", "incertain", "non") or d.get("exclusion") not in EXCLUSIONS or \
+                d.get("applicable") not in ("oui", "incertain", "non") or d.get("exclusion") not in EXCLUSIONS_IA or \
                 d.get("secteur_vise") not in ("oui", "non"):
             raise ValueError("réponse hors format")
-        d["avis"], d["motif"] = decider(d, a.get("textes_cles"), titres(a))
+        if d["exclusion"] == "hors_pays_suivis":
+            d["exclusion"] = "hors_europe"
+        d["avis"], d["motif"] = decider(d, a.get("textes_cles"), titres(a), a.get("zone", ""))
         return d
 
     def resumer(self, a, texte):
@@ -487,7 +537,7 @@ class TriIA:
             return 0
         debut, n = time.time(), 0
         for a in articles:
-            if (a.get("ia") or {}).get("v") == VERSION and not (a.get("_texte") and not a["ia"].get("page")):
+            if deja_juge(a):
                 continue
             if n >= self.cfg["max_articles"] or time.time() - debut > 60 * self.cfg["budget_minutes"]:
                 self.erreur = "Time limit reached: %d articles sorted by the AI, the others will be at the next collection." % n
@@ -499,7 +549,7 @@ class TriIA:
                 continue
             a["ia"] = {"v": VERSION, "avis": d["avis"], "motif": d["motif"], "type": d["type"], "sujet": d["sujet"],
                        "applicable": d["applicable"], "secteur": d["secteur_vise"], "exclusion": d["exclusion"],
-                       "page": bool(a.get("_texte"))}
+                       "page": bool(a.get("_texte")), "m": 1}
             if garder_raison:   # tests seulement ; le nom de l'entreprise n'apparaît jamais dans un rapport
                 r = d.get("raison", "")[:200]
                 nom = os.environ.get("VEILLE_ENTREPRISE", "").strip()

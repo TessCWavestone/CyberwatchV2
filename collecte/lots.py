@@ -27,8 +27,11 @@ CHAMPS = ("id", "titre", "resume", "source", "zone", "date", "lien", "langue", "
 
 def a_juger_encore(a, version):
     """Même règle que TriIA.trier : déjà jugé avec cette version (et avec la page si on l'a) -> rien à faire."""
-    ia = a.get("ia") or {}
-    return not (ia.get("v") == version and not (a.get("_texte") and not ia.get("page")))
+    import tri_ia
+    if version != tri_ia.VERSION:
+        ia = a.get("ia") or {}
+        return not (ia.get("v") == version and not (a.get("_texte") and not ia.get("page")))
+    return not tri_ia.deja_juge(a)   # v18.1 : y compris les articles hors Europe à rejuger
 
 
 def ecrire_a_juger(articles, chemin):

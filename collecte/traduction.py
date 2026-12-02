@@ -33,6 +33,9 @@ LANGUE_ZONE = {
     "Hongrie": "hu", "Italie": "it", "Norvège": "nb", "Pays-Bas": "nl", "Pologne": "pl",
     "Portugal": "pt", "Rép. Tchèque": "cs", "Royaume-Uni": "en", "Suède": "sv",
     "Suisse": "fr", "Worldwide": "en", "États-Unis": "en", "Canada": "en",
+    # étape 4 (monde) : ASPAC
+    "Chine": "zh", "Japon": "ja", "Corée du Sud": "ko", "Thaïlande": "th", "Vietnam": "vi", "Indonésie": "id",
+    "Malaisie": "ms", "Inde": "en", "Singapour": "en", "Philippines": "en", "Australie": "en",
 }
 LANGUES_CONNUES = set(LANGUE_ZONE.values()) | {"en"}
 
@@ -122,7 +125,7 @@ class Traducteur:
         if self.detecteur and texte and len(texte) > 25:
             try:
                 code = self.detecteur(texte)
-                code = {"no": "nb", "nn": "nb"}.get(code, code)
+                code = {"no": "nb", "nn": "nb", "zh-cn": "zh", "zh-tw": "zh"}.get(code, code)
                 if code in LANGUES_CONNUES:
                     return code
             except Exception:

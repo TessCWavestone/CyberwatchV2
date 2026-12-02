@@ -152,6 +152,8 @@ MOIS = {
     "januari": 1, "februari": 2, "marts": 3, "maj": 5, "augusti": 8, "desember": 12,
     "janeiro": 1, "fevereiro": 2, "marco": 3, "maio": 5, "junho": 6, "julho": 7, "setembro": 9,
     "outubro": 10, "dezembro": 12,
+    # indonésien, malais (v18.1, ASPAC)
+    "maret": 3, "mac": 3, "mei": 5, "julai": 7, "agustus": 8, "ogos": 8, "disember": 12,
     "stycznia": 1, "lutego": 2, "marca": 3, "kwietnia": 4, "maja": 5, "czerwca": 6, "lipca": 7,
     "sierpnia": 8, "wrzesnia": 9, "pazdziernika": 10, "listopada": 11, "grudnia": 12,
     "ledna": 1, "unora": 2, "brezna": 3, "dubna": 4, "kvetna": 5, "cervna": 6, "cervence": 7,
@@ -162,6 +164,12 @@ RE_NUM = re.compile(r"\b(\d{1,2})[./](\d{1,2})[./](20\d\d)\b")
 RE_TXT = re.compile(r"\b(\d{1,2})(?:er|st|nd|rd|th)?\.?\s+(?:de\s+)?([^\W\d_]{3,12})\.?,?\s+(?:de\s+)?(20\d\d)\b")
 RE_HU = re.compile(r"\b(20\d\d)\.\s?(\d{1,2})\.\s?(\d{1,2})\.")
 RE_TXT_EN = re.compile(r"\b([A-Za-z]{3,10})\.?\s+(\d{1,2}),?\s+(20\d\d)\b")
+# v18.1 (ASPAC, 01/12/2026) : 2026.11.26 (Corée), 2026年11月27日 (Chine, Japon), 2026년 11월 26일 (Corée),
+# 令和8年11月27日 (ère japonaise), 26 tháng 11 năm 2026 (Vietnam), 26-11-2026 (Inde, Vietnam)
+RE_ASIE = re.compile(r"(20\d\d)\s*(?:[./年년]|\.\s)\s*(\d{1,2})\s*[./月월]\s*(\d{1,2})(?!\d)")
+RE_REIWA = re.compile(r"令和\s*(\d{1,2}|元)\s*年\s*(\d{1,2})\s*月\s*(\d{1,2})\s*日")
+RE_VI = re.compile(r"\b(\d{1,2})\s+th[áa]ng\s+(\d{1,2}),?\s+(?:n[ăa]m\s+)?(20\d\d)\b", re.I)
+RE_TIRETS = re.compile(r"\b(\d{1,2})-(\d{1,2})-(20\d\d)\b")
 
 
 def date_valide(a, m, j):
@@ -179,7 +187,7 @@ def lire_date(texte):
     """Essaie de trouver une date dans un texte libre ou un attribut."""
     if not texte:
         return None
-    texte = texte.strip()
+    texte = unicodedata.normalize("NFKC", texte).strip()   # chiffres pleine largeur (Japon, Chine)
     try:  # format RSS (RFC 822)
         return email.utils.parsedate_to_datetime(texte).date()
     except (TypeError, ValueError, IndexError):
@@ -193,6 +201,18 @@ def lire_date(texte):
     m = RE_HU.search(texte)
     if m:  # format hongrois aaaa. mm. jj.
         return date_valide(*m.groups())
+    m = RE_ASIE.search(texte)
+    if m:
+        return date_valide(*m.groups())
+    m = RE_REIWA.search(texte)
+    if m:
+        return date_valide(str(2018 + (1 if m.group(1) == "元" else int(m.group(1)))), m.group(2), m.group(3))
+    m = RE_VI.search(texte)
+    if m:
+        return date_valide(m.group(3), m.group(2), m.group(1))
+    m = RE_TIRETS.search(texte)
+    if m:
+        return date_valide(m.group(3), m.group(2), m.group(1))
     m = RE_TXT.search(texte)
     if m:
         mois = MOIS.get(sans_accents(m.group(2)).lower().rstrip("."))
@@ -288,6 +308,9 @@ def variantes(terme):
     return morceaux[0], morceaux
 
 
+SANS_ESPACES = re.compile(r"[\u0E00-\u0E7F\u3040-\u30FF\u3400-\u9FFF\uAC00-\uD7AF\u1100-\u11FF\u3130-\u318F]")
+
+
 def charger_mots_cles(cfg, classeur):
     """Retourne une liste de (groupe, libellé, regex)."""
     groupes = {}
@@ -315,6 +338,9 @@ def charger_mots_cles(cfg, classeur):
             for v in dict.fromkeys(vars_):
                 if len(v) <= 4 and v.isupper():
                     morceaux.append(r"(?-i:(?<![A-Za-z0-9])%s(?![A-Za-z0-9]))" % re.escape(v))
+                elif SANS_ESPACES.search(v):
+                    # étape 4 (monde) : chinois, japonais, coréen, thaï : pas d'espaces entre les mots
+                    morceaux.append(re.escape(sans_accents(v)))
                 else:
                     morceaux.append(r"(?<!\w)%s" % re.escape(sans_accents(v)).replace(r"\ ", r"[\s\-]+"))
             regles.append((g, lib, re.compile("|".join(morceaux), re.IGNORECASE)))
@@ -570,7 +596,8 @@ def liens_page(html, url):
         titre = nettoyer_texte(a.get_text(" "))
         if not titre:
             titre = nettoyer_texte(a.get("title", ""))
-        if not (25 <= len(titre) <= 260) or MOTS_NAV.search(titre):
+        # v18.2 : un titre chinois, japonais, coréen ou thaï de 10 caractères est un vrai titre (25 ailleurs)
+        if not ((8 if SANS_ESPACES.search(titre) else 25) <= len(titre) <= 260) or MOTS_NAV.search(titre):
             continue
         cle = normaliser_lien(lien)
         if cle in vus or cle == normaliser_lien(url):

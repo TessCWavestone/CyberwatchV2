@@ -304,6 +304,85 @@
         "πιστοποίηση",
         "sertifiointi"
       ]
+    },
+    "Réglementations Cyber": {
+      "网络安全": [
+        "网络安全"
+      ],
+      "数据安全": [
+        "数据安全"
+      ],
+      "个人信息": [
+        "个人信息"
+      ],
+      "サイバーセキュリティ": [
+        "サイバーセキュリティ"
+      ],
+      "個人情報": [
+        "個人情報"
+      ],
+      "사이버보안": [
+        "사이버보안"
+      ],
+      "개인정보": [
+        "개인정보"
+      ],
+      "ความมั่นคงปลอดภัยไซเบอร์": [
+        "ความมั่นคงปลอดภัยไซเบอร์"
+      ],
+      "ข้อมูลส่วนบุคคล": [
+        "ข้อมูลส่วนบุคคล"
+      ],
+      "an ninh mạng": [
+        "an ninh mạng"
+      ],
+      "dữ liệu cá nhân": [
+        "dữ liệu cá nhân"
+      ],
+      "keamanan siber": [
+        "keamanan siber"
+      ],
+      "pelindungan data pribadi": [
+        "pelindungan data pribadi"
+      ],
+      "keselamatan siber": [
+        "keselamatan siber"
+      ],
+      "perlindungan data peribadi": [
+        "perlindungan data peribadi"
+      ]
+    },
+    "Secteur santé : mots clés spécifiques": {
+      "医疗器械": [
+        "医疗器械"
+      ],
+      "体外诊断": [
+        "体外诊断"
+      ],
+      "医療機器": [
+        "医療機器"
+      ],
+      "体外診断": [
+        "体外診断"
+      ],
+      "의료기기": [
+        "의료기기"
+      ],
+      "체외진단": [
+        "체외진단"
+      ],
+      "เครื่องมือแพทย์": [
+        "เครื่องมือแพทย์"
+      ],
+      "trang thiết bị y tế": [
+        "trang thiết bị y tế"
+      ],
+      "alat kesehatan": [
+        "alat kesehatan"
+      ],
+      "peranti perubatan": [
+        "peranti perubatan"
+      ]
     }
   },
   "_aide_mots_courts": "Les mots-clés de 4 lettres ou moins écrits en MAJUSCULES (CRA, MDR, NIST…) sont cherchés en respectant la casse et en mot entier, pour éviter les faux positifs.",
@@ -363,7 +442,21 @@
   "lecture_pages_minutes": 10,
   "_aide_v7": "ia_tri : petite IA open source de tri (pertinent / à surveiller / pas pertinent). modele : qwen7b (Qwen2.5 7B, Apache 2.0, le plus fiable, ~30-40 s par article), phi35 (Phi-3.5 mini, MIT, ~2 fois plus rapide) ou llama3b. caracteres_page : début de la page lu par l'IA. budget_minutes / max_articles : limites par collecte (le reste est repris la fois suivante ; les nouveaux articles passent en premier). actif : false pour revenir aux règles seules.",
   "_aide_monde": "Passage à l'échelle mondiale (étape 3, 26/11/2026) : pays suivis en plus de l'Europe. Les articles de ces pays ne sont plus écartés comme « hors Europe », peuvent devenir des points clés, et ces pays sont donnés à l'IA de tri. Nom exact des zones de config/sources.xlsx.",
-  "pays_suivis_hors_europe": ["États-Unis", "Canada"],
+  "pays_suivis_hors_europe": [
+    "États-Unis",
+    "Canada",
+    "Chine",
+    "Corée du Sud",
+    "Inde",
+    "Indonésie",
+    "Japon",
+    "Malaisie",
+    "Philippines",
+    "Singapour",
+    "Thaïlande",
+    "Vietnam",
+    "Australie"
+  ],
   "ia_tri": {
     "actif": true,
     "modele": "qwen7b",
@@ -374,5 +467,11 @@
     "max_articles": 600
   },
   "_aide_v11": "ia_resume : résumés (anglais) et citations vérifiées pour les slides, écrits par la même IA open source, pour les articles très pertinents et pertinents des 60 derniers jours (nouveaux d'abord). Enregistrés CHIFFRÉS avec le secret GitHub SLIDES_MOT_DE_PASSE (sans ce secret : aucun résumé). budget_minutes / max_articles : limites par collecte (le reste à la suivante). actif : false pour arrêter.",
-  "ia_resume": {"actif": true, "budget_minutes": 30, "max_articles": 60, "jours": 60}
+  "ia_resume": {
+    "actif": true,
+    "budget_minutes": 30,
+    "max_articles": 60,
+    "jours": 60
+  },
+  "_aide_mots_cles_locaux": "Étape 4 (30/11/2026) : mots-clés dans les langues locales (fichier de sources de Tess) : les règles reconnaissent les articles écrits en chinois, japonais, coréen, thaï, vietnamien, indonésien et malais (rubrique, étiquettes, liens sans date des pages d'actualités)."
 }

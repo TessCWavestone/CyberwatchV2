@@ -102,7 +102,7 @@ jobs:
             ~/.local/share/argos-translate
             ~/.local/cache/argos-translate
             ~/.cache/huggingface
-          key: modeles-v7
+          key: modeles-v8   # étape 4 (monde) : nouveaux modèles de traduction (chinois, japonais, coréen…) gardés en cache
 
       - name: Prepare the articles to be assessed by the AI
         if: steps.garde.outputs.lancer == 'true'
@@ -283,7 +283,7 @@ jobs:
             ~/.local/share/argos-translate
             ~/.local/cache/argos-translate
             ~/.cache/huggingface
-          key: modeles-v7
+          key: modeles-v8   # étape 4 (monde) : nouveaux modèles de traduction (chinois, japonais, coréen…) gardés en cache
 
       - name: Get the AI assessments from the parallel batches
         if: steps.garde.outputs.lancer == 'true'

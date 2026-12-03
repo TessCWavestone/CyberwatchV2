@@ -32,7 +32,7 @@ def pays_suivis():
 
 ENTREPRISE = (
     "{nom}, fabricant de diagnostic in vitro (DIV) dont le siège est en Europe, avec des filiales, des sites et des "
-    "clients dans TOUS les pays suivis (Europe, Amérique du Nord, Asie-Pacifique…) : un texte d'un de ces pays la "
+    "clients dans TOUS les pays suivis (Europe, Amérique du Nord, Asie-Pacifique, Amérique latine…) : un texte d'un de ces pays la "
     "concerne autant qu'un texte européen. Activités : "
     "diagnostic clinique (microbiologie, immunoessais, biologie moléculaire, tests rapides, sepsis, résistance aux "
     "antibiotiques), automates de laboratoire connectés et logiciels associés (logiciels de laboratoire et LIMS, "
@@ -200,7 +200,11 @@ TEXTES_CYBER = {"NIS2", "CRA", "AI Act", "RGPD / GDPR", "Data Act", "CER (entit�
                 "PIPL / DSL / CSL (Chine)", "APPI (Japon)", "PIPA (Corée du Sud)", "DPDP Act (Inde)",
                 "PDPA (Singapour / Malaisie / Thaïlande)", "Cyber Security Act (Singapour / Malaisie / Australie)",
                 "Privacy Act (Australie)", "UU PDP (Indonésie)", "Data Privacy Act (Philippines)",
-                "Loi sur les données personnelles (Vietnam)"}
+                "Loi sur les données personnelles (Vietnam)",
+                # étape 5 (monde) : Amérique latine
+                "LGPD / ANPD (Brésil)", "Cybersécurité (Brésil) : PNCiber / ANVISA RDC 657", "Projet de loi IA PL 2338 (Brésil)",
+                "Loi 25.326 (Argentine)", "Lois 21.663 et 21.719 (Chili)", "Loi 1581 (Colombie)",
+                "LFPDPPP / cybersécurité (Mexique)"}
 
 
 # --------------------------------------------------------------------------- décision v8 (retours du 20/10 et du 26/10)

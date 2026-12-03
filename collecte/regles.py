@@ -162,6 +162,20 @@ TEXTES_CLES = [
     ("Data Privacy Act (Philippines)", "reglementation", "A", r"Data Privacy Act( of 2012)?|(?-i:\bRA 10173\b)"),
     ("Loi sur les données personnelles (Vietnam)", "reglementation", "A",
      r"Luat Bao ve du lieu ca nhan|Personal Data Protection Law.{0,30}Viet|Decree 13/2023|Nghi dinh 13"),
+    # étape 5 du passage à l'échelle mondiale (02/12/2026) : textes suivis d'Amérique latine
+    ("LGPD / ANPD (Brésil)", "reglementation", "A",
+     r"(?-i:\bLGPD\b)|Lei Geral de Prote[cç][aã]o de Dados|Lei (n[ºo°.]* ?)?13\.?709|(?-i:\bANPD\b).{0,60}(Resolu[cç][aã]o|regulamento)"),
+    ("Cybersécurité (Brésil) : PNCiber / ANVISA RDC 657", "reglementation", "A",
+     r"(?-i:\bPNCiber\b)|Pol[ií]tica Nacional de Ciberseguran[cç]a|Decreto (n[ºo°.]* ?)?11\.?856|RDC (n[ºo°.]* ?)?657"),
+    ("Projet de loi IA PL 2338 (Brésil)", "reglementation", "A", r"\bPL (n[ºo°.]* ?)?2\.?338|Marco (Legal|Regulat[oó]rio) da (IA|Intelig[eê]ncia Artificial)"),
+    ("Loi 25.326 (Argentine)", "reglementation", "A", r"Ley (N[º°.]* ?)?25\.?326|Protecci[oó]n de (los )?Datos Personales.{0,40}Argentin"),
+    ("Lois 21.663 et 21.719 (Chili)", "reglementation", "A",
+     r"Ley (N[º°.]* ?)?21\.?(663|719)|Ley Marco de Ciberseguridad|Agencia Nacional de Ciberseguridad|(?-i:\bANCI\b)|"
+     r"Agencia de Protecci[oó]n de Datos Personales"),
+    ("Loi 1581 (Colombie)", "reglementation", "A", r"Ley (Estatutaria )?(N[º°.]* ?)?1581|Decreto (N[º°.]* ?)?1377"),
+    ("LFPDPPP / cybersécurité (Mexique)", "reglementation", "A",
+     r"(?-i:\bLFPDPPP\b)|Ley Federal de Protecci[oó]n de Datos Personales|Ley General de Ciberseguridad|"
+     r"Ley Federal de Ciberseguridad"),
     ("NIST CSF / SP 800 (États-Unis)", "standards", "B",
      r"NIST (CSF|Cybersecurity Framework)|\bSP ?800-\d+|NIST SP\b|\bSP ?1800-\d+"),
     ("BPF / GMP Annexe 11 et 22", "secteur", "A",
@@ -183,7 +197,11 @@ LIBELLES_EN = {
     "DPDP Act (Inde)": "DPDP Act (India)", "PDPA (Singapour / Malaisie / Thaïlande)": "PDPA (Singapore / Malaysia / Thailand)",
     "Cyber Security Act (Singapour / Malaisie / Australie)": "Cyber Security Act (Singapore / Malaysia / Australia)",
     "Privacy Act (Australie)": "Privacy Act (Australia)", "UU PDP (Indonésie)": "PDP Law (Indonesia)",
-    "Data Privacy Act (Philippines)": "Data Privacy Act (Philippines)", "Loi sur les données personnelles (Vietnam)": "Personal Data Protection Law (Vietnam)", "RED (équipements radio) / EN 18031": "RED (radio equipment) / EN 18031",
+    "Data Privacy Act (Philippines)": "Data Privacy Act (Philippines)", "LGPD / ANPD (Brésil)": "LGPD / ANPD (Brazil)",
+    "Cybersécurité (Brésil) : PNCiber / ANVISA RDC 657": "Cybersecurity (Brazil): PNCiber / ANVISA RDC 657",
+    "Projet de loi IA PL 2338 (Brésil)": "AI bill PL 2338 (Brazil)", "Loi 25.326 (Argentine)": "Law 25.326 (Argentina)",
+    "Lois 21.663 et 21.719 (Chili)": "Laws 21.663 and 21.719 (Chile)", "Loi 1581 (Colombie)": "Law 1581 (Colombia)",
+    "LFPDPPP / cybersécurité (Mexique)": "LFPDPPP / cybersecurity (Mexico)", "Loi sur les données personnelles (Vietnam)": "Personal Data Protection Law (Vietnam)", "RED (équipements radio) / EN 18031": "RED (radio equipment) / EN 18031",
     "ISO/IEC 27001 et normes ISO": "ISO/IEC 27001 and ISO standards",
     "Normes européennes harmonisées (CEN-CENELEC, ETSI)": "European harmonised standards (CEN-CENELEC, ETSI)",
     "ENS / CPSTIC (Espagne)": "ENS / CPSTIC (Spain)", "HDS / SecNumCloud / PGSSI-S (France)": "HDS / SecNumCloud / PGSSI-S (France)",
@@ -357,6 +375,8 @@ SUJETS_PAYS = {
     "Arabie saoudite": r"Saudi|Arabie saoudite", "Émirats arabes unis": r"\bUAE\b|Emirates|Emirats",
     "Nigeria": r"Nigeria", "Kenya": r"Kenya", "Philippines": r"Philippines", "Indonésie": r"Indonesia|Indonesie",
     "Vietnam": r"Vietnam|Viet Nam", "Malaisie": r"Malaysia|Malaisie", "Thaïlande": r"Thailand|Thailande|Thai\b",
+    "Argentine": r"Argentin", "Chili": r"\bChile\b|\bChili\b|chilen", "Colombie": r"Colombi",
+    "Mexique": r"Mexic|Mexique|Mexican",
 }
 HORS_EUROPE = _rx("|".join("(?:%s)" % m for p, m in SUJETS_PAYS.items() if p not in PAYS_HORS_EUROPE) or r"(?!x)x")
 PAYS_SUIVIS_SUJET = _rx("|".join("(?:%s)" % SUJETS_PAYS[p] for p in PAYS_HORS_EUROPE if p in SUJETS_PAYS) or r"(?!x)x")

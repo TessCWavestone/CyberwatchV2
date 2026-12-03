@@ -36,6 +36,8 @@ LANGUE_ZONE = {
     # étape 4 (monde) : ASPAC
     "Chine": "zh", "Japon": "ja", "Corée du Sud": "ko", "Thaïlande": "th", "Vietnam": "vi", "Indonésie": "id",
     "Malaisie": "ms", "Inde": "en", "Singapour": "en", "Philippines": "en", "Australie": "en",
+    # étape 5 (monde) : LATAM
+    "Argentine": "es", "Chili": "es", "Colombie": "es", "Mexique": "es", "Brésil": "pt",
 }
 LANGUES_CONNUES = set(LANGUE_ZONE.values()) | {"en"}
 

@@ -32,7 +32,7 @@ def pays_suivis():
 
 ENTREPRISE = (
     "{nom}, fabricant de diagnostic in vitro (DIV) dont le siège est en Europe, avec des filiales, des sites et des "
-    "clients dans TOUS les pays suivis (Europe, Amérique du Nord, Asie-Pacifique, Amérique latine…) : un texte d'un de ces pays la "
+    "clients dans TOUS les pays suivis (Europe, Amérique du Nord, Asie-Pacifique, Amérique latine, Moyen-Orient, Afrique) : un texte d'un de ces pays la "
     "concerne autant qu'un texte européen. Activités : "
     "diagnostic clinique (microbiologie, immunoessais, biologie moléculaire, tests rapides, sepsis, résistance aux "
     "antibiotiques), automates de laboratoire connectés et logiciels associés (logiciels de laboratoire et LIMS, "
@@ -204,7 +204,12 @@ TEXTES_CYBER = {"NIS2", "CRA", "AI Act", "RGPD / GDPR", "Data Act", "CER (entit�
                 # étape 5 (monde) : Amérique latine
                 "LGPD / ANPD (Brésil)", "Cybersécurité (Brésil) : PNCiber / ANVISA RDC 657", "Projet de loi IA PL 2338 (Brésil)",
                 "Loi 25.326 (Argentine)", "Lois 21.663 et 21.719 (Chili)", "Loi 1581 (Colombie)",
-                "LFPDPPP / cybersécurité (Mexique)"}
+                "LFPDPPP / cybersécurité (Mexique)",
+                # étape 6 (monde) : Moyen-Orient, Turquie, Afrique
+                "PDPL / contrôles NCA (Arabie saoudite)", "PDPL fédérale / DIFC / ADGM (Émirats)",
+                "KVKK / loi sur la cybersécurité (Turquie)", "POPIA / Cybercrimes Act (Afrique du Sud)", "Loi 18-07 (Algérie)",
+                "Loi 2013-450 (Côte d'Ivoire)", "Loi 151/2020 (Égypte)", "Data Protection Act / Cybercrimes Act (Kenya)",
+                "NDPA / Cybercrimes Act (Nigeria)"}
 
 
 # --------------------------------------------------------------------------- décision v8 (retours du 20/10 et du 26/10)

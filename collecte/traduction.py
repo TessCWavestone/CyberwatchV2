@@ -38,6 +38,9 @@ LANGUE_ZONE = {
     "Malaisie": "ms", "Inde": "en", "Singapour": "en", "Philippines": "en", "Australie": "en",
     # étape 5 (monde) : LATAM
     "Argentine": "es", "Chili": "es", "Colombie": "es", "Mexique": "es", "Brésil": "pt",
+    # étape 6 (monde) : Moyen-Orient, Turquie, Afrique
+    "Arabie saoudite": "ar", "Émirats arabes unis": "en", "Égypte": "ar", "Turquie": "tr", "Algérie": "fr",
+    "Côte d'Ivoire": "fr", "Afrique du Sud": "en", "Kenya": "en", "Nigeria": "en",
 }
 LANGUES_CONNUES = set(LANGUE_ZONE.values()) | {"en"}
 

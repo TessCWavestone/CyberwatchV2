@@ -377,6 +377,33 @@
       ],
       "proteção de dados": [
         "proteção de dados"
+      ],
+      "حماية البيانات الشخصية": [
+        "حماية البيانات الشخصية"
+      ],
+      "البيانات الشخصية": [
+        "البيانات الشخصية"
+      ],
+      "الأمن السيبراني": [
+        "الأمن السيبراني"
+      ],
+      "الذكاء الاصطناعي": [
+        "الذكاء الاصطناعي"
+      ],
+      "kişisel veri": [
+        "kişisel veri"
+      ],
+      "kişisel verilerin korunması": [
+        "kişisel verilerin korunması"
+      ],
+      "siber güvenlik": [
+        "siber güvenlik"
+      ],
+      "bilgi güvenliği": [
+        "bilgi güvenliği"
+      ],
+      "yapay zeka": [
+        "yapay zeka"
       ]
     },
     "Secteur santé : mots clés spécifiques": {
@@ -424,6 +451,15 @@
       ],
       "dispositivos médicos para diagnóstico in vitro": [
         "dispositivos médicos para diagnóstico in vitro"
+      ],
+      "الأجهزة الطبية": [
+        "الأجهزة الطبية"
+      ],
+      "tıbbi cihaz": [
+        "tıbbi cihaz"
+      ],
+      "in vitro tanı": [
+        "in vitro tanı"
       ]
     }
   },
@@ -502,7 +538,16 @@
     "Brésil",
     "Chili",
     "Colombie",
-    "Mexique"
+    "Mexique",
+    "Arabie saoudite",
+    "Émirats arabes unis",
+    "Turquie",
+    "Afrique du Sud",
+    "Algérie",
+    "Côte d'Ivoire",
+    "Égypte",
+    "Kenya",
+    "Nigeria"
   ],
   "ia_tri": {
     "actif": true,

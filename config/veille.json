@@ -350,6 +350,33 @@
       ],
       "perlindungan data peribadi": [
         "perlindungan data peribadi"
+      ],
+      "datos personales": [
+        "datos personales"
+      ],
+      "seguridad de la información": [
+        "seguridad de la información"
+      ],
+      "seguridad digital": [
+        "seguridad digital"
+      ],
+      "inteligencia artificial": [
+        "inteligencia artificial"
+      ],
+      "dados pessoais": [
+        "dados pessoais"
+      ],
+      "segurança cibernética": [
+        "segurança cibernética"
+      ],
+      "segurança da informação": [
+        "segurança da informação"
+      ],
+      "inteligência artificial": [
+        "inteligência artificial"
+      ],
+      "proteção de dados": [
+        "proteção de dados"
       ]
     },
     "Secteur santé : mots clés spécifiques": {
@@ -382,6 +409,21 @@
       ],
       "peranti perubatan": [
         "peranti perubatan"
+      ],
+      "dispositivos médicos": [
+        "dispositivos médicos"
+      ],
+      "dispositivo médico": [
+        "dispositivo médico"
+      ],
+      "diagnóstico in vitro": [
+        "diagnóstico in vitro"
+      ],
+      "software como dispositivo médico": [
+        "software como dispositivo médico"
+      ],
+      "dispositivos médicos para diagnóstico in vitro": [
+        "dispositivos médicos para diagnóstico in vitro"
       ]
     }
   },
@@ -455,7 +497,12 @@
     "Singapour",
     "Thaïlande",
     "Vietnam",
-    "Australie"
+    "Australie",
+    "Argentine",
+    "Brésil",
+    "Chili",
+    "Colombie",
+    "Mexique"
   ],
   "ia_tri": {
     "actif": true,

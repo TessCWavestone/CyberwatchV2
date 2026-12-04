@@ -102,7 +102,7 @@ jobs:
             ~/.local/share/argos-translate
             ~/.local/cache/argos-translate
             ~/.cache/huggingface
-          key: modeles-v8   # étape 4 (monde) : nouveaux modèles de traduction (chinois, japonais, coréen…) gardés en cache
+          key: modeles-v9   # étape 6 (monde) : + arabe et turc (étape 4 : chinois, japonais, coréen…), gardés en cache
 
       - name: Prepare the articles to be assessed by the AI
         if: steps.garde.outputs.lancer == 'true'
@@ -129,9 +129,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        lot: [0, 1, 2, 3]        # NB_LOTS = 4 : ajouter des numéros (et changer NB_LOTS) quand le volume augmente
+        lot: [0, 1, 2, 3, 4, 5]  # NB_LOTS = 6 depuis l'étape 6 (03/12/2026) : ajouter des numéros (et changer NB_LOTS) quand le volume augmente
     env:
-      NB_LOTS: 4
+      NB_LOTS: 6
     steps:
       - uses: actions/checkout@v4
         with:
@@ -283,7 +283,7 @@ jobs:
             ~/.local/share/argos-translate
             ~/.local/cache/argos-translate
             ~/.cache/huggingface
-          key: modeles-v8   # étape 4 (monde) : nouveaux modèles de traduction (chinois, japonais, coréen…) gardés en cache
+          key: modeles-v9   # étape 6 (monde) : + arabe et turc (étape 4 : chinois, japonais, coréen…), gardés en cache
 
       - name: Get the AI assessments from the parallel batches
         if: steps.garde.outputs.lancer == 'true'

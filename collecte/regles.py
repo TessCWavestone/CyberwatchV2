@@ -176,6 +176,27 @@ TEXTES_CLES = [
     ("LFPDPPP / cybersécurité (Mexique)", "reglementation", "A",
      r"(?-i:\bLFPDPPP\b)|Ley Federal de Protecci[oó]n de Datos Personales|Ley General de Ciberseguridad|"
      r"Ley Federal de Ciberseguridad"),
+    # étape 6 du passage à l'échelle mondiale (03/12/2026) : Moyen-Orient, Turquie, Afrique
+    ("PDPL / contrôles NCA (Arabie saoudite)", "reglementation", "A",
+     r"Personal Data Protection Law.{0,40}(Saudi|KSA|SDAIA)|(Saudi|KSA|SDAIA).{0,60}\bPDPL\b|نظام حماية البيانات الشخصية|"
+     r"Essential Cybersecurity Controls|(?-i:\bNCA\b).{0,30}(ECC|CCC|controls)|Cloud Cybersecurity Controls"),
+    ("PDPL fédérale / DIFC / ADGM (Émirats)", "reglementation", "A",
+     r"Federal Decree.?Law (No\.? ?)?45( of|/) ?2021|(UAE|Emirates).{0,40}\bPDPL\b|DIFC Data Protection Law|"
+     r"Data Protection Law.{0,20}DIFC|ADGM Data Protection Regulations"),
+    ("KVKK / loi sur la cybersécurité (Turquie)", "reglementation", "A",
+     r"(?-i:\bKVKK\b)|Kişisel Verilerin Korunması Kanunu|Kisisel Verilerin Korunmasi Kanunu|\b6698\b.{0,30}(Kanun|Law)|"
+     r"Siber G[üu]venlik Kanunu|Cyber ?Security Law.{0,30}(Turk|T[üu]rkiye)|\b7545\b.{0,30}(Kanun|Law)"),
+    ("POPIA / Cybercrimes Act (Afrique du Sud)", "reglementation", "A",
+     r"(?-i:\bPOPIA\b)|Protection of Personal Information Act|Cybercrimes Act.{0,30}(South Africa|19 of 2020)|Information Regulator"),
+    ("Loi 18-07 (Algérie)", "reglementation", "A",
+     r"[Ll]oi (n[°o] ?)?18-07|loi 18\.07|ANPDP|protection des personnes physiques dans le traitement des donn[ée]es"),
+    ("Loi 2013-450 (Côte d'Ivoire)", "reglementation", "A", r"[Ll]oi (n[°o] ?)?2013-450|ARTCI.{0,60}(donn[ée]es personnelles|cybers)"),
+    ("Loi 151/2020 (Égypte)", "reglementation", "A",
+     r"Law (No\.? ?)?151( of|/) ?2020|Personal Data Protection Law.{0,30}Egypt|قانون حماية البيانات الشخصية"),
+    ("Data Protection Act / Cybercrimes Act (Kenya)", "reglementation", "A",
+     r"Data Protection Act.{0,20}(2019|Kenya)|(?-i:\bODPC\b)|Computer Misuse and Cybercrimes"),
+    ("NDPA / Cybercrimes Act (Nigeria)", "reglementation", "A",
+     r"(?-i:\bNDPA\b)|Nigeria Data Protection (Act|Regulation)|(?-i:\bGAID\b)|Cybercrimes \(Prohibition, Prevention"),
     ("NIST CSF / SP 800 (États-Unis)", "standards", "B",
      r"NIST (CSF|Cybersecurity Framework)|\bSP ?800-\d+|NIST SP\b|\bSP ?1800-\d+"),
     ("BPF / GMP Annexe 11 et 22", "secteur", "A",
@@ -201,7 +222,14 @@ LIBELLES_EN = {
     "Cybersécurité (Brésil) : PNCiber / ANVISA RDC 657": "Cybersecurity (Brazil): PNCiber / ANVISA RDC 657",
     "Projet de loi IA PL 2338 (Brésil)": "AI bill PL 2338 (Brazil)", "Loi 25.326 (Argentine)": "Law 25.326 (Argentina)",
     "Lois 21.663 et 21.719 (Chili)": "Laws 21.663 and 21.719 (Chile)", "Loi 1581 (Colombie)": "Law 1581 (Colombia)",
-    "LFPDPPP / cybersécurité (Mexique)": "LFPDPPP / cybersecurity (Mexico)", "Loi sur les données personnelles (Vietnam)": "Personal Data Protection Law (Vietnam)", "RED (équipements radio) / EN 18031": "RED (radio equipment) / EN 18031",
+    "LFPDPPP / cybersécurité (Mexique)": "LFPDPPP / cybersecurity (Mexico)",
+    "PDPL / contrôles NCA (Arabie saoudite)": "PDPL / NCA controls (Saudi Arabia)",
+    "PDPL fédérale / DIFC / ADGM (Émirats)": "Federal PDPL / DIFC / ADGM (UAE)",
+    "KVKK / loi sur la cybersécurité (Turquie)": "KVKK / Cybersecurity Law (Türkiye)",
+    "POPIA / Cybercrimes Act (Afrique du Sud)": "POPIA / Cybercrimes Act (South Africa)", "Loi 18-07 (Algérie)": "Law 18-07 (Algeria)",
+    "Loi 2013-450 (Côte d'Ivoire)": "Law 2013-450 (Côte d'Ivoire)", "Loi 151/2020 (Égypte)": "Law 151/2020 (Egypt)",
+    "Data Protection Act / Cybercrimes Act (Kenya)": "Data Protection Act / Cybercrimes Act (Kenya)",
+    "NDPA / Cybercrimes Act (Nigeria)": "NDPA / Cybercrimes Act (Nigeria)", "Loi sur les données personnelles (Vietnam)": "Personal Data Protection Law (Vietnam)", "RED (équipements radio) / EN 18031": "RED (radio equipment) / EN 18031",
     "ISO/IEC 27001 et normes ISO": "ISO/IEC 27001 and ISO standards",
     "Normes européennes harmonisées (CEN-CENELEC, ETSI)": "European harmonised standards (CEN-CENELEC, ETSI)",
     "ENS / CPSTIC (Espagne)": "ENS / CPSTIC (Spain)", "HDS / SecNumCloud / PGSSI-S (France)": "HDS / SecNumCloud / PGSSI-S (France)",
@@ -377,6 +405,8 @@ SUJETS_PAYS = {
     "Vietnam": r"Vietnam|Viet Nam", "Malaisie": r"Malaysia|Malaisie", "Thaïlande": r"Thailand|Thailande|Thai\b",
     "Argentine": r"Argentin", "Chili": r"\bChile\b|\bChili\b|chilen", "Colombie": r"Colombi",
     "Mexique": r"Mexic|Mexique|Mexican",
+    "Turquie": r"Turkey|Turquie|T[üu]rkiye|Turkish", "Afrique du Sud": r"South Africa|Afrique du Sud", "Algérie": r"Algeri",
+    "Côte d'Ivoire": r"Ivory Coast|Cote d.Ivoire|ivoirien", "Égypte": r"Egypt",
 }
 HORS_EUROPE = _rx("|".join("(?:%s)" % m for p, m in SUJETS_PAYS.items() if p not in PAYS_HORS_EUROPE) or r"(?!x)x")
 PAYS_SUIVIS_SUJET = _rx("|".join("(?:%s)" % SUJETS_PAYS[p] for p in PAYS_HORS_EUROPE if p in SUJETS_PAYS) or r"(?!x)x")

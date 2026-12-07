@@ -1,5 +1,5 @@
 window.VEILLE_ALERTES = {
- "mise_a_jour": "2026-11-30T22:13+00:00",
+ "mise_a_jour": "2026-12-07T19:28+00:00",
  "alertes": [
   {
    "id": "k85feb7d48ce",
@@ -120,6 +120,10 @@ window.VEILLE_ALERTES = {
     "en": "…to express their interest to the AI Office by 4 December 2026 . Depending on the number of expressions of…"
    },
    "lies": [
+    "244c93dad33e",
+    "053524ef6bc6",
+    "52cf8b2044a8",
+    "ae737d2d329b",
     "83741ea31cfd",
     "ecaa1c15d777",
     "880f357d29dc",
@@ -137,10 +141,13 @@ window.VEILLE_ALERTES = {
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
+    "4e0d3921f1c7",
     "4a12feee644a",
     "a65c7d292a39",
     "3f3ef2f516fa",
     "3bf1ea9c7894",
+    "9ddc31713e39",
+    "534ec1221e44",
     "0e4c0e246757",
     "1716a3aa61eb",
     "e7cf601e0390",
@@ -191,7 +198,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 70,
+   "nb_lies": 77,
    "active": true
   },
   {
@@ -232,6 +239,10 @@ window.VEILLE_ALERTES = {
     "en": "…or not yet in force., Date of effect: 01/12/2026 ELI:…"
    },
    "lies": [
+    "244c93dad33e",
+    "053524ef6bc6",
+    "52cf8b2044a8",
+    "ae737d2d329b",
     "83741ea31cfd",
     "ecaa1c15d777",
     "880f357d29dc",
@@ -249,10 +260,13 @@ window.VEILLE_ALERTES = {
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
+    "4e0d3921f1c7",
     "4a12feee644a",
     "a65c7d292a39",
     "3f3ef2f516fa",
     "3bf1ea9c7894",
+    "9ddc31713e39",
+    "534ec1221e44",
     "0e4c0e246757",
     "1716a3aa61eb",
     "e7cf601e0390",
@@ -303,7 +317,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 70,
+   "nb_lies": 77,
    "active": true
   },
   {
@@ -513,6 +527,10 @@ window.VEILLE_ALERTES = {
     "lien": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia"
    },
    "lies": [
+    "244c93dad33e",
+    "053524ef6bc6",
+    "52cf8b2044a8",
+    "ae737d2d329b",
     "83741ea31cfd",
     "880f357d29dc",
     "de0631b84987",
@@ -530,10 +548,13 @@ window.VEILLE_ALERTES = {
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
+    "4e0d3921f1c7",
     "4a12feee644a",
     "a65c7d292a39",
     "3f3ef2f516fa",
     "3bf1ea9c7894",
+    "9ddc31713e39",
+    "534ec1221e44",
     "0e4c0e246757",
     "1716a3aa61eb",
     "e7cf601e0390",
@@ -584,7 +605,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 70,
+   "nb_lies": 77,
    "active": true
   },
   {
@@ -625,43 +646,6 @@ window.VEILLE_ALERTES = {
     "4beb55ce26fb"
    ],
    "nb_lies": 1,
-   "active": true
-  },
-  {
-   "id": "k63762671069",
-   "type": "proposition",
-   "texte": "",
-   "inconnu": false,
-   "zone": "Canada",
-   "detecte_le": "2026-11-30",
-   "maj_le": "2026-11-30",
-   "date": "2026-10-23",
-   "fin": "2026-12-04",
-   "version": "2026-11-30-2213",
-   "version_maj": "2026-11-30-2213",
-   "articles": [
-    {
-     "id": "734f6e644f4b",
-     "titre": "News release: Office of the Privacy Commissioner of Canada publishes comments to government consultation on AI transparency",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "Communiqué : Le Commissariat à la protection de la vie privée du Canada publie des commentaires à la consultation gouvernementale sur la transparence IA"
-      }
-     },
-     "lien": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261023/",
-     "source": "Commissariat à la protection de la vie privée du Canada",
-     "zone": "Canada",
-     "date": "2026-10-23",
-     "detecte_le": "2026-11-30",
-     "version": "2026-11-30-2213",
-     "statut": "consultation",
-     "nature": "officielle",
-     "a_verifier": true
-    }
-   ],
-   "nb_articles": 1,
-   "a_verifier": true,
    "active": true
   },
   {
@@ -713,6 +697,10 @@ window.VEILLE_ALERTES = {
     "lien": "https://www.gov.pl/web/cyfryzacja/ai-act--nowe-zasady-korzystania-ze-sztucznej-inteligencji-od-2-grudnia"
    },
    "lies": [
+    "244c93dad33e",
+    "053524ef6bc6",
+    "52cf8b2044a8",
+    "ae737d2d329b",
     "83741ea31cfd",
     "880f357d29dc",
     "de0631b84987",
@@ -730,10 +718,13 @@ window.VEILLE_ALERTES = {
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
+    "4e0d3921f1c7",
     "4a12feee644a",
     "a65c7d292a39",
     "3f3ef2f516fa",
     "3bf1ea9c7894",
+    "9ddc31713e39",
+    "534ec1221e44",
     "0e4c0e246757",
     "1716a3aa61eb",
     "e7cf601e0390",
@@ -784,8 +775,340 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 70,
+   "nb_lies": 77,
    "active": true
+  },
+  {
+   "id": "kb565ca6c7d4",
+   "type": "proposition",
+   "texte": "NIS2",
+   "inconnu": false,
+   "zone": "Pologne",
+   "detecte_le": "2026-12-07",
+   "maj_le": "2026-12-07",
+   "date": "2026-12-03",
+   "fin": "2027-01-04",
+   "version": "2026-12-07-1928",
+   "version_maj": "2026-12-07-1928",
+   "articles": [
+    {
+     "id": "73e81466154b",
+     "titre": "Krajowy plan migracji do kryptografii postkwantowej",
+     "langue": "pl",
+     "trad": {
+      "en": {
+       "titre": "National postquant Cryptography Migration Plan"
+      },
+      "fr": {
+       "titre": "Plan national de migration de la cryptographie postquante"
+      }
+     },
+     "lien": "https://www.gov.pl/web/cyfryzacja/krajowy-plan-migracji-do-kryptografii-postkwantowej",
+     "source": "Ministère du numérique",
+     "zone": "Pologne",
+     "date": "2026-12-03",
+     "detecte_le": "2026-12-07",
+     "version": "2026-12-07-1928",
+     "statut": "lignes_directrices",
+     "nature": "officielle"
+    }
+   ],
+   "nb_articles": 1,
+   "a_verifier": false,
+   "lies": [
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
+    "c9f8526e72c2",
+    "c27bc29bbb5b",
+    "3a7f33f38ef4",
+    "330d6a1caece",
+    "f512dce5627f",
+    "5e4995151120",
+    "9166e287d713",
+    "ee17cf2f3fcd",
+    "f25f99dd226e",
+    "8e5e366e1dff",
+    "3901c91188d7",
+    "734c4d15d6b9",
+    "95661698f1fc",
+    "710a6f0e5978",
+    "b7c18b05b5e7",
+    "nf083ffbdc45",
+    "2ef9d4236629",
+    "f01285f84788",
+    "1e04ec7ac876",
+    "ne936098b541",
+    "8ebfa1f4b6bc",
+    "63aa7c4c18f5",
+    "5a78439e33f4",
+    "n362bccdce09",
+    "b1b61f43c4d8",
+    "e4644b41c05a",
+    "281ba3fd745a",
+    "5b8cc1c5cb07",
+    "11201a361012",
+    "29eddf2783bf",
+    "7b31fbd5898f",
+    "aa536c4932e3",
+    "4632d31c8ef8",
+    "41fa0ff9c48b",
+    "1eccbbdb8619",
+    "2eb217020c09",
+    "64f8d3eff1c5",
+    "a0bf728da210",
+    "04fe76f70754",
+    "89f049acff85",
+    "c76267e7d7d9",
+    "n2d18c011e62",
+    "n14ae6b2f1dc",
+    "855d9cd886f0",
+    "db646503cee0",
+    "81b92f7b5434",
+    "necdb6828002",
+    "c4a2510c7375",
+    "08da9d45d259",
+    "n275d6d134be",
+    "n9e7616a4274",
+    "3cf8168ed768",
+    "b00f865edf0a",
+    "d241a0931f87",
+    "32322c10ca94",
+    "d8a3a4ba56a8",
+    "8d3ec486ff5b",
+    "574c3ed8fab7",
+    "a36eb2dfd43f",
+    "233e75c7746f",
+    "62576ab73272",
+    "f34dcd685e44",
+    "1a8b067a0355",
+    "9e5e6aab08a7",
+    "7286880185ab",
+    "ba8e2ca7ba44",
+    "74ace7ed70ab",
+    "8a675041e196"
+   ],
+   "nb_lies": 71,
+   "active": true
+  },
+  {
+   "id": "k8cb942c3e8a",
+   "type": "proposition",
+   "texte": "RGPD / GDPR",
+   "inconnu": false,
+   "zone": "Europe",
+   "detecte_le": "2026-09-23",
+   "maj_le": "2026-12-07",
+   "date": "2026-11-18",
+   "fin": "2026-10-21",
+   "version": "2026-09-25-1456",
+   "version_maj": "2026-12-07-1928",
+   "articles": [
+    {
+     "id": "1b73881bd12f",
+     "titre": "La AEPD publica ‘El estatuto del delegado de protección de datos’, con orientaciones sobre independencia, garantías organizativas y conflictos de intereses",
+     "langue": "es",
+     "trad": {
+      "en": {
+       "titre": "AEPD publishes' The status of data protection delegate 'with guidelines on independence, organisational guarantees and conflicts of interest"
+      },
+      "fr": {
+       "titre": "AEPD publie» Le statut de délégué à la protection des données «avec des lignes directrices sur l'indépendance, les garanties organisationnelles et les conflits d'intérêts"
+      }
+     },
+     "lien": "https://www.redipd.org/noticias/aepd-publica-estatuto-delegado-proteccion-de-datos",
+     "source": "Red Iberoamericana de Protección de Datos (RedIPD)",
+     "zone": "International",
+     "date": "2026-11-18",
+     "detecte_le": "2026-12-07",
+     "version": "2026-12-07-1928",
+     "statut": "lignes_directrices",
+     "nature": "officielle"
+    },
+    {
+     "id": "61035cf9edcc",
+     "titre": "Új EDPB iránymutatás a GDPR alapján kiszabható közigazgatási bírságokról",
+     "langue": "hu",
+     "trad": {
+      "en": {
+       "titre": "New EDPB Guidelines on administrative penalties under GDPR"
+      },
+      "fr": {
+       "titre": "Nouvelles lignes directrices EDPB sur les sanctions administratives en vertu de RGPD"
+      }
+     },
+     "lien": "https://www.naih.hu/hirek/858-uj-edpb-iranymutatas-a-gdpr-alapjan-kiszabhato-koezigazgatasi-birsagokrol",
+     "source": "NAIH (autorité de protection des données)",
+     "zone": "Hongrie",
+     "date": "2026-10-05",
+     "detecte_le": "2026-10-05",
+     "version": "2026-10-05-1218",
+     "statut": "lignes_directrices",
+     "nature": "officielle"
+    },
+    {
+     "id": "d21844491833",
+     "titre": "EROD ujednolica metodologię nakładania kar i przyjmuje ostateczne wytyczne dotyczące DSA i RODO 25.09.2026",
+     "langue": "pl",
+     "trad": {
+      "en": {
+       "titre": "EROD harmonises the sanctioning methodology and adopts final guidelines for DSA and RODO 25.09.2026"
+      },
+      "fr": {
+       "titre": "EROD harmonise la méthodologie de sanction et adopte des lignes directrices finales pour DSA et RODO 25.09.2026"
+      }
+     },
+     "lien": "https://uodo.gov.pl/pl/185/4584",
+     "source": "UODO (Office for Personal Data Protection)",
+     "zone": "Pologne",
+     "date": "2026-09-25",
+     "detecte_le": "2026-09-25",
+     "version": "2026-09-25-1456",
+     "statut": "lignes_directrices",
+     "nature": "officielle"
+    },
+    {
+     "id": "68a948e73ad7",
+     "titre": "23/09/2026 Comité Europeu para a Proteção de Dados harmoniza aplicação de coimas e aprova orientações sobre a interação entre o RGPD e o Regulamento dos Serviços Digitais",
+     "langue": "pt",
+     "trad": {
+      "en": {
+       "titre": "23/09/2026 European Data Protection Committee harmonises fines and approves guidelines on the interaction between GDPR and Digital Services Regulation"
+      },
+      "fr": {
+       "titre": "23/09/2026 Le Comité européen pour la protection des données harmonise les amendes et approuve les lignes directrices sur l'interaction entre RGPD et le règlement sur les services numériques"
+      }
+     },
+     "lien": "https://www.cnpd.pt/comunicacao-publica/noticias/comite-europeu-para-a-protecao-de-dados-harmoniza-aplicacao-de-coimas-e-aprova-orientacoes-sobre-a-interacao-entre-o-rgpd-e-o-regulamento-dos-servicos-digitais/",
+     "source": "Comissão Nacional de Proteção de Dados (CNPD)",
+     "zone": "Portugal",
+     "date": "2026-09-23",
+     "detecte_le": "2026-10-26",
+     "version": "2026-10-26-1112",
+     "statut": "lignes_directrices",
+     "nature": "officielle"
+    },
+    {
+     "id": "4cf4cac90c14",
+     "titre": "Guidelines 3/2025 on the interplay between the DSA and the GDPR",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Lignes directrices 3/2025 sur l'interaction entre le DSA et le RGPD"
+      }
+     },
+     "lien": "https://www.edpb.europa.eu/documents/guideline/guidelines-32025-on-the-interplay-between-the-dsa-and-the-gdpr_en",
+     "source": "EDPB (European Data Protection Board)",
+     "zone": "Europe",
+     "date": "2026-09-17",
+     "detecte_le": "2026-09-23",
+     "statut": "lignes_directrices",
+     "nature": "officielle"
+    },
+    {
+     "id": "050e584d0be0",
+     "titre": "Guidelines 04/2026 on the application of the power to impose administrative fines in relation to other corrective powers under the GDPR",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Lignes directrices 04/2026 sur l'application du pouvoir d'imposer des amendes administratives en relation avec d'autres pouvoirs correctifs en vertu du RGPD"
+      }
+     },
+     "lien": "https://www.edpb.europa.eu/documents/guideline/guidelines-042026-on-the-application-of-the-power-to-impose-administrative_en",
+     "source": "EDPB (European Data Protection Board)",
+     "zone": "Europe",
+     "date": "2026-09-17",
+     "detecte_le": "2026-09-23",
+     "statut": "lignes_directrices",
+     "nature": "officielle"
+    }
+   ],
+   "nb_articles": 6,
+   "a_verifier": false,
+   "lies": [
+    "6556642d7163",
+    "6fce379b348d",
+    "873b6dbd7ec4",
+    "b423521157e9",
+    "4bcd1a61dcf5",
+    "458cfaad4bd2",
+    "1aa7a856da9b",
+    "592a69308ff9",
+    "f8c1236b452b",
+    "0e0c2dd30403",
+    "482156831327",
+    "5131bb2fa6bc",
+    "6e320c730dd2",
+    "22caeb072bac",
+    "83d1b9737998",
+    "2716ce3d7107",
+    "99834fa440c1",
+    "dfbf1b88b06c",
+    "d63a5bcc6a12",
+    "092b255e9103",
+    "65e9cbdf47fc",
+    "da82926daa69",
+    "d520c5b5033a",
+    "6e2e2ce778b7",
+    "48dbd3a8c2fb",
+    "df78fa5044da",
+    "4818c40838e3",
+    "65f1af6bc747",
+    "21490a6f9177",
+    "3184862c2743",
+    "6b06c10888d9",
+    "6c7d7cbb6885",
+    "403d3c77f9be",
+    "f483a7fe849d",
+    "4a14695e2129",
+    "a1c823870c1a",
+    "d45e8ad52333",
+    "ceea0ceffe69",
+    "732d912784a7",
+    "70686ef59960",
+    "fce32e65c7fc",
+    "430048f97cc6",
+    "9a90e564b411",
+    "44cbedf38fef",
+    "f8a6c66ac981",
+    "c22da2a6c5f9",
+    "eda654112803",
+    "e69a17f2e444",
+    "386041420935",
+    "534ec1221e44",
+    "07efe3db6824",
+    "d31bbc20c6fb",
+    "c793af6b26f2",
+    "145992437dc9",
+    "70fc2006bff7",
+    "fe8bb8454a15",
+    "416856d69b55",
+    "689313fd9149",
+    "861e1c6189fb",
+    "4f2fa67cfa49",
+    "38a1462619ee",
+    "87c49a51d1fb",
+    "9e5950476e11",
+    "a89a5066497c",
+    "e46cb6d2998f",
+    "36c415dda027",
+    "746b1fe5f47f",
+    "eaffeb787a1b",
+    "7387d4c99a44",
+    "5a78439e33f4",
+    "12ca8d705453",
+    "6c84ea1c687d",
+    "62fe5804abe4",
+    "f027c5aea361",
+    "68359659ea8b",
+    "6f8f34192614",
+    "11e044621e6f",
+    "313241488e16",
+    "ffd5f1345202",
+    "ad97fa526195"
+   ],
+   "nb_lies": 127,
+   "active": false
   },
   {
    "id": "k0171816af7f",
@@ -900,6 +1223,7 @@ window.VEILLE_ALERTES = {
     "nd503eae114c",
     "nd7880a166ce",
     "n5db72f6a667",
+    "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
     "ncc540653e2c",
@@ -911,6 +1235,7 @@ window.VEILLE_ALERTES = {
     "87c49a51d1fb",
     "nfbcd07cd1e8",
     "n871d50d5c2c",
+    "nf0c95a92ecc",
     "ncd62bac5db9",
     "n419d1da8147",
     "nb758cc7fe2d",
@@ -961,11 +1286,9 @@ window.VEILLE_ALERTES = {
     "n221e0f6e9e6",
     "n7172eaa00e7",
     "nea67054bb06",
-    "neabda431a4a",
-    "nb45ccab90d3",
-    "n493da50c677"
+    "neabda431a4a"
    ],
-   "nb_lies": 195,
+   "nb_lies": 197,
    "active": false
   },
   {
@@ -1092,10 +1415,14 @@ window.VEILLE_ALERTES = {
    "nb_articles": 6,
    "a_verifier": false,
    "lies": [
+    "6556642d7163",
+    "6fce379b348d",
     "873b6dbd7ec4",
+    "b423521157e9",
     "4bcd1a61dcf5",
     "458cfaad4bd2",
     "1aa7a856da9b",
+    "592a69308ff9",
     "f8c1236b452b",
     "0e0c2dd30403",
     "482156831327",
@@ -1103,11 +1430,14 @@ window.VEILLE_ALERTES = {
     "6e320c730dd2",
     "22caeb072bac",
     "83d1b9737998",
+    "1b73881bd12f",
     "2716ce3d7107",
     "99834fa440c1",
     "dfbf1b88b06c",
     "d63a5bcc6a12",
+    "092b255e9103",
     "65e9cbdf47fc",
+    "da82926daa69",
     "d520c5b5033a",
     "6e2e2ce778b7",
     "48dbd3a8c2fb",
@@ -1119,6 +1449,7 @@ window.VEILLE_ALERTES = {
     "6b06c10888d9",
     "6c7d7cbb6885",
     "403d3c77f9be",
+    "f483a7fe849d",
     "4a14695e2129",
     "a1c823870c1a",
     "d45e8ad52333",
@@ -1126,12 +1457,15 @@ window.VEILLE_ALERTES = {
     "732d912784a7",
     "70686ef59960",
     "fce32e65c7fc",
+    "430048f97cc6",
     "9a90e564b411",
     "44cbedf38fef",
+    "f8a6c66ac981",
     "c22da2a6c5f9",
     "eda654112803",
     "e69a17f2e444",
     "386041420935",
+    "534ec1221e44",
     "07efe3db6824",
     "d31bbc20c6fb",
     "c793af6b26f2",
@@ -1160,218 +1494,9 @@ window.VEILLE_ALERTES = {
     "11e044621e6f",
     "313241488e16",
     "ffd5f1345202",
-    "ad97fa526195",
-    "5d0c34ed1602",
-    "f8e54d6ec725",
-    "6fcd26cd3c51",
-    "dd4e94deae39",
-    "f4d285b45803",
-    "f74b4e65426e",
-    "96980f15d193",
-    "68a948e73ad7",
-    "46d2573c978e",
-    "df4c72d0f724",
-    "b8d75fed0df3"
+    "ad97fa526195"
    ],
-   "nb_lies": 116,
-   "active": false
-  },
-  {
-   "id": "k8cb942c3e8a",
-   "type": "proposition",
-   "texte": "RGPD / GDPR",
-   "inconnu": false,
-   "zone": "Europe",
-   "detecte_le": "2026-09-23",
-   "maj_le": "2026-10-26",
-   "date": "2026-10-05",
-   "fin": "2026-10-21",
-   "version": "2026-09-25-1456",
-   "version_maj": "2026-10-26-1112",
-   "articles": [
-    {
-     "id": "61035cf9edcc",
-     "titre": "Új EDPB iránymutatás a GDPR alapján kiszabható közigazgatási bírságokról",
-     "langue": "hu",
-     "trad": {
-      "en": {
-       "titre": "New EDPB Guidelines on administrative penalties under GDPR"
-      },
-      "fr": {
-       "titre": "Nouvelles lignes directrices EDPB sur les sanctions administratives en vertu de RGPD"
-      }
-     },
-     "lien": "https://www.naih.hu/hirek/858-uj-edpb-iranymutatas-a-gdpr-alapjan-kiszabhato-koezigazgatasi-birsagokrol",
-     "source": "NAIH (autorité de protection des données)",
-     "zone": "Hongrie",
-     "date": "2026-10-05",
-     "detecte_le": "2026-10-05",
-     "version": "2026-10-05-1218",
-     "statut": "lignes_directrices",
-     "nature": "officielle"
-    },
-    {
-     "id": "d21844491833",
-     "titre": "EROD ujednolica metodologię nakładania kar i przyjmuje ostateczne wytyczne dotyczące DSA i RODO 25.09.2026",
-     "langue": "pl",
-     "trad": {
-      "en": {
-       "titre": "EROD harmonises the sanctioning methodology and adopts final guidelines for DSA and RODO 25.09.2026"
-      },
-      "fr": {
-       "titre": "EROD harmonise la méthodologie de sanction et adopte des lignes directrices finales pour DSA et RODO 25.09.2026"
-      }
-     },
-     "lien": "https://uodo.gov.pl/pl/185/4584",
-     "source": "UODO (Office for Personal Data Protection)",
-     "zone": "Pologne",
-     "date": "2026-09-25",
-     "detecte_le": "2026-09-25",
-     "version": "2026-09-25-1456",
-     "statut": "lignes_directrices",
-     "nature": "officielle"
-    },
-    {
-     "id": "68a948e73ad7",
-     "titre": "23/09/2026 Comité Europeu para a Proteção de Dados harmoniza aplicação de coimas e aprova orientações sobre a interação entre o RGPD e o Regulamento dos Serviços Digitais",
-     "langue": "pt",
-     "trad": {
-      "en": {
-       "titre": "23/09/2026 European Data Protection Committee harmonises fines and approves guidelines on the interaction between GDPR and Digital Services Regulation"
-      },
-      "fr": {
-       "titre": "23/09/2026 Le Comité européen pour la protection des données harmonise les amendes et approuve les lignes directrices sur l'interaction entre RGPD et le règlement sur les services numériques"
-      }
-     },
-     "lien": "https://www.cnpd.pt/comunicacao-publica/noticias/comite-europeu-para-a-protecao-de-dados-harmoniza-aplicacao-de-coimas-e-aprova-orientacoes-sobre-a-interacao-entre-o-rgpd-e-o-regulamento-dos-servicos-digitais/",
-     "source": "Comissão Nacional de Proteção de Dados (CNPD)",
-     "zone": "Portugal",
-     "date": "2026-09-23",
-     "detecte_le": "2026-10-26",
-     "version": "2026-10-26-1112",
-     "statut": "lignes_directrices",
-     "nature": "officielle"
-    },
-    {
-     "id": "4cf4cac90c14",
-     "titre": "Guidelines 3/2025 on the interplay between the DSA and the GDPR",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "Lignes directrices 3/2025 sur l'interaction entre le DSA et le RGPD"
-      }
-     },
-     "lien": "https://www.edpb.europa.eu/documents/guideline/guidelines-32025-on-the-interplay-between-the-dsa-and-the-gdpr_en",
-     "source": "EDPB (European Data Protection Board)",
-     "zone": "Europe",
-     "date": "2026-09-17",
-     "detecte_le": "2026-09-23",
-     "statut": "lignes_directrices",
-     "nature": "officielle"
-    },
-    {
-     "id": "050e584d0be0",
-     "titre": "Guidelines 04/2026 on the application of the power to impose administrative fines in relation to other corrective powers under the GDPR",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "Lignes directrices 04/2026 sur l'application du pouvoir d'imposer des amendes administratives en relation avec d'autres pouvoirs correctifs en vertu du RGPD"
-      }
-     },
-     "lien": "https://www.edpb.europa.eu/documents/guideline/guidelines-042026-on-the-application-of-the-power-to-impose-administrative_en",
-     "source": "EDPB (European Data Protection Board)",
-     "zone": "Europe",
-     "date": "2026-09-17",
-     "detecte_le": "2026-09-23",
-     "statut": "lignes_directrices",
-     "nature": "officielle"
-    }
-   ],
-   "nb_articles": 5,
-   "a_verifier": false,
-   "lies": [
-    "873b6dbd7ec4",
-    "4bcd1a61dcf5",
-    "458cfaad4bd2",
-    "1aa7a856da9b",
-    "f8c1236b452b",
-    "0e0c2dd30403",
-    "482156831327",
-    "5131bb2fa6bc",
-    "6e320c730dd2",
-    "22caeb072bac",
-    "83d1b9737998",
-    "2716ce3d7107",
-    "99834fa440c1",
-    "dfbf1b88b06c",
-    "d63a5bcc6a12",
-    "65e9cbdf47fc",
-    "d520c5b5033a",
-    "6e2e2ce778b7",
-    "48dbd3a8c2fb",
-    "df78fa5044da",
-    "4818c40838e3",
-    "65f1af6bc747",
-    "21490a6f9177",
-    "3184862c2743",
-    "6b06c10888d9",
-    "6c7d7cbb6885",
-    "403d3c77f9be",
-    "4a14695e2129",
-    "a1c823870c1a",
-    "d45e8ad52333",
-    "ceea0ceffe69",
-    "732d912784a7",
-    "70686ef59960",
-    "fce32e65c7fc",
-    "9a90e564b411",
-    "44cbedf38fef",
-    "c22da2a6c5f9",
-    "eda654112803",
-    "e69a17f2e444",
-    "386041420935",
-    "07efe3db6824",
-    "d31bbc20c6fb",
-    "c793af6b26f2",
-    "145992437dc9",
-    "70fc2006bff7",
-    "fe8bb8454a15",
-    "416856d69b55",
-    "689313fd9149",
-    "861e1c6189fb",
-    "4f2fa67cfa49",
-    "38a1462619ee",
-    "87c49a51d1fb",
-    "9e5950476e11",
-    "a89a5066497c",
-    "e46cb6d2998f",
-    "36c415dda027",
-    "746b1fe5f47f",
-    "eaffeb787a1b",
-    "7387d4c99a44",
-    "5a78439e33f4",
-    "12ca8d705453",
-    "6c84ea1c687d",
-    "62fe5804abe4",
-    "f027c5aea361",
-    "68359659ea8b",
-    "6f8f34192614",
-    "11e044621e6f",
-    "313241488e16",
-    "ffd5f1345202",
-    "ad97fa526195",
-    "5d0c34ed1602",
-    "f8e54d6ec725",
-    "6fcd26cd3c51",
-    "dd4e94deae39",
-    "f4d285b45803",
-    "f74b4e65426e",
-    "96980f15d193",
-    "46d2573c978e",
-    "df4c72d0f724",
-    "54e666f6c580"
-   ],
-   "nb_lies": 117,
+   "nb_lies": 127,
    "active": false
   },
   {
@@ -1503,6 +1628,10 @@ window.VEILLE_ALERTES = {
    "nb_articles": 3,
    "a_verifier": false,
    "lies": [
+    "244c93dad33e",
+    "053524ef6bc6",
+    "52cf8b2044a8",
+    "ae737d2d329b",
     "83741ea31cfd",
     "ecaa1c15d777",
     "880f357d29dc",
@@ -1520,10 +1649,13 @@ window.VEILLE_ALERTES = {
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
+    "4e0d3921f1c7",
     "4a12feee644a",
     "a65c7d292a39",
     "3f3ef2f516fa",
     "3bf1ea9c7894",
+    "9ddc31713e39",
+    "534ec1221e44",
     "0e4c0e246757",
     "1716a3aa61eb",
     "e7cf601e0390",
@@ -1572,7 +1704,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 68,
+   "nb_lies": 75,
    "active": false
   },
   {
@@ -1667,10 +1799,14 @@ window.VEILLE_ALERTES = {
    "nb_articles": 4,
    "a_verifier": false,
    "lies": [
+    "6556642d7163",
+    "6fce379b348d",
     "873b6dbd7ec4",
+    "b423521157e9",
     "4bcd1a61dcf5",
     "458cfaad4bd2",
     "1aa7a856da9b",
+    "592a69308ff9",
     "f8c1236b452b",
     "0e0c2dd30403",
     "482156831327",
@@ -1678,11 +1814,14 @@ window.VEILLE_ALERTES = {
     "6e320c730dd2",
     "22caeb072bac",
     "83d1b9737998",
+    "1b73881bd12f",
     "2716ce3d7107",
     "99834fa440c1",
     "dfbf1b88b06c",
     "d63a5bcc6a12",
+    "092b255e9103",
     "65e9cbdf47fc",
+    "da82926daa69",
     "d520c5b5033a",
     "6e2e2ce778b7",
     "48dbd3a8c2fb",
@@ -1694,6 +1833,7 @@ window.VEILLE_ALERTES = {
     "6b06c10888d9",
     "6c7d7cbb6885",
     "403d3c77f9be",
+    "f483a7fe849d",
     "4a14695e2129",
     "a1c823870c1a",
     "d45e8ad52333",
@@ -1701,11 +1841,14 @@ window.VEILLE_ALERTES = {
     "732d912784a7",
     "70686ef59960",
     "fce32e65c7fc",
+    "430048f97cc6",
     "9a90e564b411",
     "44cbedf38fef",
+    "f8a6c66ac981",
     "c22da2a6c5f9",
     "eda654112803",
     "e69a17f2e444",
+    "534ec1221e44",
     "07efe3db6824",
     "d31bbc20c6fb",
     "c793af6b26f2",
@@ -1735,20 +1878,9 @@ window.VEILLE_ALERTES = {
     "68359659ea8b",
     "6f8f34192614",
     "11e044621e6f",
-    "313241488e16",
-    "ffd5f1345202",
-    "ad97fa526195",
-    "f8e54d6ec725",
-    "6fcd26cd3c51",
-    "dd4e94deae39",
-    "f74b4e65426e",
-    "96980f15d193",
-    "68a948e73ad7",
-    "46d2573c978e",
-    "df4c72d0f724",
-    "54e666f6c580"
+    "313241488e16"
    ],
-   "nb_lies": 118,
+   "nb_lies": 129,
    "active": false
   },
   {
@@ -1947,6 +2079,7 @@ window.VEILLE_ALERTES = {
     "nd503eae114c",
     "nd7880a166ce",
     "n5db72f6a667",
+    "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
     "ncc540653e2c",
@@ -1958,6 +2091,7 @@ window.VEILLE_ALERTES = {
     "87c49a51d1fb",
     "nfbcd07cd1e8",
     "n871d50d5c2c",
+    "nf0c95a92ecc",
     "ncd62bac5db9",
     "n419d1da8147",
     "nb758cc7fe2d",
@@ -2006,11 +2140,9 @@ window.VEILLE_ALERTES = {
     "n221e0f6e9e6",
     "n7172eaa00e7",
     "nea67054bb06",
-    "neabda431a4a",
-    "nb45ccab90d3",
-    "n493da50c677"
+    "neabda431a4a"
    ],
-   "nb_lies": 195,
+   "nb_lies": 197,
    "active": false
   },
   {
@@ -2102,6 +2234,10 @@ window.VEILLE_ALERTES = {
    "nb_articles": 4,
    "a_verifier": false,
    "lies": [
+    "73e81466154b",
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
     "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
@@ -2117,6 +2253,7 @@ window.VEILLE_ALERTES = {
     "95661698f1fc",
     "710a6f0e5978",
     "b7c18b05b5e7",
+    "nf083ffbdc45",
     "2ef9d4236629",
     "f01285f84788",
     "1e04ec7ac876",
@@ -2166,7 +2303,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 63,
+   "nb_lies": 68,
    "active": false
   },
   {
@@ -2204,6 +2341,7 @@ window.VEILLE_ALERTES = {
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "0e6a26a076b7",
     "ecaa1c15d777",
     "83d1b9737998",
     "d34efaa70621",
@@ -2213,6 +2351,7 @@ window.VEILLE_ALERTES = {
     "9a90e564b411",
     "3901c91188d7",
     "734c4d15d6b9",
+    "ne9c468431b6",
     "2ef9d4236629",
     "1e04ec7ac876",
     "de1007551d4e",
@@ -2235,7 +2374,7 @@ window.VEILLE_ALERTES = {
     "233e75c7746f",
     "f34dcd685e44"
    ],
-   "nb_lies": 30,
+   "nb_lies": 32,
    "active": false
   },
   {
@@ -2316,6 +2455,10 @@ window.VEILLE_ALERTES = {
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "73e81466154b",
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
     "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
@@ -2331,6 +2474,7 @@ window.VEILLE_ALERTES = {
     "95661698f1fc",
     "710a6f0e5978",
     "b7c18b05b5e7",
+    "nf083ffbdc45",
     "2ef9d4236629",
     "f01285f84788",
     "1e04ec7ac876",
@@ -2383,7 +2527,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 66,
+   "nb_lies": 71,
    "active": false
   },
   {
@@ -2424,6 +2568,10 @@ window.VEILLE_ALERTES = {
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "73e81466154b",
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
     "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
@@ -2439,6 +2587,7 @@ window.VEILLE_ALERTES = {
     "95661698f1fc",
     "710a6f0e5978",
     "b7c18b05b5e7",
+    "nf083ffbdc45",
     "2ef9d4236629",
     "f01285f84788",
     "1e04ec7ac876",
@@ -2491,7 +2640,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 66,
+   "nb_lies": 71,
    "active": false
   },
   {
@@ -2530,6 +2679,10 @@ window.VEILLE_ALERTES = {
    "nb_articles": 1,
    "a_verifier": true,
    "lies": [
+    "73e81466154b",
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
     "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
@@ -2545,6 +2698,7 @@ window.VEILLE_ALERTES = {
     "95661698f1fc",
     "710a6f0e5978",
     "b7c18b05b5e7",
+    "nf083ffbdc45",
     "2ef9d4236629",
     "f01285f84788",
     "1e04ec7ac876",
@@ -2597,7 +2751,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 66,
+   "nb_lies": 71,
    "active": false
   },
   {
@@ -2660,6 +2814,10 @@ window.VEILLE_ALERTES = {
    "nb_articles": 2,
    "a_verifier": false,
    "lies": [
+    "73e81466154b",
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
     "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
@@ -2675,6 +2833,7 @@ window.VEILLE_ALERTES = {
     "95661698f1fc",
     "710a6f0e5978",
     "b7c18b05b5e7",
+    "nf083ffbdc45",
     "2ef9d4236629",
     "f01285f84788",
     "1e04ec7ac876",
@@ -2726,7 +2885,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 65,
+   "nb_lies": 70,
    "active": false
   },
   {
@@ -2821,6 +2980,10 @@ window.VEILLE_ALERTES = {
    "nb_articles": 2,
    "a_verifier": false,
    "lies": [
+    "244c93dad33e",
+    "053524ef6bc6",
+    "52cf8b2044a8",
+    "ae737d2d329b",
     "83741ea31cfd",
     "ecaa1c15d777",
     "880f357d29dc",
@@ -2839,10 +3002,13 @@ window.VEILLE_ALERTES = {
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
+    "4e0d3921f1c7",
     "4a12feee644a",
     "a65c7d292a39",
     "3f3ef2f516fa",
     "3bf1ea9c7894",
+    "9ddc31713e39",
+    "534ec1221e44",
     "0e4c0e246757",
     "1716a3aa61eb",
     "e7cf601e0390",
@@ -2891,7 +3057,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 69,
+   "nb_lies": 76,
    "active": false
   },
   {
@@ -2969,6 +3135,10 @@ window.VEILLE_ALERTES = {
     "en": "…will need to comply with this obligation as of 2 December 2027. The draft template is accompanied by a draft…"
    },
    "lies": [
+    "244c93dad33e",
+    "053524ef6bc6",
+    "52cf8b2044a8",
+    "ae737d2d329b",
     "83741ea31cfd",
     "ecaa1c15d777",
     "880f357d29dc",
@@ -2986,10 +3156,13 @@ window.VEILLE_ALERTES = {
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
+    "4e0d3921f1c7",
     "4a12feee644a",
     "a65c7d292a39",
     "3f3ef2f516fa",
     "3bf1ea9c7894",
+    "9ddc31713e39",
+    "534ec1221e44",
     "0e4c0e246757",
     "1716a3aa61eb",
     "e7cf601e0390",
@@ -3040,7 +3213,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 70,
+   "nb_lies": 77,
    "active": false
   },
   {
@@ -3115,6 +3288,7 @@ window.VEILLE_ALERTES = {
     "nd503eae114c",
     "nd7880a166ce",
     "n5db72f6a667",
+    "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
     "ncc540653e2c",
@@ -3125,6 +3299,7 @@ window.VEILLE_ALERTES = {
     "76d182555694",
     "87c49a51d1fb",
     "nfbcd07cd1e8",
+    "nf0c95a92ecc",
     "ncd62bac5db9",
     "n419d1da8147",
     "nb758cc7fe2d",
@@ -3174,11 +3349,9 @@ window.VEILLE_ALERTES = {
     "n960579842d3",
     "n221e0f6e9e6",
     "n7172eaa00e7",
-    "nea67054bb06",
-    "neabda431a4a",
-    "nb45ccab90d3"
+    "nea67054bb06"
    ],
-   "nb_lies": 198,
+   "nb_lies": 200,
    "active": false
   },
   {
@@ -3221,6 +3394,10 @@ window.VEILLE_ALERTES = {
     "en": "Austria: NISG 2026 applies from 1 October 2026 – registration by 31 December 2026. The WKO notes that NISG 2026 (NIS2 transposition, published in the BGBl on 23 December…"
    },
    "lies": [
+    "73e81466154b",
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
     "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
@@ -3236,6 +3413,7 @@ window.VEILLE_ALERTES = {
     "95661698f1fc",
     "710a6f0e5978",
     "b7c18b05b5e7",
+    "nf083ffbdc45",
     "2ef9d4236629",
     "f01285f84788",
     "1e04ec7ac876",
@@ -3289,7 +3467,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 67,
+   "nb_lies": 72,
    "active": false
   },
   {
@@ -3332,6 +3510,10 @@ window.VEILLE_ALERTES = {
     "en": "…the Federal Cybersecurity Office by 31 December 2026 and submit a self-declaration by 30 September 2027; registration arrangements and some requirements are still to be set by regulation.…"
    },
    "lies": [
+    "73e81466154b",
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
     "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
@@ -3347,6 +3529,7 @@ window.VEILLE_ALERTES = {
     "95661698f1fc",
     "710a6f0e5978",
     "b7c18b05b5e7",
+    "nf083ffbdc45",
     "2ef9d4236629",
     "f01285f84788",
     "1e04ec7ac876",
@@ -3400,7 +3583,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 67,
+   "nb_lies": 72,
    "active": false
   },
   {
@@ -3443,6 +3626,10 @@ window.VEILLE_ALERTES = {
     "en": "…prior suspicion, and the sanctioning procedure). The clarifications come ahead of the 31 October 2026 deadline for adopting baseline security measures (determination 379907/2025), which ends…"
    },
    "lies": [
+    "73e81466154b",
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
     "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
@@ -3458,6 +3645,7 @@ window.VEILLE_ALERTES = {
     "95661698f1fc",
     "710a6f0e5978",
     "b7c18b05b5e7",
+    "nf083ffbdc45",
     "2ef9d4236629",
     "f01285f84788",
     "1e04ec7ac876",
@@ -3511,7 +3699,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 67,
+   "nb_lies": 72,
    "active": false
   },
   {
@@ -3571,6 +3759,7 @@ window.VEILLE_ALERTES = {
     "nd503eae114c",
     "nd7880a166ce",
     "n5db72f6a667",
+    "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
     "ncc540653e2c",
@@ -3582,6 +3771,7 @@ window.VEILLE_ALERTES = {
     "87c49a51d1fb",
     "nfbcd07cd1e8",
     "n871d50d5c2c",
+    "nf0c95a92ecc",
     "ncd62bac5db9",
     "n419d1da8147",
     "nb758cc7fe2d",
@@ -3630,11 +3820,9 @@ window.VEILLE_ALERTES = {
     "n9be1102cea8",
     "n960579842d3",
     "n221e0f6e9e6",
-    "n7172eaa00e7",
-    "nea67054bb06",
-    "neabda431a4a"
+    "n7172eaa00e7"
    ],
-   "nb_lies": 199,
+   "nb_lies": 201,
    "active": false
   },
   {
@@ -3717,6 +3905,10 @@ window.VEILLE_ALERTES = {
     "en": "…AI interaction and make synthetic content identifiable (machine-readable marking by 2 December 2026 for systems already on the market); deployers must disclose emotion recognition and…"
    },
    "lies": [
+    "244c93dad33e",
+    "053524ef6bc6",
+    "52cf8b2044a8",
+    "ae737d2d329b",
     "83741ea31cfd",
     "ecaa1c15d777",
     "880f357d29dc",
@@ -3735,10 +3927,13 @@ window.VEILLE_ALERTES = {
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
+    "4e0d3921f1c7",
     "4a12feee644a",
     "a65c7d292a39",
     "3f3ef2f516fa",
     "3bf1ea9c7894",
+    "9ddc31713e39",
+    "534ec1221e44",
     "0e4c0e246757",
     "1716a3aa61eb",
     "e7cf601e0390",
@@ -3789,7 +3984,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 71,
+   "nb_lies": 78,
    "active": false
   },
   {
@@ -3832,6 +4027,10 @@ window.VEILLE_ALERTES = {
     "en": "…mostly entered into force on 11 August 2026, with full implementation scheduled for 28 October 2026. KRiBSI is the supervisory authority and national contact point; financial penalty…"
    },
    "lies": [
+    "244c93dad33e",
+    "053524ef6bc6",
+    "52cf8b2044a8",
+    "ae737d2d329b",
     "83741ea31cfd",
     "ecaa1c15d777",
     "880f357d29dc",
@@ -3850,10 +4049,13 @@ window.VEILLE_ALERTES = {
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
+    "4e0d3921f1c7",
     "4a12feee644a",
     "a65c7d292a39",
     "3f3ef2f516fa",
     "3bf1ea9c7894",
+    "9ddc31713e39",
+    "534ec1221e44",
     "0e4c0e246757",
     "1716a3aa61eb",
     "e7cf601e0390",
@@ -3904,7 +4106,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 71,
+   "nb_lies": 78,
    "active": false
   },
   {
@@ -3965,6 +4167,10 @@ window.VEILLE_ALERTES = {
     "en": "…systems must comply by 2 December 2027 and those embedded in Annex I products by 2 August 2028."
    },
    "lies": [
+    "244c93dad33e",
+    "053524ef6bc6",
+    "52cf8b2044a8",
+    "ae737d2d329b",
     "83741ea31cfd",
     "ecaa1c15d777",
     "880f357d29dc",
@@ -3983,10 +4189,13 @@ window.VEILLE_ALERTES = {
     "20e0311aca88",
     "972c08c416af",
     "a51c198f8174",
+    "4e0d3921f1c7",
     "4a12feee644a",
     "a65c7d292a39",
     "3f3ef2f516fa",
     "3bf1ea9c7894",
+    "9ddc31713e39",
+    "534ec1221e44",
     "0e4c0e246757",
     "1716a3aa61eb",
     "e7cf601e0390",
@@ -4037,7 +4246,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 71,
+   "nb_lies": 78,
    "active": false
   },
   {
@@ -4138,6 +4347,7 @@ window.VEILLE_ALERTES = {
     "nd503eae114c",
     "nd7880a166ce",
     "n5db72f6a667",
+    "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
     "ncc540653e2c",
@@ -4149,6 +4359,7 @@ window.VEILLE_ALERTES = {
     "87c49a51d1fb",
     "nfbcd07cd1e8",
     "n871d50d5c2c",
+    "nf0c95a92ecc",
     "ncd62bac5db9",
     "n419d1da8147",
     "nb758cc7fe2d",
@@ -4197,11 +4408,9 @@ window.VEILLE_ALERTES = {
     "n9be1102cea8",
     "n960579842d3",
     "n221e0f6e9e6",
-    "n7172eaa00e7",
-    "nea67054bb06",
-    "neabda431a4a"
+    "n7172eaa00e7"
    ],
-   "nb_lies": 199,
+   "nb_lies": 201,
    "active": false
   },
   {
@@ -4262,6 +4471,7 @@ window.VEILLE_ALERTES = {
     "nd503eae114c",
     "nd7880a166ce",
     "n5db72f6a667",
+    "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
     "ncc540653e2c",
@@ -4273,6 +4483,7 @@ window.VEILLE_ALERTES = {
     "87c49a51d1fb",
     "nfbcd07cd1e8",
     "n871d50d5c2c",
+    "nf0c95a92ecc",
     "ncd62bac5db9",
     "n419d1da8147",
     "nb758cc7fe2d",
@@ -4321,11 +4532,9 @@ window.VEILLE_ALERTES = {
     "n9be1102cea8",
     "n960579842d3",
     "n221e0f6e9e6",
-    "n7172eaa00e7",
-    "nea67054bb06",
-    "neabda431a4a"
+    "n7172eaa00e7"
    ],
-   "nb_lies": 199,
+   "nb_lies": 201,
    "active": false
   },
   {
@@ -4386,6 +4595,7 @@ window.VEILLE_ALERTES = {
     "nd503eae114c",
     "nd7880a166ce",
     "n5db72f6a667",
+    "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
     "ncc540653e2c",
@@ -4397,6 +4607,7 @@ window.VEILLE_ALERTES = {
     "87c49a51d1fb",
     "nfbcd07cd1e8",
     "n871d50d5c2c",
+    "nf0c95a92ecc",
     "ncd62bac5db9",
     "n419d1da8147",
     "nb758cc7fe2d",
@@ -4445,11 +4656,9 @@ window.VEILLE_ALERTES = {
     "n9be1102cea8",
     "n960579842d3",
     "n221e0f6e9e6",
-    "n7172eaa00e7",
-    "nea67054bb06",
-    "neabda431a4a"
+    "n7172eaa00e7"
    ],
-   "nb_lies": 199,
+   "nb_lies": 201,
    "active": false
   },
   {
@@ -4510,6 +4719,7 @@ window.VEILLE_ALERTES = {
     "nd503eae114c",
     "nd7880a166ce",
     "n5db72f6a667",
+    "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
     "ncc540653e2c",
@@ -4521,6 +4731,7 @@ window.VEILLE_ALERTES = {
     "87c49a51d1fb",
     "nfbcd07cd1e8",
     "n871d50d5c2c",
+    "nf0c95a92ecc",
     "ncd62bac5db9",
     "n419d1da8147",
     "nb758cc7fe2d",
@@ -4569,11 +4780,9 @@ window.VEILLE_ALERTES = {
     "n9be1102cea8",
     "n960579842d3",
     "n221e0f6e9e6",
-    "n7172eaa00e7",
-    "nea67054bb06",
-    "neabda431a4a"
+    "n7172eaa00e7"
    ],
-   "nb_lies": 199,
+   "nb_lies": 201,
    "active": false
   },
   {
@@ -4792,6 +5001,10 @@ window.VEILLE_ALERTES = {
     "en": "…sets a phased timeline for entities registered in 2026 (baseline security measures by 31 July 2027, CSIRT contact by end-2026); 127437/2026 requires NIS entities to report their 'relevant…"
    },
    "lies": [
+    "73e81466154b",
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
     "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
@@ -4807,6 +5020,7 @@ window.VEILLE_ALERTES = {
     "95661698f1fc",
     "710a6f0e5978",
     "b7c18b05b5e7",
+    "nf083ffbdc45",
     "2ef9d4236629",
     "f01285f84788",
     "1e04ec7ac876",
@@ -4860,7 +5074,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 67,
+   "nb_lies": 72,
    "active": false
   },
   {
@@ -4902,6 +5116,10 @@ window.VEILLE_ALERTES = {
     "en": "…Ministry of Digital Affairs register by 3 October 2026, implement security measures by 3 April 2027, and essential entities must complete a first audit by 3 April 2028; administrative…"
    },
    "lies": [
+    "73e81466154b",
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
     "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
@@ -4917,6 +5135,7 @@ window.VEILLE_ALERTES = {
     "95661698f1fc",
     "710a6f0e5978",
     "b7c18b05b5e7",
+    "nf083ffbdc45",
     "2ef9d4236629",
     "f01285f84788",
     "1e04ec7ac876",
@@ -4970,7 +5189,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 67,
+   "nb_lies": 72,
    "active": false
   },
   {
@@ -5012,6 +5231,10 @@ window.VEILLE_ALERTES = {
     "en": "…security measures by 3 April 2027, and essential entities must complete a first audit by 3 April 2028; administrative fines can only be imposed after that date. The law establishes…"
    },
    "lies": [
+    "73e81466154b",
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
     "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
@@ -5027,6 +5250,7 @@ window.VEILLE_ALERTES = {
     "95661698f1fc",
     "710a6f0e5978",
     "b7c18b05b5e7",
+    "nf083ffbdc45",
     "2ef9d4236629",
     "f01285f84788",
     "1e04ec7ac876",
@@ -5080,7 +5304,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 67,
+   "nb_lies": 72,
    "active": false
   },
   {
@@ -5198,6 +5422,10 @@ window.VEILLE_ALERTES = {
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "73e81466154b",
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
     "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
@@ -5213,6 +5441,7 @@ window.VEILLE_ALERTES = {
     "95661698f1fc",
     "710a6f0e5978",
     "b7c18b05b5e7",
+    "nf083ffbdc45",
     "2ef9d4236629",
     "f01285f84788",
     "1e04ec7ac876",
@@ -5265,7 +5494,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 66,
+   "nb_lies": 71,
    "active": false
   },
   {
@@ -5412,6 +5641,7 @@ window.VEILLE_ALERTES = {
     "nd503eae114c",
     "nd7880a166ce",
     "n5db72f6a667",
+    "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
     "ncc540653e2c",
@@ -5423,6 +5653,7 @@ window.VEILLE_ALERTES = {
     "87c49a51d1fb",
     "nfbcd07cd1e8",
     "n871d50d5c2c",
+    "nf0c95a92ecc",
     "ncd62bac5db9",
     "n419d1da8147",
     "nb758cc7fe2d",
@@ -5471,11 +5702,9 @@ window.VEILLE_ALERTES = {
     "n9be1102cea8",
     "n960579842d3",
     "n221e0f6e9e6",
-    "n7172eaa00e7",
-    "nea67054bb06",
-    "neabda431a4a"
+    "n7172eaa00e7"
    ],
-   "nb_lies": 193,
+   "nb_lies": 195,
    "active": false
   },
   {
@@ -5514,6 +5743,10 @@ window.VEILLE_ALERTES = {
    "a_verifier": true,
    "echeance": "2027-04-18",
    "lies": [
+    "73e81466154b",
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
     "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
@@ -5529,6 +5762,7 @@ window.VEILLE_ALERTES = {
     "95661698f1fc",
     "710a6f0e5978",
     "b7c18b05b5e7",
+    "nf083ffbdc45",
     "2ef9d4236629",
     "f01285f84788",
     "1e04ec7ac876",
@@ -5581,7 +5815,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 66,
+   "nb_lies": 71,
    "active": false
   },
   {
@@ -5637,6 +5871,7 @@ window.VEILLE_ALERTES = {
     "nd503eae114c",
     "nd7880a166ce",
     "n5db72f6a667",
+    "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
     "ncc540653e2c",
@@ -5647,6 +5882,7 @@ window.VEILLE_ALERTES = {
     "87c49a51d1fb",
     "nfbcd07cd1e8",
     "n871d50d5c2c",
+    "nf0c95a92ecc",
     "ncd62bac5db9",
     "n419d1da8147",
     "nb758cc7fe2d",
@@ -5696,11 +5932,9 @@ window.VEILLE_ALERTES = {
     "n960579842d3",
     "n221e0f6e9e6",
     "n7172eaa00e7",
-    "nea67054bb06",
-    "neabda431a4a",
-    "nb45ccab90d3"
+    "nea67054bb06"
    ],
-   "nb_lies": 198,
+   "nb_lies": 200,
    "active": false
   },
   {
@@ -5872,6 +6106,7 @@ window.VEILLE_ALERTES = {
     "nd503eae114c",
     "nd7880a166ce",
     "n5db72f6a667",
+    "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
     "ncc540653e2c",
@@ -5882,6 +6117,7 @@ window.VEILLE_ALERTES = {
     "76d182555694",
     "nfbcd07cd1e8",
     "n871d50d5c2c",
+    "nf0c95a92ecc",
     "ncd62bac5db9",
     "n419d1da8147",
     "nb758cc7fe2d",
@@ -5931,11 +6167,9 @@ window.VEILLE_ALERTES = {
     "n960579842d3",
     "n221e0f6e9e6",
     "n7172eaa00e7",
-    "nea67054bb06",
-    "neabda431a4a",
-    "nb45ccab90d3"
+    "nea67054bb06"
    ],
-   "nb_lies": 198,
+   "nb_lies": 200,
    "active": false
   },
   {
@@ -6197,6 +6431,10 @@ window.VEILLE_ALERTES = {
    "nb_articles": 4,
    "a_verifier": false,
    "lies": [
+    "244c93dad33e",
+    "053524ef6bc6",
+    "52cf8b2044a8",
+    "ae737d2d329b",
     "83741ea31cfd",
     "ecaa1c15d777",
     "880f357d29dc",
@@ -6212,9 +6450,12 @@ window.VEILLE_ALERTES = {
     "1a63adf99d50",
     "20e0311aca88",
     "a51c198f8174",
+    "4e0d3921f1c7",
     "4a12feee644a",
     "a65c7d292a39",
     "3bf1ea9c7894",
+    "9ddc31713e39",
+    "534ec1221e44",
     "0e4c0e246757",
     "1716a3aa61eb",
     "e7cf601e0390",
@@ -6265,7 +6506,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 67,
+   "nb_lies": 74,
    "active": false
   },
   {
@@ -6393,6 +6634,10 @@ window.VEILLE_ALERTES = {
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "73e81466154b",
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
     "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
@@ -6407,6 +6652,7 @@ window.VEILLE_ALERTES = {
     "95661698f1fc",
     "710a6f0e5978",
     "b7c18b05b5e7",
+    "nf083ffbdc45",
     "2ef9d4236629",
     "f01285f84788",
     "1e04ec7ac876",
@@ -6460,7 +6706,47 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 66,
+   "nb_lies": 71,
+   "active": false
+  },
+  {
+   "id": "kd9fb3115048",
+   "type": "proposition",
+   "texte": "",
+   "inconnu": false,
+   "zone": "Suède",
+   "detecte_le": "2026-10-22",
+   "maj_le": "2026-10-22",
+   "date": "2026-10-20",
+   "fin": "2026-11-19",
+   "version": "2026-10-22-1302",
+   "version_maj": "2026-10-22-1302",
+   "articles": [
+    {
+     "id": "184c3e3bc1c2",
+     "titre": "Förslag till reglering för en nationell digital infrastruktur på hälsodataområdet",
+     "langue": "sv",
+     "trad": {
+      "en": {
+       "titre": "Proposal for a national digital infrastructure in the field of health data"
+      },
+      "fr": {
+       "titre": "Proposition d ' une infrastructure numérique nationale dans le domaine des données sanitaires"
+      }
+     },
+     "lien": "https://www.ehalsomyndigheten.se/om-ehalsomyndigheten/aktuellt/nyheter/2026/forslag-till-reglering-for-en-nationell-digital-infrastruktur-pa-halsodataomradet/",
+     "source": "eHälsomyndigheten (Agence suédoise de la santé numérique) — actualités",
+     "zone": "Suède",
+     "date": "2026-10-20",
+     "detecte_le": "2026-10-22",
+     "version": "2026-10-22-1302",
+     "statut": "consultation",
+     "nature": "officielle",
+     "a_verifier": true
+    }
+   ],
+   "nb_articles": 1,
+   "a_verifier": true,
    "active": false
   },
   {
@@ -6506,6 +6792,10 @@ window.VEILLE_ALERTES = {
     "en": "...and technical President UKE extends the deadline until 30 November 2026 to submit candidates to the National Council for..."
    },
    "lies": [
+    "73e81466154b",
+    "1a999c320fb8",
+    "8585b70f5d12",
+    "0e6a26a076b7",
     "c9f8526e72c2",
     "c27bc29bbb5b",
     "3a7f33f38ef4",
@@ -6520,6 +6810,7 @@ window.VEILLE_ALERTES = {
     "95661698f1fc",
     "710a6f0e5978",
     "b7c18b05b5e7",
+    "nf083ffbdc45",
     "2ef9d4236629",
     "f01285f84788",
     "1e04ec7ac876",
@@ -6573,7 +6864,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 66,
+   "nb_lies": 71,
    "active": false
   },
   {
@@ -6611,12 +6902,170 @@ window.VEILLE_ALERTES = {
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "0694d5d063f5",
     "f5c0ebe64e80",
     "ne900756ad12",
     "8721dacac751",
     "0473e89d481e"
    ],
-   "nb_lies": 4,
+   "nb_lies": 5,
+   "active": false
+  },
+  {
+   "id": "kf48638ab6f8",
+   "type": "adopte",
+   "texte": "AI Act",
+   "inconnu": false,
+   "zone": "Italie",
+   "detecte_le": "2026-11-09",
+   "maj_le": "2026-11-09",
+   "date": "2026-10-23",
+   "fin": "2026-12-04",
+   "version": "2026-11-09-1000",
+   "version_maj": "2026-11-09-1000",
+   "articles": [
+    {
+     "id": "4e0d3921f1c7",
+     "titre": "Cosa cambia per Data Protection Officer e professionisti della privacy con il Dgls 179/2026",
+     "langue": "it",
+     "trad": {
+      "en": {
+       "titre": "What changes for Data Protection Officer and privacy professionals with the Dgls 179/2026"
+      },
+      "fr": {
+       "titre": "Les changements pour le délégué à la protection des données et les professionnels de la protection de la vie privée avec les Dgls 179/2026"
+      }
+     },
+     "lien": "https://www.federprivacy.org/informazione/primo-piano/in-vigore-il-dgls-179-2026-cosa-cambia-per-data-protection-officer-e-professionisti-della-privacy",
+     "source": "Federprivacy",
+     "zone": "Italie",
+     "date": "2026-10-23",
+     "detecte_le": "2026-11-09",
+     "version": "2026-11-09-1000",
+     "statut": "adopte",
+     "nature": "presse",
+     "a_verifier": true
+    }
+   ],
+   "nb_articles": 1,
+   "a_verifier": true,
+   "lies": [
+    "244c93dad33e",
+    "053524ef6bc6",
+    "52cf8b2044a8",
+    "ae737d2d329b",
+    "83741ea31cfd",
+    "ecaa1c15d777",
+    "880f357d29dc",
+    "de0631b84987",
+    "3a7f33f38ef4",
+    "d860738eb403",
+    "7108d7b0f249",
+    "865b8da0807f",
+    "0cc2e548167c",
+    "047226550e09",
+    "238ab1a64736",
+    "21490a6f9177",
+    "66c7ed5e550a",
+    "b241a110efeb",
+    "1a63adf99d50",
+    "20e0311aca88",
+    "972c08c416af",
+    "a51c198f8174",
+    "4a12feee644a",
+    "a65c7d292a39",
+    "3f3ef2f516fa",
+    "3bf1ea9c7894",
+    "9ddc31713e39",
+    "534ec1221e44",
+    "0e4c0e246757",
+    "1716a3aa61eb",
+    "e7cf601e0390",
+    "898334da6753",
+    "5d608ae28055",
+    "48fdc42e3885",
+    "8d1a4865f535",
+    "b9d9c30b9808",
+    "fb4d2e75e70b",
+    "de1007551d4e",
+    "1ac275ccc7c9",
+    "7387d4c99a44",
+    "f3d4873a81b7",
+    "313241488e16",
+    "8b6b7e958d72",
+    "26e9aff4b41d",
+    "6bdc6a33a46b",
+    "9418f10b2b76",
+    "2f68fe179d07",
+    "52bda5032918",
+    "169a517ea976",
+    "f77c0f6f8867",
+    "45fae9319d74",
+    "5ffddb2e4496",
+    "584a6d7587ff",
+    "286954db7e79",
+    "a6192df23a8c",
+    "cfcaf530206e",
+    "02f30a061fdf",
+    "8e3bac64ee48",
+    "7fefa889ba8b",
+    "aa7b33850e7b",
+    "e7644651c602",
+    "4d5d44c7f9f5",
+    "013bf27dc688",
+    "82e0544acf38",
+    "d4f499c564f0",
+    "f3e7fa6afdb6",
+    "ff28a2c4c662",
+    "fe189ad21034",
+    "41c06504ff92",
+    "7c70632e2fb7",
+    "59ab50bc51b1",
+    "14c9a9382c17",
+    "89c67897fb74",
+    "3c0781745af0",
+    "e6d4e8e8345e",
+    "93541a6b0c64",
+    "8ec25e1d0626"
+   ],
+   "nb_lies": 77,
+   "active": false
+  },
+  {
+   "id": "k63762671069",
+   "type": "proposition",
+   "texte": "",
+   "inconnu": false,
+   "zone": "Canada",
+   "detecte_le": "2026-11-30",
+   "maj_le": "2026-11-30",
+   "date": "2026-10-23",
+   "fin": "2026-12-04",
+   "version": "2026-11-30-2213",
+   "version_maj": "2026-11-30-2213",
+   "articles": [
+    {
+     "id": "734f6e644f4b",
+     "titre": "News release: Office of the Privacy Commissioner of Canada publishes comments to government consultation on AI transparency",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Communiqué : Le Commissariat à la protection de la vie privée du Canada publie des commentaires à la consultation gouvernementale sur la transparence IA"
+      }
+     },
+     "lien": "https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261023/",
+     "source": "Commissariat à la protection de la vie privée du Canada",
+     "zone": "Canada",
+     "date": "2026-10-23",
+     "detecte_le": "2026-11-30",
+     "version": "2026-11-30-2213",
+     "statut": "consultation",
+     "nature": "officielle",
+     "a_verifier": true
+    }
+   ],
+   "nb_articles": 1,
+   "a_verifier": true,
    "active": false
   }
  ]

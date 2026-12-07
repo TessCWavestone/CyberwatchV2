@@ -1,5 +1,5 @@
 {
- "mise_a_jour": "2026-11-30T22:13+00:00",
+ "mise_a_jour": "2026-12-07T19:28+00:00",
  "articles": [
   {
    "id": "cf9dee9a8108",
@@ -8280,16 +8280,7 @@
      "resume": "Le 22 octobre 2026, le gouverneur de Pennsylvanie a signé la loi sur la publicité trompeuse en matière d'intelligence artificielle (projet de loi du Sénat 806). La loi rejoint un nombre croissant de lois de l'État axées sur l'utilisation de IA dans la publicité. Cependant, contrairement aux lois de New York et de Californie, l'exigence de divulgation de la Pennsylvanie n'est pas limitée à AI-generated... Continue Reading..."
     }
    },
-   "echeances": [
-    {
-     "date": "2026-10-22",
-     "approx": false,
-     "extrait": {
-      "fr": "Pennsylvania entérine l'intelligence artificielle Loi sur la publicité trompeuse. Le 22 octobre 2026, le gouverneur de Pennsylvanie a signé la loi sur la publicité trompeuse en matière…"
-     },
-     "publication": true
-    }
-   ],
+   "echeances": [],
    "sujets": [],
    "acronymes": []
   },
@@ -8601,6 +8592,665 @@
     "fr": {
      "titre": "Takeaways clés pour les entités du secteur privé de la nouvelle stratégie Cyber FBI",
      "resume": "Le 9 septembre 2026, le Federal Bureau of Investigation des États-Unis a annoncé la publication de la cyberstratégie FBI (la stratégie). La Stratégie, qui fournit une feuille de route pour la défense du peuple américain et des infrastructures essentielles de la nation dans le cyberespace, se divise en quatre piliers: La Stratégie peut intéresser les organisations au fur et à mesure... Continuer la lecture..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "38fad71fcf86",
+   "titre": "China's Supreme Court issues landmark guidance on AI disputes: Practical implications for businesses",
+   "lien": "https://www.hlc.com/en/publications/chinas-supreme-court-issues-landmark-guidance-on-ai-disputes-practical-implications-for-businesses",
+   "resume": "China's Supreme People's Court has issued its first comprehensive judicial guidance on AI-related disputes, providing important insight into how Chinese courts may apply existing...",
+   "date": "2026-10-14",
+   "date_estimee": false,
+   "detecte_le": "2026-12-07",
+   "version": "2026-12-07-1928",
+   "source": "Hogan Lovells (HLC) - Our thinking",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "score_cyber": 0.51,
+   "score_bruit": 0.442,
+   "score": 0.51,
+   "themes": [
+    "ia"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "moyenne",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "statut": "lignes_directrices",
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "La Cour suprême de Chine publie des directives historiques sur les litiges IA : implications pratiques pour les entreprises",
+     "resume": "La Cour populaire suprême de Chine a publié sa première directive judiciaire complète sur les différends AI-related, fournissant un aperçu important de la façon dont les tribunaux chinois pourraient appliquer..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "0aa46526e64b",
+   "titre": "News AI enforcement efforts continue with New York Attorney General unit 03 December 2026",
+   "lien": "https://www.hlc.com/en/publications/ai-enforcement-efforts-continue-with-new-york-attorney-general-unit",
+   "resume": "",
+   "date": "2026-12-03",
+   "date_estimee": false,
+   "detecte_le": "2026-12-07",
+   "version": "2026-12-07-1928",
+   "source": "Hogan Lovells (HLC) - Our thinking",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "score_cyber": 0.453,
+   "score_bruit": 0.37,
+   "score": 0.453,
+   "themes": [
+    "ia"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "moyenne",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "Nouvelles Les efforts d'application de la loi de IA se poursuivent avec l'unité du procureur général de New York 03 décembre 2026",
+     "resume": ""
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "192768ab37c8",
+   "titre": "MedTech Europe in the headlines in November 2026",
+   "lien": "https://www.medtecheurope.org/2026/12/04/medtech-europe-in-the-headlines-in-november-2026/",
+   "resume": "Recent media coverage put MedTech Europe’s regulatory and policy priorities in the spotlight, from the MDR/IVDR revision and rules for AI-enabled medical technologies to value-based procurement, diagnostics and the EU’s digital and cybersecurity frameworks. Coverage also examined Europe’s competitiveness and prospects for the medtech sector in 2027, while MedTech Europe’s Facts & Figures 2026 and […] The post…",
+   "date": "2026-12-04",
+   "date_estimee": false,
+   "detecte_le": "2026-12-07",
+   "version": "2026-12-07-1928",
+   "source": "MedTech Europe (association européenne des technologies médicales et du DIV)",
+   "zone": "Europe",
+   "nature": "opinion",
+   "rubrique": "secteur",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "revision",
+    "cybersecurity framework",
+    "MDR",
+    "Dispositifs médicaux"
+   ],
+   "groupes": [
+    "Nouveaux textes réglementaires",
+    "Standards Cyber",
+    "Secteur santé : mots clés spécifiques",
+    "Termes santé"
+   ],
+   "amende": null,
+   "score_cyber": 0.548,
+   "score_bruit": 0.41,
+   "score": 0.628,
+   "themes": [
+    "sante_donnees"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": true,
+   "textes_cles": [
+    "IVDR",
+    "MDR (dispositifs médicaux)"
+   ],
+   "motif": "texte clé : IVDR, MDR (dispositifs médicaux)",
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "MedTech Europe dans les titres en novembre 2026",
+     "resume": "La récente couverture médiatique a mis en avant les priorités réglementaires et politiques de MedTech Europe, depuis la révision MDR/IVDR et les règles pour les technologies médicales AI-enabled jusqu'aux achats, diagnostics et cadres numériques et cybersécurité UE. La couverture a également porté sur la compétitivité et les perspectives de l'Europe pour le secteur de la méditech en 2027, tandis que [...] Le poste..."
+    }
+   },
+   "echeances": [
+    {
+     "date": "2026-11-01",
+     "approx": true,
+     "extrait": {
+      "fr": "MedTech Europe dans les titres en novembre 2026. La récente couverture médiatique a mis en avant les priorités réglementaires et…"
+     }
+    }
+   ],
+   "sujets": [
+    "IVDR",
+    "MDR"
+   ],
+   "acronymes": [
+    "IVDR",
+    "MDR"
+   ]
+  },
+  {
+   "id": "0908c6b21826",
+   "titre": "MedTech Europe responds to the first EU review of the International Procurement Instrument",
+   "lien": "https://www.medtecheurope.org/2026/12/04/medtech-europe-responds-to-the-first-eu-review-of-the-international-procurement-instrument/",
+   "resume": "MedTech Europe responded to the European Commission’s consultation on the first review of the International Procurement Instrument (IPI). The instrument aims to improve access for European companies to public procurement markets outside the EU. The submission focused on how the first IPI measure, concerning medical devices from China, has been applied in EU public tenders […] The post MedTech Europe responds to the…",
+   "date": "2026-12-04",
+   "date_estimee": false,
+   "detecte_le": "2026-12-07",
+   "version": "2026-12-07-1928",
+   "source": "MedTech Europe (association européenne des technologies médicales et du DIV)",
+   "zone": "Europe",
+   "nature": "opinion",
+   "rubrique": "secteur",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "Dispositifs médicaux",
+    "Achats publics"
+   ],
+   "groupes": [
+    "Termes santé",
+    "Exigences fournisseurs (santé, secteur public)"
+   ],
+   "amende": null,
+   "score_cyber": 0.442,
+   "score_bruit": 0.384,
+   "score": 0.522,
+   "themes": [
+    "acheteurs_sante",
+    "dm_div"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "moyenne",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "statut": "consultation",
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "MedTech Europe répond au premier examen UE de l'Instrument international d'approvisionnement",
+     "resume": "MedTech Europe a répondu à la consultation de la Commission européenne sur le premier réexamen de l'instrument international d'approvisionnement (IPI). L'instrument vise à améliorer l'accès des entreprises européennes aux marchés publics en dehors du UE. La communication portait sur la manière dont la première mesure IPI concernant les dispositifs médicaux en provenance de Chine a été appliquée dans les appels d'offres publics UE [...] Le post MedTech Europe répond à..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "368a42790b40",
+   "titre": "EUDAMED reaches a major milestone with 7.5 million device records transparently available",
+   "lien": "https://www.medtecheurope.org/2026/12/04/eudamed-reaches-a-major-milestone-with-7-5-million-device-records-transparently-available/",
+   "resume": "On 28 November 2026, the transition period for registering existing devices in EUDAMED, in the European Database on Medical Devices came to an end. The Unique Device Identification (UDI)/Device Registration module should now contain records including both legacy devices and devices under the MDR and IVDR where the first unit was placed on the EU […] The post EUDAMED reaches a major milestone with 7.5 million device…",
+   "date": "2026-12-04",
+   "date_estimee": false,
+   "detecte_le": "2026-12-07",
+   "version": "2026-12-07-1928",
+   "source": "MedTech Europe (association européenne des technologies médicales et du DIV)",
+   "zone": "Europe",
+   "nature": "opinion",
+   "rubrique": "secteur",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "MDR",
+    "Dispositifs médicaux"
+   ],
+   "groupes": [
+    "Secteur santé : mots clés spécifiques",
+    "Termes santé"
+   ],
+   "amende": null,
+   "score_cyber": 0.459,
+   "score_bruit": 0.406,
+   "score": 0.539,
+   "themes": [
+    "cra",
+    "sante_donnees"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "moyenne",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [
+    "IVDR",
+    "MDR (dispositifs médicaux)"
+   ],
+   "motif": "texte clé : IVDR, MDR (dispositifs médicaux)",
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "EUDAMED atteint une étape importante avec 7,5 millions d'enregistrements d'appareils disponibles en toute transparence",
+     "resume": "Le 28 novembre 2026, la période de transition pour l'enregistrement des dispositifs existants dans EUDAMED a pris fin dans la base de données européenne sur les dispositifs médicaux. Le module d'identification unique de l'appareil (UDI)/enregistrement de l'appareil devrait maintenant contenir des enregistrements incluant les appareils existants et les appareils sous les MDR et IVDR où la première unité a été placée sur le UE [...] Le poste EUDAMED atteint une étape importante avec 7,5 millions d'appareils..."
+    }
+   },
+   "echeances": [
+    {
+     "date": "2026-11-28",
+     "approx": false,
+     "extrait": {
+      "fr": "…avec 7,5 millions d'enregistrements d'appareils disponibles en toute transparence. Le 28 novembre 2026, la période de transition pour l'enregistrement des dispositifs existants dans EUDAMED a…"
+     }
+    }
+   ],
+   "sujets": [
+    "IVDR"
+   ],
+   "acronymes": [
+    "IVDR"
+   ]
+  },
+  {
+   "id": "376a846ce378",
+   "titre": "MedTech Europe welcomes European Parliament SANT Committee position on Medical Devices and In Vitro Diagnostics Regulations revision",
+   "lien": "https://www.medtecheurope.org/2026/12/03/medtech-europe-welcomes-european-parliament-sant-committee-position-on-medical-devices-and-in-vitro-diagnostics-regulations-revision/",
+   "resume": "Brussels, 3 December 2026 – MedTech Europe welcomes today’s vote by the European Parliament’s Committee on Public Health (SANT) on the European Commission’s proposal to revise the Medical Devices Regulation (MDR) and In Vitro Diagnostics Regulation (IVDR). The committee’s position marks an important step towards delivering a simpler, more predictable, and innovation-friendly regulatory framework for […] The post…",
+   "date": "2026-12-03",
+   "date_estimee": false,
+   "detecte_le": "2026-12-07",
+   "version": "2026-12-07-1928",
+   "source": "MedTech Europe (association européenne des technologies médicales et du DIV)",
+   "zone": "Europe",
+   "nature": "opinion",
+   "rubrique": "secteur",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "revision",
+    "MDR",
+    "Dispositifs médicaux"
+   ],
+   "groupes": [
+    "Nouveaux textes réglementaires",
+    "Secteur santé : mots clés spécifiques",
+    "Termes santé"
+   ],
+   "amende": null,
+   "score_cyber": 0.462,
+   "score_bruit": 0.489,
+   "score": 0.595,
+   "themes": [
+    "dm_div",
+    "sante_donnees"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": true,
+   "textes_cles": [
+    "IVDR",
+    "MDR (dispositifs médicaux)"
+   ],
+   "motif": "texte clé : IVDR, MDR (dispositifs médicaux)",
+   "statut": "projet",
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "MedTech Europe se félicite de la position du Comité SANT du Parlement européen sur la révision des règlements sur les dispositifs médicaux et les diagnostics in vitro",
+     "resume": "Bruxelles, le 3 décembre 2026 – MedTech Europe salue aujourd'hui le vote de la commission de la santé publique du Parlement européen (SANT) sur la proposition de la Commission européenne de réviser le règlement sur les dispositifs médicaux (MDR) et le règlement sur les diagnostics in vitro (IVDR). La position du comité marque une étape importante vers la mise en place d'un cadre réglementaire plus simple, plus prévisible et favorable à l'innovation [...] Le poste..."
+    }
+   },
+   "echeances": [],
+   "sujets": [
+    "IVDR",
+    "MDR"
+   ],
+   "acronymes": [
+    "IVDR",
+    "MDR"
+   ]
+  },
+  {
+   "id": "1e877dc7af27",
+   "titre": "UK Law Commission’s Proposals to Tighten Product Liability Law Would Facilitate Pharma and Medical Device Claims",
+   "lien": "https://www.insideeulifesciences.com/2026/12/04/uk-law-commissions-proposals-to-tighten-product-liability-law-would-facilitate-pharma-and-medical-device-claims/",
+   "resume": "Summary In October 2026, the Law Commission of England and Wales published a consultation paper proposing reform of the UK’s product liability regime. The existing no-fault, or strict liability, regime would remain, and the proposed reforms would—if implemented—be extensive and claimant-friendly. Proposals of particular relevance to life sciences businesses include: (i) explicitly bringing software and... Continue…",
+   "date": "2026-12-04",
+   "date_estimee": false,
+   "detecte_le": "2026-12-07",
+   "version": "2026-12-07-1928",
+   "source": "Inside EU Life Sciences (blog Covington & Burling)",
+   "zone": "Europe",
+   "nature": "opinion",
+   "rubrique": "secteur",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "consultation paper",
+    "Dispositifs médicaux"
+   ],
+   "groupes": [
+    "Nouveaux textes réglementaires",
+    "Termes santé"
+   ],
+   "amende": null,
+   "score_cyber": 0.518,
+   "score_bruit": 0.43,
+   "score": 0.598,
+   "themes": [
+    "cra",
+    "fournisseurs_publics"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "statut": "consultation",
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "UK Commission du droit des propositions visant à resserrer la loi sur la responsabilité en matière de produits faciliterait les demandes d'homologation de produits pharmaceutiques et d'instruments médicaux",
+     "resume": "Résumé En octobre 2026, la Law Commission of England and Wales a publié un document de consultation proposant une réforme du régime de responsabilité des produits UK. Le régime actuel d'absence de faute ou de responsabilité objective resterait, et les réformes proposées, si elles étaient mises en œuvre, seraient exhaustives et favorables aux demandeurs. Les propositions présentant un intérêt particulier pour les entreprises des sciences de la vie comprennent : (i)... Continuer..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "786ec4ab6403",
+   "titre": "EU-Batterieverordnung: Was Medizinproduktehersteller wissen müssen",
+   "lien": "https://www.johner-institut.de/blog/regulatory-affairs/batterieverordnung/",
+   "resume": "",
+   "date": "2026-12-07",
+   "date_estimee": true,
+   "detecte_le": "2026-12-07",
+   "version": "2026-12-07-1928",
+   "source": "Johner Institut – blog regulatory affairs (MDR/IVDR, AI Act, cybersécurité DM)",
+   "zone": "Allemagne",
+   "nature": "opinion",
+   "rubrique": "secteur",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "Dispositifs médicaux"
+   ],
+   "groupes": [
+    "Termes santé"
+   ],
+   "amende": null,
+   "score_cyber": 0.58,
+   "score_bruit": 0.472,
+   "score": 0.66,
+   "themes": [
+    "acheteurs_sante",
+    "dm_div"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "langue": "de",
+   "trad": {
+    "en": {
+     "titre": "EU-Batterieverordnung: What medical device manufacturers need to know",
+     "resume": ""
+    },
+    "fr": {
+     "titre": "EU-Batterieverordnung: Ce que les fabricants d'appareils médicaux doivent savoir",
+     "resume": ""
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "883086845d52",
+   "titre": "EDPB Makes Automated Decision-Making in Recruitment a 2027 Enforcement Priority",
+   "lien": "https://www.insideprivacy.com/data-privacy/edpb-makes-automated-decision-making-in-recruitment-a-2027-enforcement-priority/",
+   "resume": "The European Data Protection Board (“EDPB”) has selected automated decision-making (“ADM”) in recruitment as the focus of its 2027 Coordinated Enforcement Framework (“CEF”) action. The initiative will in particular examine compliance with Article 22 of the General Data Protection Regulation (“GDPR”), which governs decisions based solely on automated processing, including profiling, that produce legal or... Continue…",
+   "date": "2026-12-03",
+   "date_estimee": false,
+   "detecte_le": "2026-12-07",
+   "version": "2026-12-07-1928",
+   "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "GDPR",
+    "RGPD"
+   ],
+   "groupes": [
+    "Réglementations européennes majeures",
+    "Termes multilingues"
+   ],
+   "amende": null,
+   "filtre_pertinence": true,
+   "score_cyber": 0.496,
+   "score_bruit": 0.511,
+   "score": 0.576,
+   "themes": [
+    "ia",
+    "fournisseurs_publics"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [
+    "RGPD / GDPR"
+   ],
+   "motif": "texte clé : RGPD / GDPR",
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "EDPB rend la prise de décision automatisée lors du recrutement une priorité d'application de la loi de 2027",
+     "resume": "Le Conseil européen de la protection des données (-) a sélectionné la prise de décision automatisée (-) dans le recrutement comme centre de son action 2027 Coordinated Enforcement Framework (-) L'initiative examinera en particulier le respect de l'article 22 du règlement général sur la protection des données, qui régit les décisions fondées uniquement sur le traitement automatisé, y compris le profilage, qui produisent... Continuez..."
+    }
+   },
+   "echeances": [],
+   "sujets": [
+    "GDPR",
+    "EDPB"
+   ],
+   "acronymes": [
+    "GDPR",
+    "EDPB"
+   ]
+  },
+  {
+   "id": "0d24c020a597",
+   "titre": "Japan’s Act on the Protection of Personal Information Reform",
+   "lien": "https://www.hlc.com/en/publications/japans-the-act-on-the-protection-of-personal-information-reform",
+   "resume": "On July 10, 2026, Japan’s Diet passed legislation amending the Act on the Protection of Personal Information (APPI). The amendments were promulgated on July 17, 2026 and, subject to...",
+   "date": "2026-10-07",
+   "date_estimee": false,
+   "detecte_le": "2026-11-30",
+   "version": "2026-11-30-2213",
+   "source": "Hogan Lovells (HLC) - Our thinking",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [
+    "amendment"
+   ],
+   "groupes": [
+    "Nouveaux textes réglementaires"
+   ],
+   "amende": null,
+   "score_cyber": 0.441,
+   "score_bruit": 0.458,
+   "score": 0.471,
+   "themes": [
+    "ia",
+    "nis2"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "moyenne",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [
+    "APPI (Japon)"
+   ],
+   "motif": "texte clé : APPI (Japon)",
+   "bruit": [
+    "hors sujet (autres domaines)"
+   ],
+   "statut": "adopte",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "Japon Loi sur la protection des renseignements personnels",
+     "resume": "Le 10 juillet 2026, la Diète japonaise a adopté une loi modifiant la loi sur la protection des renseignements personnels (APPI). Les amendements ont été promulgués le 17 juillet 2026 et, sous..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "6fec0539129b",
+   "titre": "Japan's critical infrastructure cybersecurity regime: key developments took effect on 1 October 2026",
+   "lien": "https://www.hlc.com/en/publications/japans-critical-infrastructure-cybersecurity-regime-key-developments-took-effect-on-1-october-2026",
+   "resume": "Why companies supporting Japan's critical infrastructure sector should pay attention While Japan's new legislative framework for active cyber defense introduced new notification and...",
+   "date": "2026-10-06",
+   "date_estimee": false,
+   "detecte_le": "2026-11-25",
+   "version": "2026-11-25-1722",
+   "source": "Hogan Lovells (HLC) - Our thinking",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "score_cyber": 0.544,
+   "score_bruit": 0.494,
+   "score": 0.544,
+   "themes": [
+    "nis2"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": true,
+   "textes_cles": [
+    "APPI (Japon)"
+   ],
+   "motif": "texte clé : APPI (Japon)",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "Le régime japonais de cybersécurité des infrastructures essentielles: les principaux développements sont entrés en vigueur le 1er octobre 2026",
+     "resume": "Pourquoi les entreprises qui soutiennent le secteur japonais des infrastructures essentielles devraient prêter attention tandis que le nouveau cadre législatif du Japon pour la cyberdéfense active a introduit une nouvelle notification et..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "d1eae25e20d7",
+   "titre": "Saudi Arabia proposes groundbreaking amendments to personal data protection law",
+   "lien": "https://www.hlc.com/en/publications/saudi-arabia-proposes-groundbreaking-amendments-to-personal-data-protection-law",
+   "resume": "The Saudi Data and Artificial Intelligence Authority (SDAIA) has published, for public consultation, proposed amendments to its Implementing Regulations of the Personal Data Protection Law...",
+   "date": "2026-11-05",
+   "date_estimee": false,
+   "detecte_le": "2026-11-18",
+   "version": "2026-11-18-1016",
+   "source": "Hogan Lovells (HLC) - Our thinking",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [
+    "public consultation",
+    "amendment",
+    "implementing regulation"
+   ],
+   "groupes": [
+    "Nouveaux textes réglementaires"
+   ],
+   "amende": null,
+   "score_cyber": 0.504,
+   "score_bruit": 0.381,
+   "score": 0.534,
+   "themes": [
+    "donnees"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "moyenne",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "statut": "consultation",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "L'Arabie saoudite propose des modifications révolutionnaires à la loi sur la protection des données personnelles",
+     "resume": "L'Autorité saoudienne des données et de l'intelligence artificielle (SDAIA) a publié, pour consultation publique, des propositions de modification de son règlement d'application de la Loi sur la protection des données personnelles..."
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "1d28ff5cb578",
+   "titre": "Singapore issues new AI Risk Management Guidelines for financial institutions",
+   "lien": "https://www.hlc.com/en/publications/mas-issues-new-ai-risk-management-guidelines-for-financial-institutions",
+   "resume": "On 7 October 2026, the Monetary Authority of Singapore (\" MAS \") issued its Guidelines on Artificial Intelligence Risk Management (the \" Guidelines \"), 1 setting out detailed supervisory...",
+   "date": "2026-10-30",
+   "date_estimee": false,
+   "detecte_le": "2026-11-09",
+   "version": "2026-11-09-1000",
+   "source": "Hogan Lovells (HLC) - Our thinking",
+   "zone": "Worldwide",
+   "nature": "opinion",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [
+    "guideline"
+   ],
+   "groupes": [
+    "Standards Cyber"
+   ],
+   "amende": null,
+   "score_cyber": 0.574,
+   "score_bruit": 0.498,
+   "score": 0.604,
+   "themes": [
+    "ia"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "statut": "lignes_directrices",
+   "titre_nettoye": 3,
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "Singapour publie de nouvelles lignes directrices sur la gestion des risques IA à l'intention des institutions financières",
+     "resume": "Le 7 octobre 2026, l ' Autorité monétaire de Singapour ( < < MAS > > ) a publié ses Lignes directrices sur la gestion des risques liés à l ' intelligence artificielle ( < < Lignes directrices > > ), dont l ' une prévoit une surveillance..."
     }
    },
    "echeances": [],

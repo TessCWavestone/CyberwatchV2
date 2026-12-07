@@ -1,6 +1,41 @@
 window.VEILLE_PRESSENTIS = {
- "mise_a_jour": "2026-11-30T22:13+00:00",
+ "mise_a_jour": "2026-12-07T19:28+00:00",
  "sujets": [
+  {
+   "id": "p0d51fd82db0",
+   "sorte": "pressenti",
+   "texte": "",
+   "nom": "",
+   "zone": "Norvège",
+   "premier_signal": "2026-12-07",
+   "dernier_signal": "2026-12-07",
+   "articles": [
+    {
+     "id": "aac93c2ef005",
+     "titre": "Ny KI-strategi: Nkom anbefaler tett samarbeid med Europa",
+     "langue": "nb",
+     "trad": {
+      "en": {
+       "titre": "New KI-strategi: Nkom recommends close cooperation with Europe"
+      },
+      "fr": {
+       "titre": "Nouveau KI-strategi: Nkom recommande une coopération étroite avec l'Europe"
+      }
+     },
+     "lien": "https://nkom.no/aktuelt/ny-ki-strategi-nkom-anbefaler-tett-samarbeid-med-europa",
+     "source": "Nkom (régulateur des communications électroniques, sécurité numérique)",
+     "zone": "Norvège",
+     "date": "2026-12-07",
+     "detecte_le": "2026-12-07",
+     "version": "2026-12-07-1928",
+     "statut": "lignes_directrices",
+     "nature": "officielle"
+    }
+   ],
+   "nb_articles": 1,
+   "nb_sources": 1,
+   "statut": "pressenti"
+  },
   {
    "id": "pb90f1f7033e",
    "sorte": "evolution",
@@ -639,6 +674,37 @@ window.VEILLE_PRESSENTIS = {
    "statut": "pressenti"
   },
   {
+   "id": "p478026eddc6",
+   "sorte": "pressenti",
+   "texte": "",
+   "nom": "",
+   "zone": "Europe",
+   "premier_signal": "2026-10-16",
+   "dernier_signal": "2026-10-16",
+   "articles": [
+    {
+     "id": "a2c56a90f06e",
+     "titre": "Commission Implementing Decision (EU) 2026/2308 of 6 October 2026 on the request for registration, pursuant to Regulation (EU) 2019/788 of the European Parliament and of the Council, of the European citizens’ initiative entitled Creation of a European Digital Space (.IA) for Sovereign AI Governance (notified under document C(2026) 7098)",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Décision d'exécution (UE) 2026/2308 de la Commission du 6 octobre 2026 concernant la demande d'enregistrement, conformément au règlement (UE) 2019/788 du Parlement européen et du Conseil, de l'initiative citoyenne européenne intitulée «Création d'un espace numérique européen (.IA) pour la gouvernance souveraine IA» (notifiée sous le numéro C(2026) 7098)"
+      }
+     },
+     "lien": "https://eur-lex.europa.eu/./legal-content/AUTO/?uri=CELEX:32026D2308",
+     "source": "Législation de l’UE - EUR-Lex",
+     "zone": "Europe",
+     "date": "2026-10-16",
+     "detecte_le": "2026-10-19",
+     "version": "2026-10-19-1048",
+     "nature": "officielle"
+    }
+   ],
+   "nb_articles": 1,
+   "nb_sources": 1,
+   "statut": "pressenti"
+  },
+  {
    "id": "p95798a65645",
    "sorte": "pressenti",
    "texte": "",
@@ -663,6 +729,109 @@ window.VEILLE_PRESSENTIS = {
      "detecte_le": "2026-10-12",
      "version": "2026-10-12-1259",
      "nature": "officielle"
+    }
+   ],
+   "nb_articles": 1,
+   "nb_sources": 1,
+   "statut": "pressenti"
+  },
+  {
+   "id": "pab8a7bfa929",
+   "sorte": "evolution",
+   "texte": "Cybersecurity Act / certification UE",
+   "nom": "",
+   "zone": "Europe",
+   "premier_signal": "2026-06-08",
+   "dernier_signal": "2026-10-08",
+   "articles": [
+    {
+     "id": "ne9c468431b6",
+     "titre": "The EU Cybersecurity Act 2.0 and WTO Law: A compatibility assessment",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "La loi UE sur la cybersécurité 2.0 et la loi WTO : une évaluation de compatibilité"
+      }
+     },
+     "lien": "https://www.kinstellar.com/news-and-insights/detail/4773/the-eu-cybersecurity-act-20-and-wto-law-a-compatibility-assessment",
+     "source": "Veille RKC (Wavestone)",
+     "zone": "Europe",
+     "date": "2026-10-08",
+     "detecte_le": "2026-12-07",
+     "version": "2026-12-07-1928",
+     "nature": "rkc",
+     "a_verifier": true
+    },
+    {
+     "id": "6ce7a030fb65",
+     "titre": "Strategic Shift: The EU Unveils the “Cybersecurity Act 2.0” Package",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Changement stratégique : le UE dévoile le paquet --Cybersecurity Act 2.0--"
+      }
+     },
+     "lien": "https://cybersecuritycoalition.be/strategic-shift-the-eu-unveils-the-cybersecurity-act-2-0-package/",
+     "source": "Cyber Security Coalition (Belgique)",
+     "zone": "Belgique",
+     "date": "2026-09-24",
+     "detecte_le": "2026-09-24",
+     "version": "2026-09-24-0737",
+     "nature": "presse",
+     "a_verifier": true
+    },
+    {
+     "id": "47a570713409",
+     "titre": "EU Cybersecurity Act 2.0 proposal: new trade controls targeting high‑risk suppliers across 18 critical sectors under cybersecurity law",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Proposition de la loi UE sur la cybersécurité 2.0 : nouveaux contrôles commerciaux ciblant les fournisseurs à haut risque dans 18 secteurs critiques en vertu de la loi sur la cybersécurité"
+      }
+     },
+     "lien": "https://www.hlc.com/en/publications/eu-cybersecurity-act-20-proposal-new-trade-controls-targeting-highrisk-suppliers-across",
+     "source": "Hogan Lovells (HLC) - Our thinking",
+     "zone": "Worldwide",
+     "date": "2026-06-08",
+     "detecte_le": "2026-09-25",
+     "version": "2026-09-25-1456",
+     "statut": "projet",
+     "nature": "opinion",
+     "a_verifier": true,
+     "expert": true
+    }
+   ],
+   "nb_articles": 3,
+   "nb_sources": 3,
+   "statut": "pressenti"
+  },
+  {
+   "id": "pbf62c4ee922",
+   "sorte": "evolution",
+   "texte": "APPI (Japon)",
+   "nom": "",
+   "zone": "Europe",
+   "premier_signal": "2026-10-07",
+   "dernier_signal": "2026-10-07",
+   "articles": [
+    {
+     "id": "0d24c020a597",
+     "titre": "Japan’s Act on the Protection of Personal Information Reform",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Japon Loi sur la protection des renseignements personnels"
+      }
+     },
+     "lien": "https://www.hlc.com/en/publications/japans-the-act-on-the-protection-of-personal-information-reform",
+     "source": "Hogan Lovells (HLC) - Our thinking",
+     "zone": "Worldwide",
+     "date": "2026-10-07",
+     "detecte_le": "2026-11-30",
+     "version": "2026-11-30-2213",
+     "statut": "adopte",
+     "nature": "opinion",
+     "expert": true
     }
    ],
    "nb_articles": 1,
@@ -769,58 +938,6 @@ window.VEILLE_PRESSENTIS = {
    "statut": "pressenti"
   },
   {
-   "id": "pab8a7bfa929",
-   "sorte": "evolution",
-   "texte": "Cybersecurity Act / certification UE",
-   "nom": "",
-   "zone": "Europe",
-   "premier_signal": "2026-06-08",
-   "dernier_signal": "2026-09-24",
-   "articles": [
-    {
-     "id": "6ce7a030fb65",
-     "titre": "Strategic Shift: The EU Unveils the “Cybersecurity Act 2.0” Package",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "Changement stratégique : le UE dévoile le paquet --Cybersecurity Act 2.0--"
-      }
-     },
-     "lien": "https://cybersecuritycoalition.be/strategic-shift-the-eu-unveils-the-cybersecurity-act-2-0-package/",
-     "source": "Cyber Security Coalition (Belgique)",
-     "zone": "Belgique",
-     "date": "2026-09-24",
-     "detecte_le": "2026-09-24",
-     "version": "2026-09-24-0737",
-     "nature": "presse",
-     "a_verifier": true
-    },
-    {
-     "id": "47a570713409",
-     "titre": "EU Cybersecurity Act 2.0 proposal: new trade controls targeting high‑risk suppliers across 18 critical sectors under cybersecurity law",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "Proposition de la loi UE sur la cybersécurité 2.0 : nouveaux contrôles commerciaux ciblant les fournisseurs à haut risque dans 18 secteurs critiques en vertu de la loi sur la cybersécurité"
-      }
-     },
-     "lien": "https://www.hlc.com/en/publications/eu-cybersecurity-act-20-proposal-new-trade-controls-targeting-highrisk-suppliers-across",
-     "source": "Hogan Lovells (HLC) - Our thinking",
-     "zone": "Worldwide",
-     "date": "2026-06-08",
-     "detecte_le": "2026-09-25",
-     "version": "2026-09-25-1456",
-     "statut": "projet",
-     "nature": "opinion",
-     "a_verifier": true,
-     "expert": true
-    }
-   ],
-   "nb_articles": 2,
-   "nb_sources": 2,
-   "statut": "pressenti"
-  },
-  {
    "id": "pdd8fe8ba87d",
    "sorte": "pressenti",
    "texte": "",
@@ -850,6 +967,190 @@ window.VEILLE_PRESSENTIS = {
    ],
    "nb_articles": 1,
    "nb_sources": 1,
+   "statut": "pressenti"
+  },
+  {
+   "id": "pbdafa14e5c9",
+   "sorte": "avis",
+   "texte": "RGPD / GDPR",
+   "nom": "",
+   "zone": "Europe",
+   "premier_signal": "2026-01-30",
+   "dernier_signal": "2026-12-03",
+   "articles": [
+    {
+     "id": "883086845d52",
+     "titre": "EDPB Makes Automated Decision-Making in Recruitment a 2027 Enforcement Priority",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "EDPB rend la prise de décision automatisée lors du recrutement une priorité d'application de la loi de 2027"
+      }
+     },
+     "lien": "https://www.insideprivacy.com/data-privacy/edpb-makes-automated-decision-making-in-recruitment-a-2027-enforcement-priority/",
+     "source": "Inside Privacy (blog Covington & Burling – données et cybersécurité)",
+     "zone": "Worldwide",
+     "date": "2026-12-03",
+     "detecte_le": "2026-12-07",
+     "version": "2026-12-07-1928",
+     "nature": "opinion",
+     "expert": true
+    },
+    {
+     "id": "bfec90ddb6b3",
+     "titre": "The new UK Information Commission: Turning data protection enforcement into a team effort",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "La nouvelle Commission d'information UK : transformer l'application de la protection des données en une équipe"
+      }
+     },
+     "lien": "https://www.hlc.com/en/publications/the-new-uk-information-commission-turning-data-protection-enforcement-into-a-team-effort",
+     "source": "Hogan Lovells (HLC) - Our thinking",
+     "zone": "Worldwide",
+     "date": "2026-10-05",
+     "detecte_le": "2026-10-06",
+     "version": "2026-10-06-1206",
+     "nature": "opinion",
+     "expert": true
+    },
+    {
+     "id": "713bebe7c61c",
+     "titre": "Dutch regulator publishes GDPR self-assessment framework for using generative AI",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Le régulateur néerlandais publie le cadre d'auto-évaluation RGPD pour l'utilisation de IA"
+      }
+     },
+     "lien": "https://www.hlc.com/en/publications/dutch-regulator-publishes-gdpr-selfassessment-framework-for-using-generative-ai",
+     "source": "Hogan Lovells (HLC) - Our thinking",
+     "zone": "Worldwide",
+     "date": "2026-07-29",
+     "detecte_le": "2026-09-25",
+     "version": "2026-09-25-1456",
+     "statut": "lignes_directrices",
+     "nature": "opinion",
+     "expert": true
+    },
+    {
+     "id": "851ef646e66c",
+     "titre": "EDPB publishes guidelines on web scraping for generative AI training",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "EDPB publie des lignes directrices sur le grattage web pour la formation générique IA"
+      }
+     },
+     "lien": "https://www.hlc.com/en/publications/edpb-publishes-guidelines-on-web-scraping-for-generative-ai-training",
+     "source": "Hogan Lovells (HLC) - Our thinking",
+     "zone": "Worldwide",
+     "date": "2026-07-22",
+     "detecte_le": "2026-09-25",
+     "version": "2026-09-25-1456",
+     "statut": "adopte",
+     "nature": "opinion",
+     "expert": true
+    },
+    {
+     "id": "2931491c7dd4",
+     "titre": "EDPB publishes new guidelines on anonymization under the GDPR",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "EDPB publie de nouvelles lignes directrices sur l'anonymat sous RGPD"
+      }
+     },
+     "lien": "https://www.hlc.com/en/publications/edpb-publishes-new-guidelines-on-anonymization-under-the-gdpr",
+     "source": "Hogan Lovells (HLC) - Our thinking",
+     "zone": "Worldwide",
+     "date": "2026-07-21",
+     "detecte_le": "2026-09-25",
+     "version": "2026-09-25-1456",
+     "statut": "consultation",
+     "nature": "opinion",
+     "a_verifier": true,
+     "expert": true
+    },
+    {
+     "id": "80ec7e888cd5",
+     "titre": "EDPB Guidelines on processing personal data for scientific research – Key takeaways",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "EDPB Lignes directrices sur le traitement des données à caractère personnel à des fins de recherche scientifique – Principaux choix"
+      }
+     },
+     "lien": "https://www.hlc.com/en/publications/edpb-guidelines-on-processing-personal-data-for-scientific-research-key-takeaways",
+     "source": "Hogan Lovells (HLC) - Our thinking",
+     "zone": "Worldwide",
+     "date": "2026-05-28",
+     "detecte_le": "2026-09-25",
+     "version": "2026-09-25-1456",
+     "statut": "lignes_directrices",
+     "nature": "opinion",
+     "a_verifier": true,
+     "expert": true
+    },
+    {
+     "id": "91c6f3361182",
+     "titre": "AI and Automated Decision-Making in the UK (Part I): The new rules and regulatory guidance",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "IA et prise de décision automatisée dans le UK (Partie I): Les nouvelles règles et directives réglementaires"
+      }
+     },
+     "lien": "https://www.hlc.com/en/publications/ai-and-automated-decisionmaking-in-the-uk-part-i-the-new-rules-and-regulatory-guidance",
+     "source": "Hogan Lovells (HLC) - Our thinking",
+     "zone": "Worldwide",
+     "date": "2026-05-06",
+     "detecte_le": "2026-09-25",
+     "version": "2026-09-25-1456",
+     "statut": "lignes_directrices",
+     "nature": "opinion",
+     "expert": true
+    },
+    {
+     "id": "826da4a29d3d",
+     "titre": "UK’s Data Use and Access Act (2025) data protection provisions come into force",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Les dispositions de la Loi sur l'utilisation des données et l'accès aux données (2025) entrent en vigueur"
+      }
+     },
+     "lien": "https://www.hlc.com/en/publications/uks-data-use-and-access-act-2025-data-protection-provisions-come-into-force",
+     "source": "Hogan Lovells (HLC) - Our thinking",
+     "zone": "Worldwide",
+     "date": "2026-02-06",
+     "detecte_le": "2026-09-25",
+     "version": "2026-09-25-1456",
+     "nature": "opinion",
+     "a_verifier": true,
+     "expert": true
+    },
+    {
+     "id": "245147982189",
+     "titre": "2026: A Year at the Crossroads for Global Data Protection and Privacy",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "2026: Une année à la croisée des chemins pour la protection et la protection des données à l'échelle mondiale"
+      }
+     },
+     "lien": "https://fpf.org/blog/2026-a-year-at-the-crossroads-for-global-data-protection-and-privacy/",
+     "source": "Future of Privacy Forum (FPF)",
+     "zone": "Worldwide",
+     "date": "2026-01-30",
+     "detecte_le": "2026-09-25",
+     "version": "2026-09-25-1456",
+     "nature": "opinion",
+     "expert": true
+    }
+   ],
+   "nb_articles": 9,
+   "nb_sources": 3,
    "statut": "pressenti"
   },
   {
@@ -1577,169 +1878,36 @@ window.VEILLE_PRESSENTIS = {
    "statut": "pressenti"
   },
   {
-   "id": "pbdafa14e5c9",
+   "id": "p94f13757ddf",
    "sorte": "avis",
-   "texte": "RGPD / GDPR",
+   "texte": "APPI (Japon)",
    "nom": "",
    "zone": "Europe",
-   "premier_signal": "2026-01-30",
-   "dernier_signal": "2026-10-05",
+   "premier_signal": "2026-10-06",
+   "dernier_signal": "2026-10-06",
    "articles": [
     {
-     "id": "bfec90ddb6b3",
-     "titre": "The new UK Information Commission: Turning data protection enforcement into a team effort",
+     "id": "6fec0539129b",
+     "titre": "Japan's critical infrastructure cybersecurity regime: key developments took effect on 1 October 2026",
      "langue": "en",
      "trad": {
       "fr": {
-       "titre": "La nouvelle Commission d'information UK : transformer l'application de la protection des données en une équipe"
+       "titre": "Le régime japonais de cybersécurité des infrastructures essentielles: les principaux développements sont entrés en vigueur le 1er octobre 2026"
       }
      },
-     "lien": "https://www.hlc.com/en/publications/the-new-uk-information-commission-turning-data-protection-enforcement-into-a-team-effort",
+     "lien": "https://www.hlc.com/en/publications/japans-critical-infrastructure-cybersecurity-regime-key-developments-took-effect-on-1-october-2026",
      "source": "Hogan Lovells (HLC) - Our thinking",
      "zone": "Worldwide",
-     "date": "2026-10-05",
-     "detecte_le": "2026-10-06",
-     "version": "2026-10-06-1206",
-     "nature": "opinion",
-     "expert": true
-    },
-    {
-     "id": "713bebe7c61c",
-     "titre": "Dutch regulator publishes GDPR self-assessment framework for using generative AI",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "Le régulateur néerlandais publie le cadre d'auto-évaluation RGPD pour l'utilisation de IA"
-      }
-     },
-     "lien": "https://www.hlc.com/en/publications/dutch-regulator-publishes-gdpr-selfassessment-framework-for-using-generative-ai",
-     "source": "Hogan Lovells (HLC) - Our thinking",
-     "zone": "Worldwide",
-     "date": "2026-07-29",
-     "detecte_le": "2026-09-25",
-     "version": "2026-09-25-1456",
-     "statut": "lignes_directrices",
-     "nature": "opinion",
-     "expert": true
-    },
-    {
-     "id": "851ef646e66c",
-     "titre": "EDPB publishes guidelines on web scraping for generative AI training",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "EDPB publie des lignes directrices sur le grattage web pour la formation générique IA"
-      }
-     },
-     "lien": "https://www.hlc.com/en/publications/edpb-publishes-guidelines-on-web-scraping-for-generative-ai-training",
-     "source": "Hogan Lovells (HLC) - Our thinking",
-     "zone": "Worldwide",
-     "date": "2026-07-22",
-     "detecte_le": "2026-09-25",
-     "version": "2026-09-25-1456",
-     "statut": "adopte",
-     "nature": "opinion",
-     "expert": true
-    },
-    {
-     "id": "2931491c7dd4",
-     "titre": "EDPB publishes new guidelines on anonymization under the GDPR",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "EDPB publie de nouvelles lignes directrices sur l'anonymat sous RGPD"
-      }
-     },
-     "lien": "https://www.hlc.com/en/publications/edpb-publishes-new-guidelines-on-anonymization-under-the-gdpr",
-     "source": "Hogan Lovells (HLC) - Our thinking",
-     "zone": "Worldwide",
-     "date": "2026-07-21",
-     "detecte_le": "2026-09-25",
-     "version": "2026-09-25-1456",
-     "statut": "consultation",
+     "date": "2026-10-06",
+     "detecte_le": "2026-11-25",
+     "version": "2026-11-25-1722",
      "nature": "opinion",
      "a_verifier": true,
-     "expert": true
-    },
-    {
-     "id": "80ec7e888cd5",
-     "titre": "EDPB Guidelines on processing personal data for scientific research – Key takeaways",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "EDPB Lignes directrices sur le traitement des données à caractère personnel à des fins de recherche scientifique – Principaux choix"
-      }
-     },
-     "lien": "https://www.hlc.com/en/publications/edpb-guidelines-on-processing-personal-data-for-scientific-research-key-takeaways",
-     "source": "Hogan Lovells (HLC) - Our thinking",
-     "zone": "Worldwide",
-     "date": "2026-05-28",
-     "detecte_le": "2026-09-25",
-     "version": "2026-09-25-1456",
-     "statut": "lignes_directrices",
-     "nature": "opinion",
-     "a_verifier": true,
-     "expert": true
-    },
-    {
-     "id": "91c6f3361182",
-     "titre": "AI and Automated Decision-Making in the UK (Part I): The new rules and regulatory guidance",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "IA et prise de décision automatisée dans le UK (Partie I): Les nouvelles règles et directives réglementaires"
-      }
-     },
-     "lien": "https://www.hlc.com/en/publications/ai-and-automated-decisionmaking-in-the-uk-part-i-the-new-rules-and-regulatory-guidance",
-     "source": "Hogan Lovells (HLC) - Our thinking",
-     "zone": "Worldwide",
-     "date": "2026-05-06",
-     "detecte_le": "2026-09-25",
-     "version": "2026-09-25-1456",
-     "statut": "lignes_directrices",
-     "nature": "opinion",
-     "expert": true
-    },
-    {
-     "id": "826da4a29d3d",
-     "titre": "UK’s Data Use and Access Act (2025) data protection provisions come into force",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "Les dispositions de la Loi sur l'utilisation des données et l'accès aux données (2025) entrent en vigueur"
-      }
-     },
-     "lien": "https://www.hlc.com/en/publications/uks-data-use-and-access-act-2025-data-protection-provisions-come-into-force",
-     "source": "Hogan Lovells (HLC) - Our thinking",
-     "zone": "Worldwide",
-     "date": "2026-02-06",
-     "detecte_le": "2026-09-25",
-     "version": "2026-09-25-1456",
-     "nature": "opinion",
-     "a_verifier": true,
-     "expert": true
-    },
-    {
-     "id": "245147982189",
-     "titre": "2026: A Year at the Crossroads for Global Data Protection and Privacy",
-     "langue": "en",
-     "trad": {
-      "fr": {
-       "titre": "2026: Une année à la croisée des chemins pour la protection et la protection des données à l'échelle mondiale"
-      }
-     },
-     "lien": "https://fpf.org/blog/2026-a-year-at-the-crossroads-for-global-data-protection-and-privacy/",
-     "source": "Future of Privacy Forum (FPF)",
-     "zone": "Worldwide",
-     "date": "2026-01-30",
-     "detecte_le": "2026-09-25",
-     "version": "2026-09-25-1456",
-     "nature": "opinion",
      "expert": true
     }
    ],
-   "nb_articles": 8,
-   "nb_sources": 2,
+   "nb_articles": 1,
+   "nb_sources": 1,
    "statut": "pressenti"
   },
   {
@@ -1828,6 +1996,119 @@ window.VEILLE_PRESSENTIS = {
    "nb_articles": 2,
    "nb_sources": 1,
    "statut": "pressenti"
+  },
+  {
+   "id": "p12d9ddbf6c8",
+   "sorte": "evolution",
+   "texte": "AI Act",
+   "nom": "",
+   "zone": "Europe",
+   "premier_signal": "2026-02-11",
+   "dernier_signal": "2026-06-11",
+   "articles": [
+    {
+     "id": "ec27ca7f8476",
+     "titre": "AI Omnibus deal: EU lawmakers should reject a rollback of AI safeguards",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "IA accord Omnibus: les législateurs UE devraient rejeter un retour en arrière des garanties IA"
+      }
+     },
+     "lien": "https://edri.org/our-work/ai-omnibus-deal-eu-lawmakers-should-reject-a-rollback-of-ai-safeguards/",
+     "source": "EDRi (European Digital Rights)",
+     "zone": "Europe",
+     "date": "2026-06-11",
+     "detecte_le": "2026-09-25",
+     "version": "2026-09-25-1456",
+     "nature": "opinion",
+     "a_verifier": true,
+     "expert": true
+    },
+    {
+     "id": "38cc65510ee5",
+     "titre": "Colorado Revises Its AI Act: What Changed and Why",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Le Colorado révise sa loi IA : ce qui a changé et pourquoi"
+      }
+     },
+     "lien": "https://fpf.org/blog/colorado-revises-its-ai-act-what-changed-and-why/",
+     "source": "Future of Privacy Forum (FPF)",
+     "zone": "Worldwide",
+     "date": "2026-05-19",
+     "detecte_le": "2026-09-25",
+     "version": "2026-09-25-1456",
+     "nature": "opinion",
+     "a_verifier": true,
+     "expert": true
+    },
+    {
+     "id": "05a05ce28ba5",
+     "titre": "EU legislators agree to delay for high-risk AI rules",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Les législateurs de UE conviennent de retarder les règles IA à haut risque"
+      }
+     },
+     "lien": "https://www.hlc.com/en/publications/eu-legislators-agree-to-delay-for-highrisk-ai-rules",
+     "source": "Hogan Lovells (HLC) - Our thinking",
+     "zone": "Worldwide",
+     "date": "2026-05-07",
+     "detecte_le": "2026-09-25",
+     "version": "2026-09-25-1456",
+     "statut": "projet",
+     "nature": "opinion",
+     "a_verifier": true,
+     "expert": true
+    },
+    {
+     "id": "594d7456f012",
+     "titre": "Red Lines under the EU AI Act: Unpacking the Prohibition of Individual Risk Assessment for the Prediction of Criminal Offences",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "Lignes rouges en vertu de la Loi UE IA : Déballage de l'interdiction de l'évaluation du risque individuel pour la prévision d'infractions criminelles"
+      }
+     },
+     "lien": "https://fpf.org/blog/red-lines-under-the-eu-ai-act-unpacking-the-prohibition-of-individual-risk-assessment-for-the-prediction-of-criminal-offences/",
+     "source": "Future of Privacy Forum (FPF)",
+     "zone": "Worldwide",
+     "date": "2026-03-11",
+     "detecte_le": "2026-09-25",
+     "version": "2026-09-25-1456",
+     "nature": "opinion",
+     "a_verifier": true,
+     "expert": true
+    },
+    {
+     "id": "3b3d6722a2c8",
+     "titre": "AI Omnibus: Reject the proposals to undermine transparency in the AI Act",
+     "langue": "en",
+     "trad": {
+      "fr": {
+       "titre": "IA Omnibus: Rejeter les propositions visant à saper la transparence dans la loi IA"
+      }
+     },
+     "lien": "https://edri.org/our-work/ai-omnibus-reject-the-proposals-to-undermine-transparency-in-the-ai-act/",
+     "source": "EDRi (European Digital Rights)",
+     "zone": "Europe",
+     "date": "2026-02-11",
+     "detecte_le": "2026-09-25",
+     "version": "2026-09-25-1456",
+     "statut": "projet",
+     "nature": "opinion",
+     "a_verifier": true,
+     "expert": true
+    }
+   ],
+   "nb_articles": 5,
+   "nb_sources": 3,
+   "statut": "devenu_projet",
+   "devenu_le": "2026-11-30",
+   "alerte": "ka0d6f48800d"
   }
  ]
 };

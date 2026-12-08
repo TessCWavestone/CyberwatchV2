@@ -75,6 +75,7 @@
       sl_du: 'Du', sl_au: 'Au', sl_monitor: 'Inclure les sujets « à surveiller » (avec un bandeau « To verify »)', sl_go: 'Générer',
       sl_syn: 'Synthétique', sl_syn_aide: 'les points clés détectés pendant la période (1 slide par point clé), synthèse par loi, vue par pays, dates et annexe des sources.',
       sl_com: 'Complet', sl_com_aide: 'tous les articles très pertinents et pertinents (et « à surveiller » si coché), regroupés par texte, pays et étape.',
+      sl_exe: 'Briefing exécutif', sl_exe_aide: 'pour le RSSI et la Compliance : agenda, vue d\'ensemble puis 3 parties (focus sur un texte, cartes par région, signaux plus larges), charte Wavestone, contenu calculé par règles fixes.',
       sl_pays: 'Pays à inclure :', sl_pays_tout: 'tout cocher / décocher', sl_pays_vide: 'Cochez au moins un pays.',
       sl_compte: function (n) { return 'Environ ' + n + ' slides avec ces choix.'; },
       sl_mdp: 'Mot de passe des résumés : ', sl_mdp_aide: "Obligatoire. Il déchiffre les résumés et citations écrits par l'IA (jamais affichés sur le site). Il est défini dans le secret GitHub SLIDES_MOT_DE_PASSE ; il n'est ni enregistré ni envoyé.",
@@ -229,6 +230,7 @@
       sl_du: 'From', sl_au: 'To', sl_monitor: 'Include subjects “to monitor” (with a “To verify” banner)', sl_go: 'Generate',
       sl_syn: 'Summary', sl_syn_aide: 'key points detected over the period (1 slide per key point), summary by regulation, view by country, dates and appendix of sources.',
       sl_com: 'Complete', sl_com_aide: 'all highly relevant and relevant articles (and “to monitor” if ticked), grouped by text, country and step.',
+      sl_exe: 'Executive briefing', sl_exe_aide: 'for the CISO and Compliance: agenda, overview, then 3 parts (focus on one text, regional maps, wider signals), Wavestone template, content computed by fixed rules.',
       sl_pays: 'Countries to include:', sl_pays_tout: 'tick / untick all', sl_pays_vide: 'Tick at least one country.',
       sl_compte: function (n) { return 'About ' + n + ' slides with these choices.'; },
       sl_mdp: 'Summaries password: ', sl_mdp_aide: 'Required. It decrypts the AI-written summaries and quotes (never shown on the site). It is set in the GitHub secret SLIDES_MOT_DE_PASSE; it is neither stored nor sent.',
@@ -3140,13 +3142,17 @@
              du: o.du, au: o.au, genere: isoJour(new Date()), exclus: AVIS_SESSION, resumes: RES || {},
              zoneEn: function (z) { var d = ZONES[z]; return d ? d.en : (z || '—'); },
              texteEn: function (x) { return TEXTES_CLES_EN[x] || x; },
-             acteurEn: function (x) { var l = (META.acteurs || {})[x]; return l ? l.en : ''; } };
+             acteurEn: function (x) { var l = (META.acteurs || {})[x]; return l ? l.en : ''; },
+             // briefing exécutif (v12) : tous les articles de la période, fond de carte, régions et thèmes
+             tous: ARTICLES, monde: MONDE, zoneInfo: function (z) { return ZONES[z] || null; },
+             themeEn: function (k) { return (THEMES_P[k] || {}).en || ''; } };
   }
   document.getElementById('export-slides').addEventListener('click', function () {
     var auj = new Date(), du = el('input', { type: 'date', value: isoJour(new Date(auj.getTime() - 30 * 864e5)) }), au = el('input', { type: 'date', value: isoJour(auj) });
     var cb = el('input', { type: 'checkbox' }); cb.checked = true;
     var mdp = el('input', { type: 'password', autocomplete: 'off' });
     var rSyn = el('input', { type: 'radio', name: 'sl-mode', value: 'synthese' }), rCom = el('input', { type: 'radio', name: 'sl-mode', value: 'complet' });
+    var rExe = el('input', { type: 'radio', name: 'sl-mode', value: 'executif' });
     rSyn.checked = true;
     // pays présents dans la veille, tous cochés par défaut
     var zonesVues = {};
@@ -3160,27 +3166,29 @@
     var boitePays = el('div', { className: 'sl-pays' }, cases);
     var compte = el('p', { className: 'sl-compte', text: '…' });
     function options() {
-      return { mode: rSyn.checked ? 'synthese' : 'complet', du: du.value, au: au.value, surveiller: cb.checked,
+      return { mode: rExe.checked ? 'executif' : rSyn.checked ? 'synthese' : 'complet', du: du.value, au: au.value, surveiller: cb.checked,
                pays: cases.map(function (l) { return l.firstChild; }).filter(function (c) { return c.checked; }).map(function (c) { return c.value; }) };
     }
     function estimer() {
       var o = options();
-      cb.disabled = o.mode === 'synthese';
+      cb.disabled = o.mode !== 'complet';
       if (!o.du || !o.au || o.du > o.au) { compte.textContent = t('sl_bad'); return; }
       if (!o.pays.length) { compte.textContent = t('sl_pays_vide'); return; }
       (besoinArchives(o.du) ? chargerArchives() : Promise.resolve())
         .then(function () { return chargerJs('slides.js', function () { return !!window.CW_SLIDES; }); })
-        .then(function () { compte.textContent = t('sl_compte')(window.CW_SLIDES.compter(donneesSlides(o, null))); })
+        .then(function () { return o.mode === 'executif' ? chargerJs('slides_exec.js', function () { return !!window.CW_SLIDES_EXEC; }) : null; })
+        .then(function () { compte.textContent = t('sl_compte')((o.mode === 'executif' ? window.CW_SLIDES_EXEC : window.CW_SLIDES).compter(donneesSlides(o, null))); })
         .catch(function () { compte.textContent = ''; });
     }
     tout.addEventListener('click', function () {
       var tous = cases.every(function (l) { return l.firstChild.checked; });
       cases.forEach(function (l) { l.firstChild.checked = !tous; }); estimer();
     });
-    [du, au, cb, rSyn, rCom].concat(cases.map(function (l) { return l.firstChild; })).forEach(function (x) { x.addEventListener('change', estimer); });
+    [du, au, cb, rSyn, rCom, rExe].concat(cases.map(function (l) { return l.firstChild; })).forEach(function (x) { x.addEventListener('change', estimer); });
     demander(t('sl_title'), [t('sl_lead'),
       el('div', { className: 'sl-modes' }, [el('label', null, [rSyn, ' ', el('strong', { text: t('sl_syn') }), ' — ' + t('sl_syn_aide')]),
-                                             el('label', null, [rCom, ' ', el('strong', { text: t('sl_com') }), ' — ' + t('sl_com_aide')])]),
+                                             el('label', null, [rCom, ' ', el('strong', { text: t('sl_com') }), ' — ' + t('sl_com_aide')]),
+                                             el('label', null, [rExe, ' ', el('strong', { text: t('sl_exe') }), ' — ' + t('sl_exe_aide')])]),
       el('label', { className: 'sl-champ' }, [t('sl_du') + ' ', du]), el('label', { className: 'sl-champ' }, [t('sl_au') + ' ', au]),
       el('label', { className: 'sl-check' }, [cb, ' ' + t('sl_monitor')]),
       el('p', { className: 'sl-pays-titre' }, [t('sl_pays') + ' ', tout]), boitePays, compte,
@@ -3215,8 +3223,17 @@
                           chargerJs('assets/slides/images.js', function () { return !!window.CW_SLIDES_IMG; }),
                           chargerJs('slides.js', function () { return !!window.CW_SLIDES; })]);
     }).then(function () {
+      // briefing exécutif (v12) : générateur et images de la charte chargés seulement pour ce support
+      if (o.mode !== 'executif') return null;
+      return Promise.all([chargerJs('slides_exec.js', function () { return !!window.CW_SLIDES_EXEC; }),
+                          chargerJs('assets/slides/images_exec.js', function () { return !!window.CW_SLIDES_EXEC_IMG; })]);
+    }).then(function () {
       if (RES === null) toast(t('sl_sans_resumes'));
       var D = donneesSlides(o, RES);
+      if (o.mode === 'executif') {
+        var IMG = {}; [window.CW_SLIDES_IMG, window.CW_SLIDES_EXEC_IMG].forEach(function (x) { Object.keys(x).forEach(function (k) { IMG[k] = x[k]; }); });
+        return window.CW_SLIDES_EXEC.construire(window.PptxGenJS, IMG, D).writeFile({ fileName: 'cyberwatch_executive_briefing_' + du + '_' + au + '.pptx' });
+      }
       return window.CW_SLIDES.construire(window.PptxGenJS, window.CW_SLIDES_IMG, D)
         .writeFile({ fileName: 'cyberwatch_' + (o.mode === 'synthese' ? 'points_cles' : 'complet') + '_' + du + '_' + au + '.pptx' });
     }).then(function () { toast(t('sl_done')); }).catch(function (e) { if (e && e.message === 'mdp') { toast(t('sl_mdp_faux')); return; } console.error(e); toast(t('sl_err')); });

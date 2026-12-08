@@ -1,5 +1,5 @@
 window.VEILLE_ACRONYMES = {
- "mise_a_jour": "2026-12-07T19:28+00:00",
+ "mise_a_jour": "2026-12-08T11:08+00:00",
  "glossaire": {
   "ΓΚΠΔ": {
    "langues": [
@@ -149,7 +149,7 @@ window.VEILLE_ACRONYMES = {
    "groupe": "textes",
    "fr": "Cyber Resilience Act (CRA)",
    "en": "Cyber Resilience Act (CRA)",
-   "nb_articles": 202,
+   "nb_articles": 204,
    "exemple": {
     "date": "2026-11-30",
     "lien": "https://www.security.nl/posting/963678/Minister%3A+koelsystemen+vallen+onder+CRA-wet%2C+maar+niet+als+kritiek+product?channel=rss",
@@ -655,11 +655,26 @@ window.VEILLE_ACRONYMES = {
    }
   },
   {
+   "code": "CNIL",
+   "groupe": "autorites",
+   "fr": "CNIL",
+   "en": "CNIL",
+   "nb_articles": 53,
+   "exemple": {
+    "date": "2026-12-08",
+    "lien": "https://cyber.gouv.fr/actualites/la-cnil-inria-le-peren-et-lanssi-publient-paname/",
+    "titre": "PANAME : Outil open‑source de la CNIL, Inria, PEReN & ANSSI pour mesurer la confidentialité des IA",
+    "langue": "fr",
+    "titre_fr": "",
+    "titre_en": "PANAME: Open-source tool of CNIL, Inria, PEReN & ANSSI to measure the confidentiality of AI"
+   }
+  },
+  {
    "code": "NCSC",
    "groupe": "autorites",
    "fr": "NCSC (Royaume-Uni, Pays-Bas, Suisse…)",
    "en": "NCSC (UK, NL, CH…)",
-   "nb_articles": 55,
+   "nb_articles": 53,
    "exemple": {
     "date": "2026-12-02",
     "lien": "https://www.ncsc.gov.uk/blogs/outsourced-it-make-cyber-essentials-easier",
@@ -667,21 +682,6 @@ window.VEILLE_ACRONYMES = {
     "langue": "en",
     "titre_fr": "externalisé IT? Faciliter les Cyber Essentiels",
     "titre_en": ""
-   }
-  },
-  {
-   "code": "CNIL",
-   "groupe": "autorites",
-   "fr": "CNIL",
-   "en": "CNIL",
-   "nb_articles": 51,
-   "exemple": {
-    "date": "2026-11-24",
-    "lien": "https://www.cnil.fr/fr/acteurs-secteur-livraison-responsabilites",
-    "titre": "Acteurs du secteur de la livraison : comment définir les responsabilités au regard du RGPD ?",
-    "langue": "fr",
-    "titre_fr": "",
-    "titre_en": "Actors in the delivery sector: how to define responsibilities with regard to GDPR?"
    }
   },
   {
@@ -764,7 +764,7 @@ window.VEILLE_ACRONYMES = {
    "groupe": "autorites",
    "fr": "NKI (Hongrie)",
    "en": "NKI (Hungary)",
-   "nb_articles": 21,
+   "nb_articles": 20,
    "exemple": {
     "date": "2026-12-03",
     "lien": "https://nki.gov.hu/it-biztonsag/hirek/a-microsoft-uj-ellenorzeseket-vezet-be-az-automatizalt-csalasok-blokkolasara/",
@@ -790,6 +790,21 @@ window.VEILLE_ACRONYMES = {
    }
   },
   {
+   "code": "ANSSI",
+   "groupe": "autorites",
+   "fr": "ANSSI",
+   "en": "ANSSI",
+   "nb_articles": 13,
+   "exemple": {
+    "date": "2026-12-08",
+    "lien": "https://cyber.gouv.fr/actualites/la-cnil-inria-le-peren-et-lanssi-publient-paname/",
+    "titre": "PANAME : Outil open‑source de la CNIL, Inria, PEReN & ANSSI pour mesurer la confidentialité des IA",
+    "langue": "fr",
+    "titre_fr": "",
+    "titre_en": "PANAME: Open-source tool of CNIL, Inria, PEReN & ANSSI to measure the confidentiality of AI"
+   }
+  },
+  {
    "code": "SZTFH",
    "groupe": "autorites",
    "fr": "SZTFH (Hongrie)",
@@ -802,21 +817,6 @@ window.VEILLE_ACRONYMES = {
     "langue": "hu",
     "titre_fr": "Technologie et sensibilisation: Nouveau niveau de coopération en matière de cybersécurité au niveau national",
     "titre_en": "Technology and awareness: New level of domestic cybersecurity cooperation"
-   }
-  },
-  {
-   "code": "ANSSI",
-   "groupe": "autorites",
-   "fr": "ANSSI",
-   "en": "ANSSI",
-   "nb_articles": 11,
-   "exemple": {
-    "date": "2026-11-23",
-    "lien": "https://cyber.gouv.fr/actualites/lanssi-accompagne-les-organisations-dans-leur-securisation/",
-    "titre": "L’ANSSI accompagne les organisations dans leur sécurisation",
-    "langue": "fr",
-    "titre_fr": "",
-    "titre_en": "The ANSSI supports organisations in their security"
    }
   },
   {
@@ -985,6 +985,21 @@ window.VEILLE_ACRONYMES = {
    }
   },
   {
+   "code": "ANS",
+   "groupe": "autorites",
+   "fr": "Agence du numérique en santé",
+   "en": "French Digital Health Agency (ANS)",
+   "nb_articles": 7,
+   "exemple": {
+    "date": "2026-11-04",
+    "lien": "https://esante.gouv.fr/actualites/segur-du-numerique-en-sante-ouverture-du-referencement-vague-2-pour-les-logiciels-des-sages-femmes",
+    "titre": "Ségur du numérique en santé : ouverture du référencement vague 2 pour les logiciels des sages-femmes et paramédicaux",
+    "langue": "fr",
+    "titre_fr": "",
+    "titre_en": "Healthy Digital Secur: Open vague SEO 2 for midwives and paramedics software"
+   }
+  },
+  {
    "code": "gematik",
    "groupe": "autorites",
    "fr": "gematik",
@@ -1027,21 +1042,6 @@ window.VEILLE_ACRONYMES = {
     "langue": "da",
     "titre_fr": "5,6 millions pour des projets innovants dans le nouveau défi de la cybersécurité",
     "titre_en": "5.6 million for innovative projects in new cybersecurity challenge"
-   }
-  },
-  {
-   "code": "ANS",
-   "groupe": "autorites",
-   "fr": "Agence du numérique en santé",
-   "en": "French Digital Health Agency (ANS)",
-   "nb_articles": 6,
-   "exemple": {
-    "date": "2026-10-15",
-    "lien": "https://esante.gouv.fr/actualites/espace-europeen-des-donnees-de-sante-contribuez-aux-travaux-europeens",
-    "titre": "Espace européen des données de santé : contribuez aux travaux européens",
-    "langue": "fr",
-    "titre_fr": "",
-    "titre_en": "European Health Data Area: contribute to European work"
    }
   },
   {
@@ -1150,6 +1150,36 @@ window.VEILLE_ACRONYMES = {
    }
   },
   {
+   "code": "PFPDT / EDÖB",
+   "groupe": "autorites",
+   "fr": "PFPDT / EDÖB (Suisse)",
+   "en": "FDPIC (Switzerland)",
+   "nb_articles": 4,
+   "exemple": {
+    "date": "2026-11-06",
+    "lien": "https://www.edoeb.admin.ch/fr/violation-de-la-securite-des-donnees-le-taf-confirme-le-devoir-dinformation-dune-exploitante-de-boutique-en-ligne",
+    "titre": "«Violation de la sécurité des données : Le Tribunal administratif fédéral confirme le devoir d’information d’une exploitante de boutique en ligne»",
+    "langue": "fr",
+    "titre_fr": "",
+    "titre_en": "\"Data Security Violation: The Federal Administrative Court confirms the information duty of an online shop operator\""
+   }
+  },
+  {
+   "code": "EOF",
+   "groupe": "autorites",
+   "fr": "EOF (Grèce)",
+   "en": "EOF (Greece)",
+   "nb_articles": 4,
+   "exemple": {
+    "date": "2026-09-18",
+    "lien": "https://www.eof.gr/%ce%b1%ce%bd%ce%ac%ce%ba%ce%bb%ce%b7%cf%83%ce%b7-%cf%84%ce%b7%cf%82-%cf%80%ce%b1%cf%81%cf%84%ce%af%ce%b4%ce%b1%cf%82-0366002724-%cf%84%ce%bf%cf%85-%ce%b9%ce%b1%cf%84%cf%81%ce%bf%cf%84%ce%b5%cf%87/",
+    "titre": "Ανάκληση της παρτίδας 0366002724 του Ιατροτεχνολογικού προϊόντος UR-TEST 120ml Sterile Ουροσυλλέκτης",
+    "langue": "el",
+    "titre_fr": "Retrait du lot 0366002724 du dispositif médical UR-TEST 120ml Urocallor stérile",
+    "titre_en": "Withdrawal of batch 0366002724 of the medical device UR-TEST 120ml Sterile Urocollector"
+   }
+  },
+  {
    "code": "EDPS",
    "groupe": "autorites",
    "fr": "CEPD (contrôleur) / EDPS",
@@ -1192,6 +1222,21 @@ window.VEILLE_ACRONYMES = {
     "langue": "cs",
     "titre_fr": "Restriction temporaire de l'interface électronique SÚKL pour la soumission des rapports de vigilance des dispositifs médicaux",
     "titre_en": "Temporary restriction of SÚKL electronic interface for submission of vigilance reports of medical devices"
+   }
+  },
+  {
+   "code": "RDI",
+   "groupe": "autorites",
+   "fr": "RDI (Pays-Bas)",
+   "en": "RDI (Netherlands)",
+   "nb_articles": 3,
+   "exemple": {
+    "date": "2026-12-08",
+    "lien": "https://www.rdi.nl/actueel/nieuws/2026/12/08/speerpunten-toezicht-digitale-weerbaarheid-energiesector-2027",
+    "titre": "De speerpunten van het RDI-toezicht op digitale weerbaarheid in de energiesector in 2027 Een betrouwbare energievoorziening is onmisbaar voor onze samenleving. Tegelijk neemt de druk op digitale weerbaarheid toe. De ... 08-12-2026 9:00 Lees verder",
+    "langue": "nl",
+    "titre_fr": "L'accent de RDI-toezicht sur la résilience numérique dans le secteur énergétique en 2027 Un approvisionnement énergétique fiable est indispensable pour notre société. En même temps, la pression sur la résilience numérique augmente. Les ... 08-12-2026 9:00 Lire plus",
+    "titre_en": "RDI-toezicht's focus on digital resilience in the energy sector in 2027 A reliable energy supply is indispensable for our society. At the same time, the pressure on digital resilience is increasing. The ... 08-12-2026 9:00 Read more"
    }
   },
   {
@@ -1255,21 +1300,6 @@ window.VEILLE_ACRONYMES = {
    }
   },
   {
-   "code": "PFPDT / EDÖB",
-   "groupe": "autorites",
-   "fr": "PFPDT / EDÖB (Suisse)",
-   "en": "FDPIC (Switzerland)",
-   "nb_articles": 3,
-   "exemple": {
-    "date": "2026-11-06",
-    "lien": "https://www.edoeb.admin.ch/fr/violation-de-la-securite-des-donnees-le-taf-confirme-le-devoir-dinformation-dune-exploitante-de-boutique-en-ligne",
-    "titre": "«Violation de la sécurité des données : Le Tribunal administratif fédéral confirme le devoir d’information d’une exploitante de boutique en ligne»",
-    "langue": "fr",
-    "titre_fr": "",
-    "titre_en": "\"Data Security Violation: The Federal Administrative Court confirms the information duty of an online shop operator\""
-   }
-  },
-  {
    "code": "Swissmedic",
    "groupe": "autorites",
    "fr": "Swissmedic",
@@ -1312,21 +1342,6 @@ window.VEILLE_ACRONYMES = {
     "langue": "pl",
     "titre_fr": "En savoir plus sur : Cours NASK-PIB avec système S46",
     "titre_en": "More About: NASK-PIB Course with S46 System"
-   }
-  },
-  {
-   "code": "RDI",
-   "groupe": "autorites",
-   "fr": "RDI (Pays-Bas)",
-   "en": "RDI (Netherlands)",
-   "nb_articles": 2,
-   "exemple": {
-    "date": "2026-09-11",
-    "lien": "https://www.rdi.nl/onderwerpen/draadloze-apparatuur/handel-en-apparatuur/cra",
-    "titre": "Pays-Bas : la RDI rappelle les obligations de signalement CRA en vigueur depuis le 11 septembre 2026",
-    "langue": "fr",
-    "titre_fr": "",
-    "titre_en": "Netherlands: RDI highlights CRA reporting obligations applicable since 11 September 2026"
    }
   },
   {
@@ -1463,21 +1478,6 @@ window.VEILLE_ACRONYMES = {
     "titre_fr": "",
     "titre_en": "Norway: Norwegian Board of Health Supervision clarifies Digital Security Act requirements"
    }
-  },
-  {
-   "code": "EOF",
-   "groupe": "autorites",
-   "fr": "EOF (Grèce)",
-   "en": "EOF (Greece)",
-   "nb_articles": 1,
-   "exemple": {
-    "date": "2026-09-03",
-    "lien": "https://www.eof.gr/%ce%b1%ce%bd%ce%ac%ce%ba%ce%bb%ce%b7%cf%83%ce%b7-%cf%8c%ce%bb%cf%89%ce%bd-%cf%84%cf%89%ce%bd-%cf%80%ce%b1%cf%81%cf%84%ce%af%ce%b4%cf%89%ce%bd-%cf%84%ce%bf%cf%85-%cf%80%ce%b1%cf%81%ce%b1%ce%ba%ce%ac/",
-    "titre": "Ανάκληση όλων των παρτίδων του παρακάτω πίνακα, του Ιατροτεχνολογικού προϊόντος κατηγορίας MDD Class IIb, Σωλήνες τραχειοστομίας Hi-Lo με αεροθάλαμο Shiley",
-    "langue": "el",
-    "titre_fr": "Retrait de tous les lots du tableau ci-dessous de la catégorie d'instruments médicaux MDD Classe IIb, tubes de trachéostomie Hi-Lo avec sa sas Shiley",
-    "titre_en": "Withdrawal of all batches of the table below, of the medical device category MDD Class IIb, Hi-Lo tracheostomy tubes with Shiley airlock"
-   }
   }
  ],
  "candidats": [
@@ -1578,6 +1578,18 @@ window.VEILLE_ACRONYMES = {
    }
   },
   {
+   "code": "PFPDT",
+   "nb_articles": 3,
+   "exemple": {
+    "date": "2026-10-21",
+    "lien": "https://www.edoeb.admin.ch/fr/authentification-par-reconnaissance-vocale-le-tribunal-administratif-federal-confirme-la-position-du-pfpdt",
+    "titre": "«Authentification par reconnaissance vocale : Le Tribunal administratif fédéral confirme la position du PFPDT concernant l’obtention d’un consentement exprès»",
+    "titre_fr": "",
+    "titre_en": "\"Voice Recognition Authentication: Federal Administrative Court confirms PFPDT's position on obtaining express consent\"",
+    "langue": "fr"
+   }
+  },
+  {
    "code": "EEDS",
    "nb_articles": 3,
    "exemple": {
@@ -1635,6 +1647,18 @@ window.VEILLE_ACRONYMES = {
     "titre_fr": "L'espagnol DPA amende Securitas Direct EUR 100 000 pour avoir rendu l'exercice des droits des personnes concernées plus difficile en orientant les personnes vers un numéro de téléphone payant",
     "titre_en": "",
     "langue": "en"
+   }
+  },
+  {
+   "code": "MDD",
+   "nb_articles": 3,
+   "exemple": {
+    "date": "2026-09-07",
+    "lien": "https://www.eof.gr/%ce%b1%ce%bd%ce%ac%ce%ba%ce%bb%ce%b7%cf%83%ce%b7-%cf%84%cf%89%ce%bd-%cf%80%ce%b1%cf%81%cf%84%ce%af%ce%b4%cf%89%ce%bd-%cf%84%ce%bf%cf%85-%cf%83%cf%85%ce%bd%ce%b7%ce%bc%ce%bc%ce%ad%ce%bd%ce%bf%cf%85-11/",
+    "titre": "Ανάκληση των παρτίδων του συνημμένου πίνακα, του Ιατροτεχνολογικού προϊόντος κατηγορίας MDD Class I, NDI Passive Sphere & κιτ βελόνων βιοψίας.",
+    "titre_fr": "Retrait des lots du tableau ci-joint, de la trousse à aiguilles passives et biopsies de classe MDD classe I, NDI.",
+    "titre_en": "Withdrawal of batches of the attached table, the Class MDD Class I, NDI Passive Sphere & biopsy needle kit.",
+    "langue": "el"
    }
   },
   {

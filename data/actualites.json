@@ -3,8 +3,8 @@
   "titre": "Cyber Watch",
   "surtitre": "Veille réglementaire — Wavestone",
   "sous_titre": "Cybersécurité · Données · IA · Dispositifs médicaux — collecte automatique chaque lundi",
-  "mise_a_jour": "2026-12-07T19:28+00:00",
-  "version": "2026-12-07-1928",
+  "mise_a_jour": "2026-12-08T11:08+00:00",
+  "version": "2026-12-08-1108",
   "nb_sources": 297,
   "url_lancer_maj": "https://github.com/TessCWavestone/CyberwatchV2/actions/workflows/veille.yml",
   "depot": "TessCWavestone/CyberwatchV2",
@@ -15,19 +15,19 @@
   "ia": {
    "actif": true,
    "modele": "Qwen2.5-7B-Instruct-Q4_K_M.gguf",
-   "faits": 48,
-   "erreur": ""
+   "faits": 25,
+   "erreur": "Time limit reached: 25 articles sorted by the AI, the others will be at the next collection."
   },
   "traduction": {
    "active": true,
    "moteur": true,
-   "faites": 312,
+   "faites": 33,
    "en_attente": 0,
    "erreur": ""
   },
-  "nb_nouveaux": 79,
-  "nb_ecartes_nouveaux": 1767,
-  "nb_essentiel": 397,
+  "nb_nouveaux": 14,
+  "nb_ecartes_nouveaux": 379,
+  "nb_essentiel": 403,
   "textes_cles_en": {
    "RGPD / GDPR": "GDPR",
    "MDR (dispositifs médicaux)": "MDR (medical devices)",
@@ -85,7 +85,7 @@
   },
   "pages": {
    "tentees": 400,
-   "lues": 252
+   "lues": 272
   },
   "acteurs": {
    "dm": {
@@ -763,10 +763,553 @@
     "groupe": "autorites"
    }
   },
-  "nb_versions": 22,
-  "nb_alertes": 12
+  "nb_versions": 23,
+  "nb_alertes": 10
  },
  "articles": [
+  {
+   "id": "ef859c4cad30",
+   "titre": "Traficomin Kyberturvallisuuskeskus suosittelee nopeuttamaan siirtymää kvanttiturvalliseen salaukseen",
+   "lien": "https://www.kyberturvallisuuskeskus.fi/fi/uutiset/traficomin-kyberturvallisuuskeskus-suosittelee-nopeuttamaan-siirtymaa-kvanttiturvalliseen-salaukseen?mtm_campaign=rss&mtm_source=rss&mtm_medium=rss",
+   "resume": "Tekoälyn kehitys lisää tarvetta varautua salausmenetelmien turvallisuuden heikkenemiseen. Traficom suosittelee organisaatioita nopeuttamaan kvanttiturvalliseen salaukseen siirtymisen (PQC-siirtymä) valmisteluja oman riskiarvionsa pohjalta.",
+   "date": "2026-12-08",
+   "date_estimee": false,
+   "detecte_le": "2026-12-08",
+   "version": "2026-12-08-1108",
+   "source": "Centre de cybersécurité de Traficom",
+   "zone": "Finlande",
+   "nature": "officielle",
+   "rubrique": "autres",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "Cybersécurité (réglementation)"
+   ],
+   "groupes": [
+    "Termes multilingues"
+   ],
+   "amende": null,
+   "titre_nettoye": 3,
+   "score_cyber": 0.608,
+   "score_bruit": 0.565,
+   "themes": [
+    "dm_div",
+    "nis2"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "faible",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "IA : guide ou commentaire sans texte suivi",
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "score": 0.689,
+   "ia": {
+    "v": "t6",
+    "avis": "a_surveiller",
+    "motif": "guide_sans_texte",
+    "type": "lignes_directrices",
+    "sujet": "oui",
+    "applicable": "oui",
+    "secteur": "non",
+    "exclusion": "aucune",
+    "page": true,
+    "m": 1
+   },
+   "langue": "fi",
+   "trad": {
+    "en": {
+     "titre": "Traficomin Cybersecurity recommends speeding up migration to quantum security encryption",
+     "resume": "The development of artificial intelligence increases the need to prepare for a deterioration in the security of encryption methods. Traficom recommends organisations to speed up preparations for the PQC-siirtymä migration based on their own risk assessment."
+    },
+    "fr": {
+     "titre": "Traficomin Cybersecurity recommande d'accélérer la migration vers le chiffrement quantique de sécurité",
+     "resume": "Le développement de l'intelligence artificielle accroît la nécessité de se préparer à une détérioration de la sécurité des méthodes de chiffrement. Traficom recommande aux organisations d'accélérer les préparatifs de la migration PQC-siirtymä sur la base de leur propre évaluation des risques."
+    }
+   },
+   "echeances": [],
+   "sujets": [
+    "Traficom"
+   ],
+   "acronymes": [
+    "Traficom"
+   ]
+  },
+  {
+   "id": "b4019edb6688",
+   "titre": "PANAME : Outil open‑source de la CNIL, Inria, PEReN & ANSSI pour mesurer la confidentialité des IA",
+   "lien": "https://cyber.gouv.fr/actualites/la-cnil-inria-le-peren-et-lanssi-publient-paname/",
+   "resume": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+   "date": "2026-12-08",
+   "date_estimee": false,
+   "detecte_le": "2026-12-08",
+   "version": "2026-12-08-1108",
+   "source": "ANSSI (Agence Nationale de la Sécurité des SI)",
+   "zone": "France",
+   "nature": "officielle",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "titre_nettoye": 3,
+   "score_cyber": 0.631,
+   "score_bruit": 0.621,
+   "themes": [
+    "ia",
+    "retours_importants"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [
+    "RGPD / GDPR"
+   ],
+   "motif": "texte clé : RGPD / GDPR",
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "tc": [
+     "RGPD / GDPR"
+    ],
+    "sig": true,
+    "sig_net": true,
+    "sujet": true,
+    "sujet_fort": true,
+    "statut": "lignes_directrices"
+   },
+   "score": 0.631,
+   "statut": "lignes_directrices",
+   "ia": {
+    "v": "t6",
+    "avis": "pertinent",
+    "motif": "lignes_directrices",
+    "type": "lignes_directrices",
+    "sujet": "oui",
+    "applicable": "oui",
+    "secteur": "non",
+    "exclusion": "aucune",
+    "page": true,
+    "m": 1
+   },
+   "langue": "fr",
+   "trad": {
+    "en": {
+     "titre": "PANAME: Open-source tool of CNIL, Inria, PEReN & ANSSI to measure the confidentiality of AI",
+     "resume": "CNIL, Inria, PEReN, and the ANSSI publish PANAME, the open source library to evaluate the confidentiality of the d"
+    }
+   },
+   "echeances": [],
+   "sujets": [
+    "CNIL",
+    "ANSSI"
+   ],
+   "acronymes": [
+    "CNIL",
+    "ANSSI"
+   ]
+  },
+  {
+   "id": "18f6393a6102",
+   "titre": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+   "lien": "https://www.cnil.fr/fr/paname",
+   "resume": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données personnelles pour les chercheurs, industriels et régulateurs.",
+   "date": "2026-12-08",
+   "date_estimee": false,
+   "detecte_le": "2026-12-08",
+   "version": "2026-12-08-1108",
+   "source": "CNIL",
+   "zone": "France",
+   "nature": "officielle",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "RGPD"
+   ],
+   "groupes": [
+    "Termes multilingues"
+   ],
+   "amende": null,
+   "titre_nettoye": 3,
+   "score_cyber": 0.652,
+   "score_bruit": 0.655,
+   "themes": [
+    "ia"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [
+    "RGPD / GDPR"
+   ],
+   "motif": "texte clé : RGPD / GDPR",
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "tc": [
+     "RGPD / GDPR"
+    ],
+    "sig": true,
+    "sig_net": true,
+    "sujet": true,
+    "sujet_fort": true,
+    "statut": "lignes_directrices"
+   },
+   "score": 0.732,
+   "sens_fort": true,
+   "statut": "lignes_directrices",
+   "ia": {
+    "v": "t6",
+    "avis": "pertinent",
+    "motif": "projet_consultation",
+    "type": "projet_consultation",
+    "sujet": "oui",
+    "applicable": "oui",
+    "secteur": "non",
+    "exclusion": "aucune",
+    "page": true,
+    "m": 1
+   },
+   "langue": "fr",
+   "trad": {
+    "en": {
+     "titre": "CNIL, Inria, PEReN, and the ANSSI publish PANAME, the open source library to evaluate the confidentiality of the d",
+     "resume": "On the occasion of the INESIA Evaluation and Security Day of 7 December 2026, CNIL, Inria, PEReN and ANSSI announce the publication of the first version of PANAME, a standardized tool for auditing the risks of storing personal data for researchers, industry and regulators."
+    }
+   },
+   "echeances": [
+    {
+     "date": "2026-12-07",
+     "approx": false,
+     "extrait": {
+      "en": "…confidentiality of the d. On the occasion of the INESIA Evaluation and Security Day of 7 December 2026, CNIL, Inria, PEReN and ANSSI announce the publication of the first version of PANAME, a…"
+     }
+    }
+   ],
+   "sujets": [
+    "CNIL",
+    "ANSSI"
+   ],
+   "acronymes": [
+    "CNIL",
+    "ANSSI"
+   ]
+  },
+  {
+   "id": "9f03f5965a33",
+   "titre": "De speerpunten van het RDI-toezicht op digitale weerbaarheid in de energiesector in 2027 Een betrouwbare energievoorziening is onmisbaar voor onze samenleving. Tegelijk neemt de druk op digitale weerbaarheid toe. De ... 08-12-2026 9:00 Lees verder",
+   "lien": "https://www.rdi.nl/actueel/nieuws/2026/12/08/speerpunten-toezicht-digitale-weerbaarheid-energiesector-2027",
+   "resume": "",
+   "date": "2026-12-08",
+   "date_estimee": false,
+   "detecte_le": "2026-12-08",
+   "version": "2026-12-08-1108",
+   "source": "RDI — Rijksinspectie Digitale Infrastructuur (autorité NIS2)",
+   "zone": "Pays-Bas",
+   "nature": "officielle",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "titre_nettoye": 3,
+   "score_cyber": 0.601,
+   "score_bruit": 0.532,
+   "themes": [
+    "cra",
+    "acheteurs_sante"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": true,
+   "a_verifier": false,
+   "textes_cles": [
+    "NIS2"
+   ],
+   "motif": "texte clé : NIS2",
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "tc": [
+     "NIS2"
+    ],
+    "sig": true,
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "score": 0.601,
+   "ia": {
+    "v": "t6",
+    "avis": "pertinent",
+    "motif": "lignes_directrices",
+    "type": "lignes_directrices",
+    "sujet": "oui",
+    "applicable": "oui",
+    "secteur": "non",
+    "exclusion": "autre_secteur",
+    "page": true,
+    "m": 1
+   },
+   "langue": "nl",
+   "trad": {
+    "en": {
+     "titre": "RDI-toezicht's focus on digital resilience in the energy sector in 2027 A reliable energy supply is indispensable for our society. At the same time, the pressure on digital resilience is increasing. The ... 08-12-2026 9:00 Read more",
+     "resume": ""
+    },
+    "fr": {
+     "titre": "L'accent de RDI-toezicht sur la résilience numérique dans le secteur énergétique en 2027 Un approvisionnement énergétique fiable est indispensable pour notre société. En même temps, la pression sur la résilience numérique augmente. Les ... 08-12-2026 9:00 Lire plus",
+     "resume": ""
+    }
+   },
+   "echeances": [],
+   "sujets": [
+    "RDI"
+   ],
+   "acronymes": [
+    "RDI"
+   ]
+  },
+  {
+   "id": "3c96580f25a4",
+   "titre": "Memahami Kewajiban Pelindungan Data Pribadi dalam Proses Akuisisi 8 Des 2026 • Dennis Erico F G Pasaribu",
+   "lien": "https://www.hukumonline.com/berita/a/memahami-kewajiban-pelindungan-data-pribadi-dalam-proses-akuisisi-lt6b17b7d6bc72f/",
+   "resume": "",
+   "date": "2026-12-08",
+   "date_estimee": true,
+   "detecte_le": "2026-12-08",
+   "version": "2026-12-08-1108",
+   "source": "Hukumonline",
+   "zone": "Indonésie",
+   "nature": "presse",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "pelindungan data pribadi"
+   ],
+   "groupes": [
+    "Réglementations Cyber"
+   ],
+   "amende": null,
+   "filtre_pertinence": true,
+   "titre_nettoye": 3,
+   "score_cyber": 0.592,
+   "score_bruit": 0.543,
+   "themes": [
+    "donnees",
+    "fournisseurs_publics"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": false,
+   "a_verifier": true,
+   "textes_cles": [
+    "UU PDP (Indonésie)"
+   ],
+   "motif": "IA : texte adopté, publié ou en vigueur",
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "tc": [
+     "UU PDP (Indonésie)"
+    ],
+    "sujet": true
+   },
+   "score": 0.672,
+   "ia": {
+    "v": "t6",
+    "avis": "pertinent",
+    "motif": "texte_officiel",
+    "type": "texte_officiel",
+    "sujet": "non",
+    "applicable": "oui",
+    "secteur": "non",
+    "exclusion": "aucune",
+    "page": true,
+    "m": 1
+   },
+   "langue": "id",
+   "trad": {
+    "en": {
+     "titre": "Understand Private Data Protection Liabilities in the Acquisition Process 8 Des 2026",
+     "resume": ""
+    },
+    "fr": {
+     "titre": "Comprendre les passifs privés en matière de protection des données dans le processus d'acquisition 8 Des 2026",
+     "resume": ""
+    }
+   },
+   "bruit": [
+    "marchés / entreprises"
+   ],
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
+  },
+  {
+   "id": "02b7e5de6446",
+   "titre": "Retour sur la journée sur l’évaluation et la sécurité de l’IA organisée par l’INESIA",
+   "lien": "https://cyber.gouv.fr/actualites/retour-sur-la-journee-evaluation-securite-ia-de-linesia/",
+   "resume": "Retour sur la journée scientifique de l'INESIA au cours de laquelle l'institut a présenté ses travaux sur l'impact de l'IA sur la sécurité des systèmes d'information critiques.",
+   "date": "2026-12-07",
+   "date_estimee": false,
+   "detecte_le": "2026-12-08",
+   "version": "2026-12-08-1108",
+   "source": "ANSSI (Agence Nationale de la Sécurité des SI)",
+   "zone": "France",
+   "nature": "officielle",
+   "rubrique": "autres",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "titre_nettoye": 3,
+   "score_cyber": 0.723,
+   "score_bruit": 0.606,
+   "themes": [
+    "ia"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "faible",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "source officielle, sujet secondaire : événements / webinaires",
+   "bruit": [
+    "événements / webinaires"
+   ],
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "sig": true,
+    "sig_net": true,
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "score": 0.723,
+   "sens_fort": true,
+   "ia": {
+    "v": "t6",
+    "avis": "a_surveiller",
+    "motif": "politique",
+    "type": "politique",
+    "sujet": "oui",
+    "applicable": "oui",
+    "secteur": "non",
+    "exclusion": "aucune",
+    "page": true,
+    "m": 1
+   },
+   "langue": "fr",
+   "trad": {
+    "en": {
+     "titre": "Review of the AI assessment and safety day organised by the INESIA",
+     "resume": "A review of the INESIA Scientific Day on which the Institute presented its work on the impact of AI on the security of critical information systems."
+    }
+   },
+   "echeances": [],
+   "sujets": [
+    "ANSSI"
+   ],
+   "acronymes": [
+    "ANSSI"
+   ]
+  },
+  {
+   "id": "6a2d9ffbe50f",
+   "titre": "ΕΑΚ: Δεν αποτελεί κερκόπορτα ψηφιακής παραβίασης μια στατική σελίδα παρουσίασης – Η διάδοση εσφαλμένων πληροφοριών δημιουργεί ασκόπως κλίμα ανησυχίας και εκφοβισμού στην κοινή γνώμη",
+   "lien": "https://cyber.gov.gr/eak-den-apotelei-kerkoporta-psifiakis-paraviasis-mia-statiki-selida-paroysiasis-i-diadosi-esfalmenon-pliroforion-dimioyrgei-askopos-klima-anisychias-kai-ekfovismoy-stin-koini-gnomi/",
+   "resume": "Η κυβερνοασφάλεια δεν προσφέρεται για αυθαίρετες τεχνικές ερμηνείες ούτε για τη δημιουργία εντυπώσεων χωρίς αποδεικτικά στοιχεία. Η διάδοση ανακριβών ισχυρισμών περί ψηφιακών παραβιάσεων, χωρίς προηγούμενη τεχνική επαλήθευση, δεν συμβάλλει στην… Το άρθρο ΕΑΚ: Δεν αποτελεί κερκόπορτα ψηφιακής παραβίασης μια στατική σελίδα παρουσίασης – Η διάδοση εσφαλμένων πληροφοριών δημιουργεί ασκόπως κλίμα ανησυχίας και εκφοβισμού…",
+   "date": "2026-12-07",
+   "date_estimee": false,
+   "detecte_le": "2026-12-08",
+   "version": "2026-12-08-1108",
+   "source": "Autorité Nationale de Cybersécurité",
+   "zone": "Grèce",
+   "nature": "officielle",
+   "rubrique": "autres",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "Cybersécurité (réglementation)"
+   ],
+   "groupes": [
+    "Termes multilingues"
+   ],
+   "amende": null,
+   "titre_nettoye": 3,
+   "score_cyber": 0.64,
+   "score_bruit": 0.611,
+   "score": 0.72,
+   "themes": [
+    "sante_donnees"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "faible",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "sens_fort": true,
+   "motif": "IA : guide ou commentaire sans texte suivi",
+   "page": {
+    "date": "2026-12-08",
+    "ok": false,
+    "v": 2,
+    "erreur": "page without readable text (JavaScript content?)"
+   },
+   "ia": {
+    "v": "t6",
+    "avis": "a_surveiller",
+    "motif": "guide_sans_texte",
+    "type": "commentaire",
+    "sujet": "oui",
+    "applicable": "oui",
+    "secteur": "non",
+    "exclusion": "aucune",
+    "page": false,
+    "m": 1
+   },
+   "langue": "el",
+   "trad": {
+    "en": {
+     "titre": "NCSA (ΕΑΚ): It is not a digital tampering door a static presentation page – Dissemination of incorrect information creates a climate of concern and intimidation in public opinion",
+     "resume": "Cybersecurity is not offered for arbitrary technical interpretations or for creating impressions without evidence. The dissemination of inaccurate allegations of digital violations, without prior technical verification, does not contribute to... Article NCSA (ΕΑΚ): It is not a digital tampering door a static presentation page – The dissemination of incorrect information creates a climate of concern and intimidation..."
+    },
+    "fr": {
+     "titre": "NCSA (ΕΑΚ): Ce n'est pas une porte de manipulation numérique une page de présentation statique – La diffusion d'informations incorrectes crée un climat de préoccupation et d'intimidation dans l'opinion publique",
+     "resume": "La cybersécurité n'est pas offerte pour des interprétations techniques arbitraires ou pour créer des impressions sans preuves. La diffusion d'allégations inexactes de violations numériques, sans vérification technique préalable, ne contribue pas à... Article NCSA (ΕΑΚ): Ce n'est pas une porte de manipulation numérique une page de présentation statique – La diffusion d'informations incorrectes crée un climat de préoccupation et d'intimidation..."
+    }
+   },
+   "echeances": [],
+   "sujets": [
+    "ΕΑΚ"
+   ],
+   "acronymes": [
+    "ΕΑΚ"
+   ]
+  },
   {
    "id": "25884b2ce920",
    "titre": "Bezpieczna cyfrowa przyszłość – podsumowanie konsultacji społecznych Ministerstwa Cyfryzacji",
@@ -1024,12 +1567,11 @@
    ],
    "amende": null,
    "titre_nettoye": 3,
-   "score_cyber": 0.42,
-   "score_bruit": 0.43,
-   "score": 0.5,
+   "score_cyber": 0.573,
+   "score_bruit": 0.497,
    "themes": [
-    "ia",
-    "sante_donnees"
+    "sante_donnees",
+    "ia"
    ],
    "pertinence_v": "v4-62329d164bmodele",
    "pertinence": "faible",
@@ -1058,7 +1600,19 @@
    },
    "echeances": [],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "sig": true,
+    "sig_net": true,
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "score": 0.653
   },
   {
    "id": "5ffdb9c22fcc",
@@ -1124,7 +1678,13 @@
    ],
    "acronymes": [
     "Autoriteit Persoonsgegevens"
-   ]
+   ],
+   "page": {
+    "date": "2026-12-08",
+    "ok": false,
+    "v": 2,
+    "erreur": "page without readable text (JavaScript content?)"
+   }
   },
   {
    "id": "aac93c2ef005",
@@ -1457,12 +2017,12 @@
    },
    "langue": "ja",
    "trad": {
-    "en": {
-     "titre": "2026年12月7日 報道発表 認定臨床研究審査委員会申請・情報公開システムへの不正アクセスに係る個人情報の漏えいについて NEW",
-     "resume": ""
-    },
     "fr": {
      "titre": "7 décembre 2026, la presse a révélé une fuite d'informations sur la recherche clinique et l'accès à un système d'accès à l'information.",
+     "resume": ""
+    },
+    "en": {
+     "titre": "2026年12月7日 報道発表 認定臨床研究審査委員会申請・情報公開システムへの不正アクセスに係る個人情報の漏えいについて NEW",
      "resume": ""
     }
    },
@@ -1703,7 +2263,13 @@
    },
    "echeances": [],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": false,
+    "v": 2,
+    "erreur": "page without readable text (JavaScript content?)"
+   }
   },
   {
    "id": "d1fdcb4f6608",
@@ -2118,19 +2684,17 @@
    "amende": null,
    "filtre_pertinence": true,
    "titre_nettoye": 3,
-   "score_cyber": 0.47,
-   "score_bruit": 0.381,
-   "score": 0.47,
+   "score_cyber": 0.65,
+   "score_bruit": 0.554,
    "themes": [
-    "ia",
-    "acheteurs_sante"
+    "ia"
    ],
    "pertinence_v": "v4-62329d164bmodele",
    "pertinence": "moyenne",
    "essentiel": false,
    "a_verifier": false,
    "textes_cles": [],
-   "motif": "IA : projet de texte ou consultation (repêché par l'IA)",
+   "motif": "",
    "ia": {
     "v": "t6",
     "avis": "pertinent",
@@ -2140,7 +2704,7 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false,
+    "page": true,
     "m": 1
    },
    "langue": "en",
@@ -2170,7 +2734,18 @@
     }
    ],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "sig": true,
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "score": 0.65
   },
   {
    "id": "529bb1a86439",
@@ -2860,7 +3435,13 @@
    },
    "echeances": [],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": false,
+    "v": 2,
+    "erreur": "page without readable text (JavaScript content?)"
+   }
   },
   {
    "id": "f1f4cb5041f4",
@@ -3143,12 +3724,31 @@
      "resume": "Pour une campagne de promotion par courrier électronique, ils ont utilisé des bases de données tierces sans vérifier adéquatement l'origine des données personnelles contenues et leurs consentements. C'est pourquoi les quatre entreprises concernées ont été sanctionnées par l'Autorité de protection de la vie privée pour 120 mille euros. Pour une campagne promotionnelle par e-mail, ils ont utilisé des bases de données tierces sans vérifier adéquatement l'origine des données personnelles..."
     }
    },
-   "echeances": [],
+   "echeances": [
+    {
+     "date": "2026-11-07",
+     "approx": false,
+     "extrait": {
+      "it": "…per addestrare gli algoritmi commerciali Sabato, 07 Novembre 2026 00:26 Email marketing, scadenza il 29 ottobre…",
+      "en": "...to train commercial algorithms Saturday, 07 November 2026 00:26 Email marketing, expiry on 29 October..."
+     },
+     "page": true
+    }
+   ],
    "sujets": [
     "Garante"
    ],
    "acronymes": [
     "Garante"
+   ],
+   "echeances_page": [
+    {
+     "date": "2026-11-07",
+     "approx": false,
+     "extrait": {
+      "it": "…per addestrare gli algoritmi commerciali Sabato, 07 Novembre 2026 00:26 Email marketing, scadenza il 29 ottobre…"
+     }
+    }
    ]
   },
   {
@@ -4173,12 +4773,12 @@
    },
    "langue": "ja",
    "trad": {
-    "en": {
-     "titre": "2026年11月30日 医薬品 医療機器 再生 人道的見地から実施される治験の情報（医薬品、機器・再生）を更新しました",
-     "resume": ""
-    },
     "fr": {
      "titre": "Nous avons mis à jour le 30 novembre 2026, les médicaments, le matériel médical, le recyclage,",
+     "resume": ""
+    },
+    "en": {
+     "titre": "2026年11月30日 医薬品 医療機器 再生 人道的見地から実施される治験の情報（医薬品、機器・再生）を更新しました",
      "resume": ""
     }
    },
@@ -5834,67 +6434,6 @@
    ]
   },
   {
-   "id": "82bd9d8391c1",
-   "titre": "Az OpenAI és a Cisco bemutatta a MI-alapú Linux-védelmi eszközét",
-   "lien": "https://nki.gov.hu/it-biztonsag/hirek/az-openai-es-a-cisco-bemutatta-a-mi-alapu-linux-vedelmi-eszkozet/",
-   "resume": "Az OpenAI és a Cisco közösen fejlesztette ki a Shirudo nevű, nyílt forráskódú Linux-futtatókörnyezetet, amely lehetővé teszi, hogy mesterségesintelligencia- (MI-) ügynökök szolgáltatáskiesés nélkül védjék a rendszereket.",
-   "date": "2026-11-27",
-   "date_estimee": false,
-   "detecte_le": "2026-11-30",
-   "version": "2026-11-30-2213",
-   "source": "National Cyber Security Center Hungary (NKI)",
-   "zone": "Hongrie",
-   "nature": "officielle",
-   "rubrique": "secteur",
-   "rubrique_mots_cles": false,
-   "tags": [],
-   "groupes": [],
-   "amende": null,
-   "titre_nettoye": 3,
-   "score_cyber": 0.368,
-   "score_bruit": 0.398,
-   "score": 0.401,
-   "themes": [
-    "dm_div",
-    "cra"
-   ],
-   "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "moyenne",
-   "essentiel": false,
-   "a_verifier": false,
-   "textes_cles": [],
-   "motif": "IA : texte adopté, publié ou en vigueur (repêché par l'IA)",
-   "ia": {
-    "v": "t6",
-    "avis": "pertinent",
-    "motif": "texte_officiel",
-    "type": "texte_officiel",
-    "sujet": "oui",
-    "applicable": "oui",
-    "secteur": "non",
-    "exclusion": "aucune",
-    "page": false
-   },
-   "langue": "hu",
-   "trad": {
-    "en": {
-     "titre": "OpenAI and Cisco presented MI-alapú Linux defense device",
-     "resume": "OpenAI and Cisco have jointly developed an open source Linux running environment called Shirudo, which allows artificial intelligence (MI) agents to protect systems without losing service."
-    },
-    "fr": {
-     "titre": "OpenAI et Cisco ont présenté un périphérique de défense Linux MI-alapú",
-     "resume": "OpenAI et Cisco ont développé conjointement un environnement de fonctionnement Linux open source appelé Shirudo, qui permet aux agents d'intelligence artificielle (MI) de protéger les systèmes sans perdre de service."
-    }
-   },
-   "echeances": [],
-   "sujets": [
-    "NKI"
-   ],
-   "acronymes": [
-    "NKI"
-   ]
-  },
-  {
    "id": "880f357d29dc",
    "titre": "Blog 27 november 2026 AI AI Act FRIA FRIA-template gepubliceerd Lees meer",
    "lien": "https://www.ictrecht.nl/blog/fria-template-gepubliceerd",
@@ -6388,19 +6927,18 @@
    "amende": null,
    "filtre_pertinence": true,
    "titre_nettoye": 3,
-   "score_cyber": 0.502,
-   "score_bruit": 0.407,
-   "score": 0.502,
+   "score_cyber": 0.612,
+   "score_bruit": 0.57,
    "themes": [
     "fournisseurs_publics",
     "ia"
    ],
    "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "moyenne",
+   "pertinence": "elevee",
    "essentiel": false,
    "a_verifier": false,
    "textes_cles": [],
-   "motif": "IA : texte adopté, publié ou en vigueur (repêché par l'IA)",
+   "motif": "",
    "ia": {
     "v": "t6",
     "avis": "pertinent",
@@ -6410,7 +6948,8 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "langue": "en",
    "trad": {
@@ -6439,7 +6978,19 @@
     }
    ],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "sig": true,
+    "sig_net": true,
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "score": 0.612
   },
   {
    "id": "4bcd1a61dcf5",
@@ -6622,26 +7173,26 @@
    "source": "Version2 (presse IT danoise)",
    "zone": "Danemark",
    "nature": "presse",
-   "rubrique": "secteur",
+   "rubrique": "reglementation",
    "rubrique_mots_cles": false,
    "tags": [],
    "groupes": [],
    "amende": null,
    "filtre_pertinence": true,
    "titre_nettoye": 3,
-   "score_cyber": 0.547,
-   "score_bruit": 0.524,
-   "score": 0.547,
+   "score_cyber": 0.651,
+   "score_bruit": 0.624,
    "themes": [
-    "sante_donnees",
     "ia"
    ],
    "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "moyenne",
+   "pertinence": "elevee",
    "essentiel": false,
    "a_verifier": false,
-   "textes_cles": [],
-   "motif": "IA : sanction d'une autorité (repêché par l'IA)",
+   "textes_cles": [
+    "RGPD / GDPR"
+   ],
+   "motif": "IA : sanction d'une autorité",
    "ia": {
     "v": "t6",
     "avis": "pertinent",
@@ -6650,8 +7201,9 @@
     "sujet": "oui",
     "applicable": "oui",
     "secteur": "non",
-    "exclusion": "aucune",
-    "page": false
+    "exclusion": "sante_hors_sujet",
+    "page": true,
+    "m": 1
    },
    "langue": "da",
    "trad": {
@@ -6670,7 +7222,20 @@
    ],
    "acronymes": [
     "Datatilsynet"
-   ]
+   ],
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "tc": [
+     "RGPD / GDPR"
+    ],
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "score": 0.651
   },
   {
    "id": "612e91a5b9a8",
@@ -11965,9 +12530,8 @@
    "amende": null,
    "filtre_pertinence": true,
    "titre_nettoye": 3,
-   "score_cyber": 0.446,
-   "score_bruit": 0.446,
-   "score": 0.446,
+   "score_cyber": 0.493,
+   "score_bruit": 0.513,
    "themes": [
     "ia"
    ],
@@ -11991,7 +12555,7 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false,
+    "page": true,
     "m": 1
    },
    "langue": "en",
@@ -12003,7 +12567,22 @@
    },
    "echeances": [],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "tc": [
+     "PIPL / DSL / CSL (Chine)"
+    ],
+    "sig": true,
+    "sig_net": true,
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "score": 0.493
   },
   {
    "id": "9166e287d713",
@@ -12703,66 +13282,6 @@
    "acronymes": []
   },
   {
-   "id": "cc85d866695a",
-   "titre": "Kwetsbaarheden in Atlassian-producten: installeer de updates",
-   "lien": "https://www.ncsc.nl/alerts/kwetsbaarheden-in-atlassian-producten-installeer-de-updates",
-   "resume": "Er zijn meerdere kwetsbaarheden gevonden in Atlassian-producten zoals Bamboo, Bitbucket, Confluence, Jira, Crowd en Fisheye. De kans op misbruik wordt als 'gemiddeld' beoordeeld, maar de mogelijke schade is 'groot'. Het advies is om de beschikbare updates met voorrang te installeren, vooral op systemen die vanaf het internet bereikbaar zijn.",
-   "date": "2026-11-18",
-   "date_estimee": false,
-   "detecte_le": "2026-11-23",
-   "version": "2026-11-23-1601",
-   "source": "Centre National de Cybersécurité",
-   "zone": "Pays-Bas",
-   "nature": "officielle",
-   "rubrique": "reglementation",
-   "rubrique_mots_cles": false,
-   "tags": [],
-   "groupes": [],
-   "amende": null,
-   "titre_nettoye": 3,
-   "score_cyber": 0.442,
-   "score_bruit": 0.428,
-   "score": 0.442,
-   "themes": [
-    "cra"
-   ],
-   "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "moyenne",
-   "essentiel": false,
-   "a_verifier": false,
-   "textes_cles": [],
-   "motif": "IA : vulnérabilité touchant le secteur (dispositifs, laboratoires, santé)",
-   "ia": {
-    "v": "t6",
-    "avis": "pertinent",
-    "motif": "vulnerabilite_secteur",
-    "type": "alerte_vulnerabilite",
-    "sujet": "oui",
-    "applicable": "oui",
-    "secteur": "oui",
-    "exclusion": "aucune",
-    "page": false
-   },
-   "langue": "nl",
-   "trad": {
-    "en": {
-     "titre": "Vulnerabilities in Atlassian products: install the updates",
-     "resume": "Several vulnerabilities have been found in Atlassian products such as Bamboo, Bitbucket, Confluence, Jira, Crowd and Fisheye. The risk of abuse is assessed as \"average,\" but the potential damage is \"large.\" The advice is to install the available updates with priority, especially on systems accessible from the Internet."
-    },
-    "fr": {
-     "titre": "Vulnérabilités dans les produits Atlassian : installer les mises à jour",
-     "resume": "Plusieurs vulnérabilités ont été trouvées dans des produits Atlassiens tels que Bamboo, Bitbucket, Confluence, Jira, Crowd et Fisheye. Le risque d'abus est évalué comme « moyenne », mais les dommages potentiels sont « importants ». Le conseil est d'installer les mises à jour disponibles en priorité, en particulier sur les systèmes accessibles depuis Internet."
-    }
-   },
-   "echeances": [],
-   "sujets": [
-    "NCSC"
-   ],
-   "acronymes": [
-    "NCSC"
-   ]
-  },
-  {
    "id": "1df1e39891d1",
    "titre": "FI-Alert test causes serious malfunctions on devices made by one manufacturer",
    "lien": "https://valtioneuvosto.fi/en/-/1410869/fi-alert-test-causes-serious-malfunctions-on-devices-made-by-one-manufacturer",
@@ -12814,7 +13333,13 @@
    },
    "echeances": [],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": false,
+    "v": 2,
+    "erreur": "403 Client Error: Forbidden for url: https://valtioneuvosto.fi/en/-/1410869/fi-a"
+   }
   },
   {
    "id": "30e0cd457c70",
@@ -14729,7 +15254,13 @@
    },
    "echeances": [],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": false,
+    "v": 2,
+    "erreur": "page without readable text (JavaScript content?)"
+   }
   },
   {
    "id": "fbf054e99f91",
@@ -15584,7 +16115,13 @@
    },
    "echeances": [],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": false,
+    "v": 2,
+    "erreur": "page without readable text (JavaScript content?)"
+   }
   },
   {
    "id": "4818c40838e3",
@@ -16270,70 +16807,6 @@
    "acronymes": []
   },
   {
-   "id": "22669473278d",
-   "titre": "Positie van gemeenten en provincies rondom CADA",
-   "lien": "https://www.digitaleoverheid.nl/nieuws-nds/positie-van-gemeenten-en-provincies-rondom-cada/",
-   "resume": "Gemeenten en provincies steunen Europese plannen voor meer digitale autonomie, en zien ruimte om het wetsvoorstel voor de Cloud and AI Development Act te versterken. Het bericht Positie van gemeenten en provincies rondom CADA verscheen eerst op Digitale Overheid .",
-   "date": "2026-11-11",
-   "date_estimee": false,
-   "detecte_le": "2026-11-18",
-   "version": "2026-11-18-1016",
-   "source": "Digitale Overheid (ministère de l'Intérieur, BZK)",
-   "zone": "Pays-Bas",
-   "nature": "officielle",
-   "rubrique": "autres",
-   "rubrique_mots_cles": false,
-   "tags": [],
-   "groupes": [],
-   "amende": null,
-   "titre_nettoye": 3,
-   "score_cyber": 0.462,
-   "score_bruit": 0.386,
-   "score": 0.462,
-   "themes": [
-    "acheteurs_sante",
-    "data_act"
-   ],
-   "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "faible",
-   "essentiel": false,
-   "a_verifier": false,
-   "textes_cles": [
-    "Cloud and AI Development Act (CADA)"
-   ],
-   "motif": "IA : société / grand public (texte suivi cité : gardé à surveiller)",
-   "statut": "projet",
-   "ia": {
-    "v": "t6",
-    "avis": "pas_pertinent",
-    "motif": "societe_grand_public",
-    "type": "politique",
-    "sujet": "non",
-    "applicable": "non",
-    "secteur": "non",
-    "exclusion": "societe_grand_public",
-    "page": false
-   },
-   "langue": "nl",
-   "trad": {
-    "en": {
-     "titre": "Position of municipalities and provinces around CADA",
-     "resume": "Municipalities and provinces support European plans for more digital autonomy, and see scope to strengthen the bill for the Cloud and AI Development Act. The post Position of municipalities and provinces around CADA appeared first on Digital Government."
-    },
-    "fr": {
-     "titre": "Position des municipalités et des provinces autour de CADA",
-     "resume": "Les municipalités et les provinces soutiennent les plans européens visant à accroître l'autonomie numérique et voient la possibilité de renforcer le projet de loi sur le Cloud et la loi de développement IA. La position des municipalités et des provinces autour de CADA est apparue en premier sur le gouvernement numérique."
-    }
-   },
-   "echeances": [],
-   "sujets": [
-    "CADA"
-   ],
-   "acronymes": [
-    "CADA"
-   ]
-  },
-  {
    "id": "3184862c2743",
    "titre": "Guidelines 1/2024 on processing of personal data based on Article 6(1)(f) GDPR",
    "lien": "https://www.edpb.europa.eu/documents/guideline/guidelines-12024-on-processing-of-personal-data-based-on-article-61f-gdpr_en",
@@ -16653,7 +17126,7 @@
    "source": "Federprivacy",
    "zone": "Italie",
    "nature": "presse",
-   "rubrique": "autres",
+   "rubrique": "reglementation",
    "rubrique_mots_cles": true,
    "tags": [
     "RGPD",
@@ -16665,19 +17138,22 @@
    "amende": null,
    "filtre_pertinence": true,
    "titre_nettoye": 3,
-   "score_cyber": 0.663,
-   "score_bruit": 0.543,
-   "score": 0.743,
+   "score_cyber": 0.693,
+   "score_bruit": 0.627,
    "themes": [
-    "cra"
+    "sante_donnees",
+    "nis2"
    ],
    "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "moyenne",
-   "essentiel": false,
-   "a_verifier": false,
-   "textes_cles": [],
+   "pertinence": "elevee",
+   "essentiel": true,
+   "a_verifier": true,
+   "textes_cles": [
+    "NIS2",
+    "RGPD / GDPR"
+   ],
    "sens_fort": true,
-   "motif": "IA : texte adopté, publié ou en vigueur (repêché par l'IA)",
+   "motif": "texte clé : NIS2, RGPD / GDPR",
    "ia": {
     "v": "t6",
     "avis": "pertinent",
@@ -16687,7 +17163,8 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "langue": "it",
    "trad": {
@@ -16702,7 +17179,23 @@
    },
    "echeances": [],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "tc": [
+     "NIS2",
+     "RGPD / GDPR"
+    ],
+    "sig": true,
+    "sig_net": true,
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "score": 0.773
   },
   {
    "id": "fe08f85d3e46",
@@ -16723,9 +17216,8 @@
    "amende": null,
    "filtre_pertinence": true,
    "titre_nettoye": 3,
-   "score_cyber": 0.578,
-   "score_bruit": 0.3,
-   "score": 0.578,
+   "score_cyber": 0.673,
+   "score_bruit": 0.423,
    "themes": [
     "ia"
    ],
@@ -16744,7 +17236,7 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false,
+    "page": true,
     "m": 1
    },
    "langue": "en",
@@ -16756,7 +17248,19 @@
    },
    "echeances": [],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "sig": true,
+    "sig_net": true,
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "score": 0.673
   },
   {
    "id": "55f05ecac18f",
@@ -19114,62 +19618,95 @@
    ]
   },
   {
-   "id": "fffa99018071",
-   "titre": "Høy cybertemperatur i europeiske kjøledisker",
-   "lien": "https://www.digi.no/kommentar/hoy-cybertemperatur-i-europeiske-kjoledisker/7182010",
-   "resume": "Standardpassord og utdatert programvare gjør europeiske kjøledisker til enkle mål for sabotasje.",
-   "date": "2026-11-05",
+   "id": "6e06d597c21e",
+   "titre": "Ségur du numérique en santé : ouverture du référencement vague 2 pour les logiciels des sages-femmes et paramédicaux",
+   "lien": "https://esante.gouv.fr/actualites/segur-du-numerique-en-sante-ouverture-du-referencement-vague-2-pour-les-logiciels-des-sages-femmes",
+   "resume": "Le guichet de référencement de la vague 2 du Ségur du numérique en santé est ouvert pour le couloir Sages-femmes et Paramédicaux. Les éditeurs de logiciels de gestion de cabinet (LGC) concernés peuvent désormais déposer leur candidature sur la plateforme Convergence . Cette ouverture fait suite à la publication des textes réglementaires le 15 juillet dernier .",
+   "date": "2026-11-04",
    "date_estimee": false,
-   "detecte_le": "2026-11-09",
-   "version": "2026-11-09-1000",
-   "source": "Digi.no (presse numérique norvégienne)",
-   "zone": "Norvège",
-   "nature": "presse",
-   "rubrique": "reglementation",
+   "detecte_le": "2026-12-08",
+   "version": "2026-12-08-1108",
+   "source": "Agence du Numérique en Santé (ANS) — flux RSS",
+   "zone": "France",
+   "nature": "officielle",
+   "rubrique": "secteur",
    "rubrique_mots_cles": false,
-   "tags": [],
-   "groupes": [],
+   "tags": [
+    "Technologies numériques en santé"
+   ],
+   "groupes": [
+    "Exigences fournisseurs (santé, secteur public)"
+   ],
    "amende": null,
-   "filtre_pertinence": true,
    "titre_nettoye": 3,
-   "score_cyber": 0.506,
-   "score_bruit": 0.439,
-   "score": 0.506,
+   "score_cyber": 0.758,
+   "score_bruit": 0.634,
    "themes": [
-    "cra",
-    "sante_donnees"
+    "sante_donnees",
+    "acheteurs_sante"
    ],
    "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "moyenne",
+   "pertinence": "elevee",
    "essentiel": false,
    "a_verifier": false,
    "textes_cles": [],
-   "motif": "IA : vulnérabilité touchant le secteur (dispositifs, laboratoires, santé)",
+   "motif": "",
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "echeances_page": [
+    {
+     "date": "2027-02-17",
+     "approx": false,
+     "extrait": {
+      "xx": "…: déposez votre dossier administratif avant le 17 février 2027 à 12 h Éditeurs, engagez vos démarches dès…"
+     }
+    }
+   ],
+   "score": 0.788,
+   "sens_fort": true,
    "ia": {
     "v": "t6",
     "avis": "pertinent",
-    "motif": "vulnerabilite_secteur",
-    "type": "alerte_vulnerabilite",
+    "motif": "obligation_echeance",
+    "type": "obligation_echeance",
     "sujet": "oui",
     "applicable": "oui",
-    "secteur": "oui",
+    "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
-   "langue": "nb",
+   "langue": "fr",
    "trad": {
     "en": {
-     "titre": "High cybertemperature in European refrigerators",
-     "resume": "Standard passwords and outdated software make European cooling disks simple targets for sabotage."
-    },
-    "fr": {
-     "titre": "Haute cybertempérature dans les réfrigérateurs européens",
-     "resume": "Les mots de passe standard et les logiciels dépassés font des disques de refroidissement européens des cibles simples pour le sabotage."
+     "titre": "Healthy Digital Secur: Open vague SEO 2 for midwives and paramedics software",
+     "resume": "The Sage-femmes and Paramedics corridor is open for the Sage-femmes and Paramedics wave 2 SEO. The relevant firm management software publishers (LGC) can now apply on the Convergence platform. This opening follows the publication of the regulations on 15 July ."
     }
    },
-   "echeances": [],
-   "sujets": [],
-   "acronymes": []
+   "echeances": [
+    {
+     "date": "2027-02-17",
+     "approx": false,
+     "extrait": {
+      "fr": "…: déposez votre dossier administratif avant le 17 février 2027 à 12 h Éditeurs, engagez vos démarches dès…",
+      "en": "...: File your administrative file before February 17, 2027 at 12:00 p.m. Publishers, start your business as soon as..."
+     },
+     "page": true
+    }
+   ],
+   "sujets": [
+    "ANS"
+   ],
+   "acronymes": [
+    "ANS"
+   ]
   },
   {
    "id": "53352b0b917e",
@@ -22136,7 +22673,7 @@
    "source": "Digital Policy Alert",
    "zone": "Worldwide",
    "nature": "presse",
-   "rubrique": "reglementation",
+   "rubrique": "autres",
    "rubrique_mots_cles": false,
    "tags": [
     "Sanction"
@@ -22150,33 +22687,32 @@
     "plafond": false
    },
    "titre_nettoye": 3,
-   "score_cyber": 0.398,
+   "score_cyber": 0.409,
    "score_bruit": 0.374,
-   "score": 0.428,
    "themes": [
     "donnees"
    ],
    "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "elevee",
+   "pertinence": "faible",
    "essentiel": false,
-   "a_verifier": true,
+   "a_verifier": false,
    "textes_cles": [
     "CCPA / CPRA (Californie)"
    ],
-   "motif": "IA : sanction d'une autorité",
+   "motif": "IA : société / grand public (texte suivi cité : gardé à surveiller)",
    "bruit": [
     "événements / webinaires"
    ],
    "ia": {
     "v": "t6",
-    "avis": "pertinent",
-    "motif": "sanction",
+    "avis": "pas_pertinent",
+    "motif": "societe_grand_public",
     "type": "sanction",
     "sujet": "non",
-    "applicable": "oui",
+    "applicable": "non",
     "secteur": "non",
     "exclusion": "societe_grand_public",
-    "page": false,
+    "page": true,
     "m": 1
    },
    "langue": "en",
@@ -22188,7 +22724,21 @@
    },
    "echeances": [],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "tc": [
+     "CCPA / CPRA (Californie)"
+    ],
+    "sig": true,
+    "sig_net": true,
+    "sujet": true
+   },
+   "score": 0.439
   },
   {
    "id": "d12cd5024c49",
@@ -22245,7 +22795,13 @@
    },
    "echeances": [],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": false,
+    "v": 2,
+    "erreur": "page without readable text (JavaScript content?)"
+   }
   },
   {
    "id": "70686ef59960",
@@ -22513,17 +23069,18 @@
    "filtre_pertinence": true,
    "titre_nettoye": 3,
    "score_cyber": 0.631,
-   "score_bruit": 0.42,
-   "score": 0.631,
+   "score_bruit": 0.44,
    "themes": [
     "ia"
    ],
    "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "moyenne",
-   "essentiel": false,
-   "a_verifier": false,
-   "textes_cles": [],
-   "motif": "IA : projet de texte ou consultation (repêché par l'IA)",
+   "pertinence": "elevee",
+   "essentiel": true,
+   "a_verifier": true,
+   "textes_cles": [
+    "AI Act"
+   ],
+   "motif": "texte clé : AI Act",
    "ia": {
     "v": "t6",
     "avis": "pertinent",
@@ -22533,7 +23090,8 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "langue": "en",
    "trad": {
@@ -22544,7 +23102,24 @@
    },
    "echeances": [],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "tc": [
+     "AI Act"
+    ],
+    "sig": true,
+    "sig_net": true,
+    "sujet": true,
+    "sujet_fort": true,
+    "statut": "projet"
+   },
+   "score": 0.631,
+   "statut": "projet"
   },
   {
    "id": "5b48dac49b3a",
@@ -22639,19 +23214,18 @@
    "amende": null,
    "filtre_pertinence": true,
    "titre_nettoye": 3,
-   "score_cyber": 0.454,
-   "score_bruit": 0.452,
-   "score": 0.534,
+   "score_cyber": 0.575,
+   "score_bruit": 0.538,
    "themes": [
     "sante_donnees",
-    "donnees"
+    "dm_div"
    ],
    "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "moyenne",
+   "pertinence": "elevee",
    "essentiel": false,
    "a_verifier": false,
    "textes_cles": [],
-   "motif": "IA : obligation ou échéance de conformité (repêché par l'IA)",
+   "motif": "",
    "ia": {
     "v": "t6",
     "avis": "pertinent",
@@ -22661,7 +23235,8 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "langue": "es",
    "trad": {
@@ -22680,62 +23255,19 @@
    ],
    "acronymes": [
     "AEPD"
-   ]
-  },
-  {
-   "id": "506b8a73260c",
-   "titre": "Data Protection and Privacy",
-   "lien": "https://gun.av.tr/services/corporate-and-commercial/data-protection-and-privacy",
-   "resume": "",
-   "date": "2026-10-27",
-   "date_estimee": false,
-   "detecte_le": "2026-12-07",
-   "version": "2026-12-07-1928",
-   "source": "Gün + Partners – publications",
-   "zone": "Turquie",
-   "nature": "cabinet",
-   "rubrique": "reglementation",
-   "rubrique_mots_cles": false,
-   "tags": [],
-   "groupes": [],
-   "amende": null,
-   "filtre_pertinence": true,
-   "titre_nettoye": 3,
-   "score_cyber": 0.649,
-   "score_bruit": 0.632,
-   "score": 0.649,
-   "themes": [
-    "donnees",
-    "sante_donnees"
    ],
-   "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "moyenne",
-   "essentiel": false,
-   "a_verifier": false,
-   "textes_cles": [],
-   "motif": "IA : texte adopté, publié ou en vigueur (repêché par l'IA)",
-   "ia": {
-    "v": "t6",
-    "avis": "pertinent",
-    "motif": "texte_officiel",
-    "type": "texte_officiel",
-    "sujet": "oui",
-    "applicable": "oui",
-    "secteur": "non",
-    "exclusion": "aucune",
-    "page": false,
-    "m": 1
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
-   "langue": "en",
-   "trad": {
-    "fr": {
-     "titre": "Protection des données et confidentialité",
-     "resume": ""
-    }
+   "indices_page": {
+    "sig": true,
+    "sig_net": true,
+    "sujet": true,
+    "sujet_fort": true
    },
-   "echeances": [],
-   "sujets": [],
-   "acronymes": []
+   "score": 0.655
   },
   {
    "id": "9345ec493953",
@@ -23594,8 +24126,9 @@
    "textes_cles": [],
    "motif": "IA : projet de texte ou consultation (à vérifier : écarté par les règles)",
    "page": {
-    "date": "2026-10-26",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "sig": true,
@@ -23605,7 +24138,6 @@
     "sujet_fort": true,
     "statut": "consultation"
    },
-   "score": 0.623,
    "statut": "consultation",
    "ia": {
     "v": "t6",
@@ -23616,7 +24148,7 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false,
+    "page": true,
     "m": 1
    },
    "langue": "en",
@@ -23628,7 +24160,78 @@
    },
    "echeances": [],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "score": 0.623
+  },
+  {
+   "id": "ae27f0e96b82",
+   "titre": "Halloween, il vademecum del Garante Privacy",
+   "lien": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10311757",
+   "resume": "",
+   "date": "2026-10-24",
+   "date_estimee": false,
+   "detecte_le": "2026-12-08",
+   "version": "2026-12-08-1108",
+   "source": "Garante per la Protezione dei Dati Personali",
+   "zone": "Italie",
+   "nature": "officielle",
+   "rubrique": "autres",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "titre_nettoye": 3,
+   "score_cyber": 0.638,
+   "score_bruit": 0.65,
+   "themes": [
+    "sante_donnees"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "faible",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "IA : guide ou commentaire sans texte suivi",
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "score": 0.638,
+   "ia": {
+    "v": "t6",
+    "avis": "a_surveiller",
+    "motif": "guide_sans_texte",
+    "type": "commentaire",
+    "sujet": "oui",
+    "applicable": "oui",
+    "secteur": "non",
+    "exclusion": "sante_hors_sujet",
+    "page": true,
+    "m": 1
+   },
+   "langue": "nl",
+   "trad": {
+    "en": {
+     "titre": "Halloween, il vademecum del Garante Privacy",
+     "resume": ""
+    },
+    "fr": {
+     "titre": "Halloween, il vademecum del Garante Vie privée",
+     "resume": ""
+    }
+   },
+   "echeances": [],
+   "sujets": [
+    "Garante"
+   ],
+   "acronymes": [
+    "Garante"
+   ]
   },
   {
    "id": "ea113bc475af",
@@ -23722,7 +24325,7 @@
    "amende": null,
    "filtre_pertinence": true,
    "titre_nettoye": 3,
-   "score_cyber": 0.661,
+   "score_cyber": 0.674,
    "score_bruit": 0.555,
    "themes": [
     "fournisseurs_publics",
@@ -23737,8 +24340,9 @@
    ],
    "motif": "texte clé : RGPD / GDPR",
    "page": {
-    "date": "2026-10-26",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -23750,7 +24354,6 @@
     "sujet": true,
     "sujet_fort": true
    },
-   "score": 0.741,
    "sens_fort": true,
    "ia": {
     "v": "t6",
@@ -23760,8 +24363,8 @@
     "sujet": "non",
     "applicable": "oui",
     "secteur": "non",
-    "exclusion": "aucune",
-    "page": false,
+    "exclusion": "sante_hors_sujet",
+    "page": true,
     "m": 1
    },
    "langue": "it",
@@ -23782,7 +24385,8 @@
    ],
    "acronymes": [
     "Garante"
-   ]
+   ],
+   "score": 0.754
   },
   {
    "id": "734f6e644f4b",
@@ -23912,7 +24516,7 @@
      "date": "2027-04-23",
      "approx": false,
      "extrait": {
-      "xx": "…in vigore del decreto, quindi fino al 23 aprile 2027, per adeguare la propria disciplina formativa.…"
+      "it": "…in vigore del decreto, quindi fino al 23 aprile 2027, per adeguare la propria disciplina formativa.…"
      }
     }
    ],
@@ -23964,7 +24568,7 @@
    "source": "Red Seguridad (revue cyber espagnole)",
    "zone": "Espagne",
    "nature": "presse",
-   "rubrique": "autres",
+   "rubrique": "reglementation",
    "rubrique_mots_cles": true,
    "tags": [
     "RGPD",
@@ -23976,19 +24580,21 @@
    "amende": null,
    "filtre_pertinence": true,
    "titre_nettoye": 3,
-   "score_cyber": 0.631,
-   "score_bruit": 0.352,
-   "score": 0.711,
+   "score_cyber": 0.661,
+   "score_bruit": 0.569,
    "themes": [
-    "cra"
+    "cra",
+    "donnees"
    ],
    "pertinence_v": "v4-62329d164bmodele",
    "pertinence": "elevee",
    "essentiel": false,
    "a_verifier": false,
-   "textes_cles": [],
+   "textes_cles": [
+    "RGPD / GDPR"
+   ],
    "sens_fort": true,
-   "motif": "",
+   "motif": "texte clé : RGPD / GDPR",
    "ia": {
     "v": "t6",
     "avis": "pertinent",
@@ -23998,7 +24604,8 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "langue": "es",
    "trad": {
@@ -24017,7 +24624,22 @@
    "acronymes": [],
    "concernes": {
     "v": "c2"
-   }
+   },
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "tc": [
+     "RGPD / GDPR"
+    ],
+    "sig": true,
+    "sig_net": true,
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "score": 0.741
   },
   {
    "id": "4a12feee644a",
@@ -24044,7 +24666,7 @@
    "filtre_pertinence": true,
    "titre_nettoye": 3,
    "score_cyber": 0.73,
-   "score_bruit": 0.578,
+   "score_bruit": 0.582,
    "themes": [
     "ia"
    ],
@@ -24055,11 +24677,12 @@
    "textes_cles": [
     "AI Act"
    ],
-   "motif": "IA : obligation ou échéance de conformité",
+   "motif": "IA : lignes directrices / recommandation officielle",
    "statut": "adopte",
    "page": {
-    "date": "2026-10-26",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -24072,18 +24695,18 @@
     "sujet_fort": true,
     "statut": "adopte"
    },
-   "score": 0.81,
    "sens_fort": true,
    "ia": {
     "v": "t6",
     "avis": "pertinent",
-    "motif": "obligation_echeance",
-    "type": "obligation_echeance",
+    "motif": "lignes_directrices",
+    "type": "lignes_directrices",
     "sujet": "non",
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "langue": "it",
    "trad": {
@@ -24117,7 +24740,8 @@
    ],
    "concernes": {
     "v": "c2"
-   }
+   },
+   "score": 0.81
   },
   {
    "id": "3dad06d65041",
@@ -24131,7 +24755,7 @@
    "source": "Red Seguridad (revue cyber espagnole)",
    "zone": "Espagne",
    "nature": "presse",
-   "rubrique": "autres",
+   "rubrique": "reglementation",
    "rubrique_mots_cles": true,
    "tags": [
     "Cybersécurité (réglementation)"
@@ -24142,20 +24766,20 @@
    "amende": null,
    "filtre_pertinence": true,
    "titre_nettoye": 3,
-   "score_cyber": 0.675,
-   "score_bruit": 0.544,
-   "score": 0.755,
+   "score_cyber": 0.762,
+   "score_bruit": 0.646,
    "themes": [
-    "cra",
-    "dm_div"
+    "cra"
    ],
    "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "moyenne",
-   "essentiel": false,
-   "a_verifier": false,
-   "textes_cles": [],
+   "pertinence": "elevee",
+   "essentiel": true,
+   "a_verifier": true,
+   "textes_cles": [
+    "CRA"
+   ],
    "sens_fort": true,
-   "motif": "IA : texte adopté, publié ou en vigueur (repêché par l'IA)",
+   "motif": "texte clé : CRA",
    "ia": {
     "v": "t6",
     "avis": "pertinent",
@@ -24165,7 +24789,8 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "langue": "es",
    "trad": {
@@ -24178,9 +24803,43 @@
      "resume": "Chaque année, le nombre d'appareils connectés à un réseau augmente. Le télétravail a été établi et les secteurs traditionnellement analogiques accélèrent leur numérisation et l'équipement échange de plus en plus d'informations entre eux. Cette avancée apporte une efficacité et de nouvelles possibilités, mais elle élargit aussi ce que nous appelons une surface d'attaque en toute sécurité. Et c'est combien [...] L'entrée Cybersécurité de l'usine:..."
     }
    },
-   "echeances": [],
+   "echeances": [
+    {
+     "date": "2027-12-11",
+     "approx": false,
+     "extrait": {
+      "es": "…así que la aplicación general no llega hasta el 11 de diciembre de 2027 . Pero hay dos plazos anteriores: junio de 2026…",
+      "en": "... so the general application doesn't come until 11 December 2027. But there are two earlier deadlines: June 2026..."
+     },
+     "page": true
+    }
+   ],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "tc": [
+     "CRA"
+    ],
+    "sig": true,
+    "sig_net": true,
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "echeances_page": [
+    {
+     "date": "2027-12-11",
+     "approx": false,
+     "extrait": {
+      "es": "…así que la aplicación general no llega hasta el 11 de diciembre de 2027 . Pero hay dos plazos anteriores: junio de 2026…"
+     }
+    }
+   ],
+   "score": 0.842
   },
   {
    "id": "bb19fd7d9cf7",
@@ -24483,8 +25142,9 @@
    ],
    "motif": "texte clé : Cybersecurity Act / certification UE, RGPD / GDPR",
    "page": {
-    "date": "2026-10-26",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -24498,7 +25158,6 @@
     "sujet_fort": true,
     "statut": "projet"
    },
-   "score": 0.649,
    "statut": "projet",
    "ia": {
     "v": "t6",
@@ -24509,7 +25168,8 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "langue": "en",
    "trad": {
@@ -24527,7 +25187,8 @@
    ],
    "concernes": {
     "v": "c2"
-   }
+   },
+   "score": 0.649
   },
   {
    "id": "f25f99dd226e",
@@ -24572,8 +25233,9 @@
     "finance / banque"
    ],
    "page": {
-    "date": "2026-10-26",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -24586,7 +25248,6 @@
     "sujet_fort": true,
     "statut": "adopte"
    },
-   "score": 0.758,
    "sens_fort": true,
    "statut": "adopte",
    "ia": {
@@ -24598,7 +25259,8 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "langue": "en",
    "trad": {
@@ -24618,7 +25280,8 @@
    ],
    "concernes": {
     "v": "c2"
-   }
+   },
+   "score": 0.758
   },
   {
    "id": "7fa8bc79b530",
@@ -25003,6 +25666,73 @@
    "concernes": {
     "v": "c2"
    }
+  },
+  {
+   "id": "9586490047eb",
+   "titre": "«Authentification par reconnaissance vocale : Le Tribunal administratif fédéral confirme la position du PFPDT concernant l’obtention d’un consentement exprès»",
+   "lien": "https://www.edoeb.admin.ch/fr/authentification-par-reconnaissance-vocale-le-tribunal-administratif-federal-confirme-la-position-du-pfpdt",
+   "resume": "21 octobre 2026 Authentification par reconnaissance vocale : Le Tribunal administratif fédéral confirme la position du PFPDT concernant l’obtention d’un consentement exprès Dans deux arrêts rendus le 13 octobre 2026, le Tribunal administratif fédéral a, d'une part, décidé que la société PostFinance…",
+   "date": "2026-10-21",
+   "date_estimee": false,
+   "detecte_le": "2026-12-08",
+   "version": "2026-12-08-1108",
+   "source": "PFPDT / EDÖB (Préposé fédéral à la protection des données)",
+   "zone": "Suisse",
+   "nature": "officielle",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "titre_nettoye": 3,
+   "score_cyber": 0.536,
+   "score_bruit": 0.481,
+   "themes": [
+    "donnees",
+    "fournisseurs_publics"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "moyenne",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "",
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "score": 0.536,
+   "ia": {
+    "v": "t6",
+    "avis": "pertinent",
+    "motif": "texte_officiel",
+    "type": "texte_officiel",
+    "sujet": "oui",
+    "applicable": "oui",
+    "secteur": "non",
+    "exclusion": "aucune",
+    "page": true,
+    "m": 1
+   },
+   "langue": "fr",
+   "trad": {
+    "en": {
+     "titre": "\"Voice Recognition Authentication: Federal Administrative Court confirms PFPDT's position on obtaining express consent\"",
+     "resume": "21 October 2026 Authentication by Voice Recognition: Federal Administrative Court confirms PFPDT's position on obtaining express consent In two judgments delivered on 13 October 2026, the Federal Administrative Tribunal, on the one hand, decided that PostFinance..."
+    }
+   },
+   "echeances": [],
+   "sujets": [
+    "PFPDT / EDÖB"
+   ],
+   "acronymes": [
+    "PFPDT / EDÖB"
+   ]
   },
   {
    "id": "f0a3069081b0",
@@ -25580,8 +26310,8 @@
    "amende": null,
    "filtre_pertinence": true,
    "titre_nettoye": 3,
-   "score_cyber": 0.741,
-   "score_bruit": 0.655,
+   "score_cyber": 0.763,
+   "score_bruit": 0.672,
    "themes": [
     "nis2"
    ],
@@ -25596,8 +26326,9 @@
    "sens_fort": true,
    "motif": "texte clé : NIS2, Cybersecurity Act / certification UE",
    "page": {
-    "date": "2026-10-22",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -25609,7 +26340,6 @@
     "sujet": true,
     "sujet_fort": true
    },
-   "score": 0.821,
    "ia": {
     "v": "t6",
     "avis": "pertinent",
@@ -25619,7 +26349,8 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "langue": "cs",
    "trad": {
@@ -25645,7 +26376,8 @@
    ],
    "concernes": {
     "v": "c2"
-   }
+   },
+   "score": 0.843
   },
   {
    "id": "c22da2a6c5f9",
@@ -26254,8 +26986,8 @@
    ],
    "amende": null,
    "titre_nettoye": 3,
-   "score_cyber": 0.522,
-   "score_bruit": 0.437,
+   "score_cyber": 0.61,
+   "score_bruit": 0.538,
    "themes": [
     "nis2",
     "fournisseurs_publics"
@@ -26268,11 +27000,12 @@
     "NIS2",
     "Cybersecurity Act / certification UE"
    ],
-   "motif": "IA : ne vise pas l'entreprise (texte suivi cité : gardé à surveiller)",
+   "motif": "IA : société / grand public (texte suivi cité : gardé à surveiller)",
    "statut": "en_vigueur",
    "page": {
-    "date": "2026-10-22",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -26285,17 +27018,16 @@
     "sujet_fort": true,
     "statut": "en_vigueur"
    },
-   "score": 0.602,
    "ia": {
     "v": "t6",
     "avis": "pas_pertinent",
-    "motif": "non_applicable",
+    "motif": "societe_grand_public",
     "type": "texte_officiel",
     "sujet": "oui",
     "applicable": "non",
     "secteur": "non",
-    "exclusion": "sante_hors_sujet",
-    "page": false,
+    "exclusion": "societe_grand_public",
+    "page": true,
     "m": 1
    },
    "langue": "nl",
@@ -26319,7 +27051,8 @@
     "NIS2",
     "Cybersecurity Act",
     "NCSC"
-   ]
+   ],
+   "score": 0.69
   },
   {
    "id": "23ade6888dfe",
@@ -26378,7 +27111,13 @@
    },
    "echeances": [],
    "sujets": [],
-   "acronymes": []
+   "acronymes": [],
+   "page": {
+    "date": "2026-12-08",
+    "ok": false,
+    "v": 2,
+    "erreur": "page without readable text (JavaScript content?)"
+   }
   },
   {
    "id": "4e81b28e8b99",
@@ -26625,10 +27364,9 @@
    "amende": null,
    "filtre_pertinence": true,
    "titre_nettoye": 3,
-   "score_cyber": 0.528,
-   "score_bruit": 0.535,
+   "score_cyber": 0.726,
+   "score_bruit": 0.537,
    "themes": [
-    "fournisseurs_publics",
     "ia"
    ],
    "pertinence_v": "v4-62329d164bmodele",
@@ -26640,8 +27378,9 @@
    ],
    "motif": "texte clé : RGPD / GDPR",
    "page": {
-    "date": "2026-10-20",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -26653,17 +27392,17 @@
     "sujet": true,
     "sujet_fort": true
    },
-   "score": 0.608,
    "ia": {
     "v": "t6",
     "avis": "pertinent",
     "motif": "texte_officiel",
     "type": "texte_officiel",
-    "sujet": "oui",
+    "sujet": "non",
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "langue": "it",
    "trad": {
@@ -26682,7 +27421,81 @@
    ],
    "acronymes": [
     "Garante"
-   ]
+   ],
+   "score": 0.806,
+   "sens_fort": true
+  },
+  {
+   "id": "611dde94932c",
+   "titre": "KI, Cybersicherheit, digitale Souveränität für resiliente Städte, Gemeinden und kommunale Unternehmen",
+   "lien": "https://www.rtr.at/TKP/aktuelles/veranstaltungen/veranstaltungen/veranstaltungen_2026/2026/ki-in-kommunalverwaltung-2026.de.html",
+   "resume": "",
+   "date": "2026-10-19",
+   "date_estimee": false,
+   "detecte_le": "2026-12-08",
+   "version": "2026-12-08-1108",
+   "source": "RTR — KI-Servicestelle (IA)",
+   "zone": "Autriche",
+   "nature": "officielle",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "Cybersécurité (réglementation)"
+   ],
+   "groupes": [
+    "Termes multilingues"
+   ],
+   "amende": null,
+   "titre_nettoye": 3,
+   "score_cyber": 0.714,
+   "score_bruit": 0.589,
+   "themes": [
+    "cra"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "moyenne",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "sens_fort": true,
+   "motif": "",
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "sig": true,
+    "sujet": true,
+    "sujet_fort": true
+   },
+   "score": 0.794,
+   "ia": {
+    "v": "t6",
+    "avis": "pertinent",
+    "motif": "projet_consultation",
+    "type": "projet_consultation",
+    "sujet": "oui",
+    "applicable": "oui",
+    "secteur": "non",
+    "exclusion": "aucune",
+    "page": true,
+    "m": 1
+   },
+   "langue": "de",
+   "trad": {
+    "en": {
+     "titre": "AI, cybersecurity, digital sovereignty for resilient cities, communities and municipal businesses",
+     "resume": ""
+    },
+    "fr": {
+     "titre": "IA, cybersécurité, souveraineté numérique pour les villes, les collectivités et les entreprises municipales résilientes",
+     "resume": ""
+    }
+   },
+   "echeances": [],
+   "sujets": [],
+   "acronymes": []
   },
   {
    "id": "04d5ccf01497",
@@ -26792,7 +27605,7 @@
    "filtre_pertinence": true,
    "titre_nettoye": 3,
    "score_cyber": 0.983,
-   "score_bruit": 0.385,
+   "score_bruit": 0.456,
    "themes": [
     "retours_importants"
    ],
@@ -26807,8 +27620,9 @@
    "motif": "jugé important par un lecteur",
    "statut": "projet",
    "page": {
-    "date": "2026-10-20",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -26822,7 +27636,6 @@
     "sujet_fort": true,
     "statut": "projet"
    },
-   "score": 1.0,
    "ia": {
     "v": "t6",
     "avis": "pertinent",
@@ -26832,7 +27645,8 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "langue": "en",
    "trad": {
@@ -26852,7 +27666,8 @@
    "avis_lecteur": "important",
    "concernes": {
     "v": "c2"
-   }
+   },
+   "score": 1.0
   },
   {
    "id": "557f6b9800a8",
@@ -27023,8 +27838,8 @@
    ],
    "amende": null,
    "titre_nettoye": 3,
-   "score_cyber": 0.567,
-   "score_bruit": 0.417,
+   "score_cyber": 0.718,
+   "score_bruit": 0.455,
    "themes": [
     "ia"
    ],
@@ -27040,8 +27855,9 @@
    "motif": "texte clé : AI Act, Normes européennes harmonisées (CEN-CENELEC, ETSI), ISO/IEC 27001 et normes ISO",
    "statut": "adopte",
    "page": {
-    "date": "2026-10-19",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -27055,7 +27871,6 @@
     "sujet": true,
     "sujet_fort": true
    },
-   "score": 0.647,
    "ia": {
     "v": "t6",
     "avis": "pertinent",
@@ -27065,7 +27880,8 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "langue": "en",
    "trad": {
@@ -27085,7 +27901,9 @@
    ],
    "concernes": {
     "v": "c2"
-   }
+   },
+   "score": 0.798,
+   "sens_fort": true
   },
   {
    "id": "139861ca4c5f",
@@ -27109,11 +27927,11 @@
    ],
    "amende": null,
    "titre_nettoye": 3,
-   "score_cyber": 0.552,
+   "score_cyber": 0.593,
    "score_bruit": 0.568,
    "themes": [
     "donnees",
-    "dm_div"
+    "nis2"
    ],
    "pertinence_v": "v4-62329d164bmodele",
    "pertinence": "faible",
@@ -27127,8 +27945,9 @@
     "événements / webinaires"
    ],
    "page": {
-    "date": "2026-10-19",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -27140,7 +27959,6 @@
     "sujet": true,
     "sujet_fort": true
    },
-   "score": 0.632,
    "ia": {
     "v": "t6",
     "avis": "pas_pertinent",
@@ -27150,7 +27968,8 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "langue": "fr",
    "trad": {
@@ -27165,7 +27984,8 @@
    ],
    "acronymes": [
     "CNIL"
-   ]
+   ],
+   "score": 0.673
   },
   {
    "id": "24086110494d",
@@ -27677,6 +28497,145 @@
    "echeances": [],
    "sujets": [],
    "acronymes": []
+  },
+  {
+   "id": "1077e3b1f262",
+   "titre": "«L’IA dans le quotidien professionnel : Exploiter les possibilités, protéger les données»",
+   "lien": "https://www.bacs.admin.ch/fr/csm26-s3-fr",
+   "resume": "16 octobre 2026 L’IA dans le quotidien professionnel : Exploiter les possibilités, protéger les données Qu’il s’agisse de rédiger des e-mails, de traduire des textes ou d’analyser des tableaux, l’intelligence artificielle fait depuis longtemps partie intégrante du quotidien professionnel de…",
+   "date": "2026-10-16",
+   "date_estimee": false,
+   "detecte_le": "2026-12-08",
+   "version": "2026-12-08-1108",
+   "source": "Office fédéral de la cybersécurité OFCS",
+   "zone": "Suisse",
+   "nature": "officielle",
+   "rubrique": "autres",
+   "rubrique_mots_cles": false,
+   "tags": [],
+   "groupes": [],
+   "amende": null,
+   "titre_nettoye": 3,
+   "score_cyber": 0.63,
+   "score_bruit": 0.598,
+   "themes": [
+    "ia",
+    "retours_importants"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "faible",
+   "essentiel": false,
+   "a_verifier": false,
+   "textes_cles": [],
+   "motif": "IA : guide ou commentaire sans texte suivi",
+   "page": {
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
+   },
+   "indices_page": {
+    "sig_net": true,
+    "sujet": true,
+    "sujet_fort": true,
+    "statut": "lignes_directrices"
+   },
+   "score": 0.63,
+   "statut": "lignes_directrices",
+   "ia": {
+    "v": "t6",
+    "avis": "a_surveiller",
+    "motif": "guide_sans_texte",
+    "type": "lignes_directrices",
+    "sujet": "oui",
+    "applicable": "oui",
+    "secteur": "non",
+    "exclusion": "aucune",
+    "page": true,
+    "m": 1
+   },
+   "langue": "fr",
+   "trad": {
+    "en": {
+     "titre": "\"AI in the business daily: Exploiting possibilities, protecting data\"",
+     "resume": "16 October 2026 L-AI in the business daily: Exploiting possibilities, protecting data Whether it is writing e-mails, translating texts or analyzing paintings, artificial intelligence has long been an integral part of professional daily life."
+    }
+   },
+   "echeances": [],
+   "sujets": [
+    "NCSC"
+   ],
+   "acronymes": [
+    "NCSC"
+   ]
+  },
+  {
+   "id": "n2d6db16903c",
+   "titre": "The EU Cyber Resilience Act : What Does It Mean for UK Suppliers?",
+   "lien": "https://www.automation.com/article/the-eu-cyber-resilience-act-what-does-it-mean-uk-suppliers",
+   "resume": "",
+   "reserve": true,
+   "payant": false,
+   "publication": "Automation.com",
+   "date": "2026-10-16",
+   "date_estimee": false,
+   "detecte_le": "2026-12-08",
+   "version": "2026-12-08-1108",
+   "source": "Veille RKC (Wavestone)",
+   "zone": "Europe",
+   "nature": "rkc",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "Cyber Resilience Act",
+    "CRA"
+   ],
+   "groupes": [
+    "Réglementations Cyber",
+    "Réglementations européennes majeures",
+    "Termes multilingues"
+   ],
+   "amende": null,
+   "echeances": [],
+   "score_cyber": 0.795,
+   "score_bruit": 0.511,
+   "score": 0.875,
+   "themes": [
+    "cra"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": true,
+   "a_verifier": true,
+   "textes_cles": [
+    "CRA"
+   ],
+   "sens_fort": true,
+   "motif": "texte clé : CRA",
+   "ia": {
+    "v": "t6",
+    "avis": "pertinent",
+    "motif": "commentaire",
+    "type": "commentaire",
+    "sujet": "oui",
+    "applicable": "oui",
+    "secteur": "non",
+    "exclusion": "aucune",
+    "page": true,
+    "m": 1
+   },
+   "langue": "en",
+   "trad": {
+    "fr": {
+     "titre": "La Loi sur la cyberrésilience UE : Qu'est-ce que cela signifie pour les fournisseurs UK ?",
+     "resume": ""
+    }
+   },
+   "sujets": [
+    "CRA"
+   ],
+   "acronymes": [
+    "CRA"
+   ]
   },
   {
    "id": "b72d53397e5a",
@@ -28262,68 +29221,6 @@
    "acronymes": [
     "NCSC",
     "PFPDT / EDÖB"
-   ]
-  },
-  {
-   "id": "c6b4fbcec0a7",
-   "titre": "Kwetsbaarheid in Cisco Secure Email Gateway met actief misbruik: update nu",
-   "lien": "https://www.ncsc.nl/alerts/kwetsbaarheid-in-cisco-secure-email-gateway-met-actief-misbruik-update-nu",
-   "resume": "Er is een ernstige kwetsbaarheid gevonden in Cisco Secure Email Gateway, specifiek in de Advanced Malware Protection (MAP) functionaliteit. Deze kwetsbaarheid heeft het nummer CVE-2026-76519 en een CVSS-score van 9,8. Het Nationaal Cyber Security Centrum (NCSC) beoordeelt de kans op misbruik en de mogelijke schade als hoog. Er is al actief misbruik waargenomen. We adviseren daarom om meteen te updaten.",
-   "date": "2026-10-15",
-   "date_estimee": false,
-   "detecte_le": "2026-12-07",
-   "version": "2026-12-07-1928",
-   "source": "Centre National de Cybersécurité",
-   "zone": "Pays-Bas",
-   "nature": "officielle",
-   "rubrique": "reglementation",
-   "rubrique_mots_cles": false,
-   "tags": [],
-   "groupes": [],
-   "amende": null,
-   "titre_nettoye": 3,
-   "score_cyber": 0.546,
-   "score_bruit": 0.587,
-   "score": 0.546,
-   "themes": [
-    "cra",
-    "sante_donnees"
-   ],
-   "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "moyenne",
-   "essentiel": false,
-   "a_verifier": false,
-   "textes_cles": [],
-   "motif": "IA : vulnérabilité touchant le secteur (dispositifs, laboratoires, santé)",
-   "ia": {
-    "v": "t6",
-    "avis": "pertinent",
-    "motif": "vulnerabilite_secteur",
-    "type": "alerte_vulnerabilite",
-    "sujet": "non",
-    "applicable": "non",
-    "secteur": "oui",
-    "exclusion": "aucune",
-    "page": false,
-    "m": 1
-   },
-   "langue": "nl",
-   "trad": {
-    "en": {
-     "titre": "Vulnerability in Cisco Secure Email Gateway with active abuse: update now",
-     "resume": "A serious vulnerability was found in Cisco Secure Email Gateway, specifically in Advanced Malware Protection (MAP) functionality. This vulnerability has the number CVE-2026-76519 and a CVSS-score of 9.8. The National Cyber Security Centre (NCSC) assesses the risk of abuse and potential damage as high. We've already detected active abuse. We therefore advise to update immediately."
-    },
-    "fr": {
-     "titre": "Vulnérabilité dans Cisco Secure Email Gateway avec abus actif: mise à jour maintenant",
-     "resume": "Une vulnérabilité grave a été trouvée dans Cisco Secure Email Gateway, en particulier dans la fonctionnalité Advanced Malware Protection (MAP). Cette vulnérabilité a le numéro CVE-2026-76519 et un CVSS-score de 9.8. Le Centre national de cybersécurité (NCSC) évalue le risque d'abus et de dommages potentiels à un niveau aussi élevé. Nous avons déjà détecté des abus actifs. Nous conseillons donc de mettre à jour immédiatement."
-    }
-   },
-   "echeances": [],
-   "sujets": [
-    "NCSC"
-   ],
-   "acronymes": [
-    "NCSC"
    ]
   },
   {
@@ -29255,6 +30152,75 @@
    ]
   },
   {
+   "id": "n570dd65e55a",
+   "titre": "Cyber Resilience Act : Moxa prêt à déclarer sous 24 h",
+   "lien": "https://www.ecinews.fr/fr/cyber-resilience-act-moxa-pret-a-declarer-sous-24-h/",
+   "resume": "",
+   "reserve": true,
+   "payant": false,
+   "publication": "Electronique-Eci",
+   "date": "2026-10-13",
+   "date_estimee": false,
+   "detecte_le": "2026-12-08",
+   "version": "2026-12-08-1108",
+   "source": "Veille RKC (Wavestone)",
+   "zone": "Europe",
+   "nature": "rkc",
+   "rubrique": "reglementation",
+   "rubrique_mots_cles": true,
+   "tags": [
+    "Cyber Resilience Act",
+    "CRA"
+   ],
+   "groupes": [
+    "Réglementations Cyber",
+    "Réglementations européennes majeures",
+    "Termes multilingues"
+   ],
+   "amende": null,
+   "echeances": [],
+   "score_cyber": 0.73,
+   "score_bruit": 0.479,
+   "score": 0.81,
+   "themes": [
+    "cra"
+   ],
+   "pertinence_v": "v4-62329d164bmodele",
+   "pertinence": "elevee",
+   "essentiel": true,
+   "a_verifier": true,
+   "textes_cles": [
+    "CRA"
+   ],
+   "sens_fort": true,
+   "motif": "texte clé : CRA",
+   "ia": {
+    "v": "t6",
+    "avis": "pertinent",
+    "motif": "obligation_echeance",
+    "type": "obligation_echeance",
+    "sujet": "oui",
+    "applicable": "oui",
+    "secteur": "non",
+    "exclusion": "aucune",
+    "page": true,
+    "m": 1
+   },
+   "langue": "fr",
+   "trad": {
+    "en": {
+     "titre": "Cyber Resilience Act: Moxa ready to report within 24 hours",
+     "resume": ""
+    }
+   },
+   "sujets": [
+    "CRA"
+   ],
+   "acronymes": [
+    "CRA"
+   ]
+  },
+  {
    "id": "n48fa5b6f41d",
    "titre": "Pourquoi chaque machine industrielle pourrait bientôt avoir besoin d’un certificat de naissance de cybersécurité ?",
    "lien": "https://www.google.com/search?q=%22Pourquoi+chaque+machine+industrielle+pourrait+bient%C3%B4t+avoir+besoin+d%E2%80%99un+certificat+de+naissance+de+cybers%C3%A9curit%C3%A9+%3F%22+Informatique+News",
@@ -29339,11 +30305,11 @@
    ],
    "amende": null,
    "titre_nettoye": 3,
-   "score_cyber": 0.478,
-   "score_bruit": 0.421,
+   "score_cyber": 0.621,
+   "score_bruit": 0.522,
    "themes": [
-    "fournisseurs_publics",
-    "cra"
+    "donnees",
+    "fournisseurs_publics"
    ],
    "pertinence_v": "v4-62329d164bmodele",
    "pertinence": "elevee",
@@ -29355,8 +30321,9 @@
    "motif": "texte clé : RGPD / GDPR",
    "statut": "adopte",
    "page": {
-    "date": "2026-10-19",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -29368,17 +30335,17 @@
     "sujet_fort": true,
     "statut": "adopte"
    },
-   "score": 0.558,
    "ia": {
     "v": "t6",
     "avis": "pertinent",
-    "motif": "texte_officiel",
-    "type": "texte_officiel",
+    "motif": "lignes_directrices",
+    "type": "lignes_directrices",
     "sujet": "oui",
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "langue": "fr",
    "trad": {
@@ -29398,7 +30365,9 @@
    ],
    "concernes": {
     "v": "c2"
-   }
+   },
+   "score": 0.701,
+   "sens_fort": true
   },
   {
    "id": "72022880c627",
@@ -29499,8 +30468,8 @@
    "groupes": [],
    "amende": null,
    "titre_nettoye": 3,
-   "score_cyber": 0.453,
-   "score_bruit": 0.48,
+   "score_cyber": 0.532,
+   "score_bruit": 0.501,
    "themes": [
     "cra",
     "acheteurs_sante"
@@ -29515,8 +30484,9 @@
    "motif": "texte clé : RGPD / GDPR",
    "statut": "adopte",
    "page": {
-    "date": "2026-10-13",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -29529,7 +30499,6 @@
     "sujet_fort": true,
     "statut": "adopte"
    },
-   "score": 0.453,
    "sens": {
     "reg": 0.058,
     "projet": 0.003,
@@ -29556,9 +30525,6 @@
    "acronymes": [
     "EDPB"
    ],
-   "bruit": [
-    "proche d'un thème hors sujet (modèle)"
-   ],
    "ia": {
     "v": "t6",
     "avis": "pertinent",
@@ -29568,8 +30534,10 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
-   }
+    "page": true,
+    "m": 1
+   },
+   "score": 0.532
   },
   {
    "id": "416856d69b55",
@@ -29827,7 +30795,7 @@
    "amende": null,
    "titre_nettoye": 3,
    "score_cyber": 0.633,
-   "score_bruit": 0.404,
+   "score_bruit": 0.454,
    "themes": [
     "data_act"
    ],
@@ -29842,8 +30810,9 @@
    "motif": "texte clé : Data Act",
    "statut": "projet",
    "page": {
-    "date": "2026-10-13",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -29855,7 +30824,6 @@
     "sujet": true,
     "statut": "projet"
    },
-   "score": 0.713,
    "sens": {
     "reg": 0.997,
     "projet": 0.639,
@@ -29905,7 +30873,8 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
+    "page": true,
+    "m": 1
    },
    "echeances_page": [
     {
@@ -29915,7 +30884,8 @@
       "pl": "…danych i usług między dostawcami, a od 12 stycznia 2027 r. przewidują zniesienie opłat związanych ze…"
      }
     }
-   ]
+   ],
+   "score": 0.713
   },
   {
    "id": "9650251d04c6",
@@ -30025,8 +30995,9 @@
    ],
    "statut": "adopte",
    "page": {
-    "date": "2026-10-13",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -30039,7 +31010,6 @@
     "sujet_fort": true,
     "statut": "adopte"
    },
-   "score": 0.491,
    "sens": {
     "reg": 0.657,
     "projet": 0.026,
@@ -30075,8 +31045,10 @@
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
-   }
+    "page": true,
+    "m": 1
+   },
+   "score": 0.491
   },
   {
    "id": "1716a3aa61eb",
@@ -30100,8 +31072,8 @@
    ],
    "amende": null,
    "titre_nettoye": 3,
-   "score_cyber": 0.619,
-   "score_bruit": 0.428,
+   "score_cyber": 0.7,
+   "score_bruit": 0.466,
    "themes": [
     "ia"
    ],
@@ -30114,8 +31086,9 @@
    ],
    "motif": "texte clé : AI Act",
    "page": {
-    "date": "2026-10-13",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -30128,7 +31101,6 @@
     "sujet_fort": true,
     "statut": "consultation"
    },
-   "score": 0.649,
    "statut": "consultation",
    "sens": {
     "reg": 0.968,
@@ -30159,14 +31131,17 @@
    "ia": {
     "v": "t6",
     "avis": "pertinent",
-    "motif": "texte_officiel",
-    "type": "texte_officiel",
+    "motif": "projet_consultation",
+    "type": "projet_consultation",
     "sujet": "oui",
     "applicable": "oui",
     "secteur": "non",
     "exclusion": "aucune",
-    "page": false
-   }
+    "page": true,
+    "m": 1
+   },
+   "score": 0.73,
+   "sens_fort": true
   },
   {
    "id": "21317eb2d357",
@@ -31006,11 +31981,11 @@
    ],
    "amende": null,
    "titre_nettoye": 3,
-   "score_cyber": 0.458,
-   "score_bruit": 0.45,
+   "score_cyber": 0.501,
+   "score_bruit": 0.462,
    "themes": [
-    "nis2",
-    "ia"
+    "ia",
+    "nis2"
    ],
    "pertinence_v": "v4-62329d164bmodele",
    "pertinence": "elevee",
@@ -31025,8 +32000,9 @@
    ],
    "statut": "consultation",
    "page": {
-    "date": "2026-10-13",
-    "ok": true
+    "date": "2026-12-08",
+    "ok": true,
+    "v": 2
    },
    "indices_page": {
     "tc": [
@@ -31039,7 +32015,6 @@
     "sujet_fort": true,
     "statut": "consultation"
    },
-   "score": 0.538,
    "sens": {
     "reg": 0.997,
     "projet": 0.913,
@@ -31073,10 +32048,12 @@
     "type": "projet_consultation",
     "sujet": "oui",
     "applicable": "oui",
-    "secteur": "oui",
+    "secteur": "non",
     "exclusion": "aucune",
-    "page": false
-   }
+    "page": true,
+    "m": 1
+   },
+   "score": 0.581
   },
   {
    "id": "01f4571792bb",
@@ -57335,7 +58312,7 @@
    "source": "EOF — dispositifs médicaux",
    "zone": "Grèce",
    "nature": "officielle",
-   "rubrique": "autres",
+   "rubrique": "secteur",
    "rubrique_mots_cles": false,
    "tags": [],
    "groupes": [],
@@ -57347,11 +58324,11 @@
     "dm_div"
    ],
    "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "faible",
+   "pertinence": "moyenne",
    "essentiel": false,
    "a_verifier": false,
    "textes_cles": [],
-   "motif": "santé sans lien avec la cyber, les données ou la réglementation",
+   "motif": "",
    "langue": "el",
    "trad": {
     "en": {
@@ -71198,7 +72175,7 @@
    "source": "EOF — dispositifs médicaux",
    "zone": "Grèce",
    "nature": "officielle",
-   "rubrique": "autres",
+   "rubrique": "secteur",
    "rubrique_mots_cles": false,
    "tags": [],
    "groupes": [],
@@ -71210,11 +72187,11 @@
     "dm_div"
    ],
    "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "faible",
+   "pertinence": "moyenne",
    "essentiel": false,
    "a_verifier": false,
    "textes_cles": [],
-   "motif": "santé sans lien avec la cyber, les données ou la réglementation",
+   "motif": "",
    "langue": "el",
    "trad": {
     "en": {
@@ -78665,7 +79642,7 @@
    "source": "EOF — dispositifs médicaux",
    "zone": "Grèce",
    "nature": "officielle",
-   "rubrique": "autres",
+   "rubrique": "secteur",
    "rubrique_mots_cles": false,
    "tags": [],
    "groupes": [],
@@ -78677,11 +79654,11 @@
     "dm_div"
    ],
    "pertinence_v": "v4-62329d164bmodele",
-   "pertinence": "faible",
+   "pertinence": "moyenne",
    "essentiel": false,
    "a_verifier": false,
    "textes_cles": [],
-   "motif": "santé sans lien avec la cyber, les données ou la réglementation",
+   "motif": "",
    "langue": "el",
    "trad": {
     "en": {

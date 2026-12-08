@@ -1,6 +1,37 @@
 window.VEILLE_PRESSENTIS = {
- "mise_a_jour": "2026-12-07T19:28+00:00",
+ "mise_a_jour": "2026-12-08T11:08+00:00",
  "sujets": [
+  {
+   "id": "p8a23e6c455c",
+   "sorte": "pressenti",
+   "texte": "",
+   "nom": "",
+   "zone": "France",
+   "premier_signal": "2026-12-07",
+   "dernier_signal": "2026-12-07",
+   "articles": [
+    {
+     "id": "02b7e5de6446",
+     "titre": "Retour sur la journée sur l’évaluation et la sécurité de l’IA organisée par l’INESIA",
+     "langue": "fr",
+     "trad": {
+      "en": {
+       "titre": "Review of the AI assessment and safety day organised by the INESIA"
+      }
+     },
+     "lien": "https://cyber.gouv.fr/actualites/retour-sur-la-journee-evaluation-securite-ia-de-linesia/",
+     "source": "ANSSI (Agence Nationale de la Sécurité des SI)",
+     "zone": "France",
+     "date": "2026-12-07",
+     "detecte_le": "2026-12-08",
+     "version": "2026-12-08-1108",
+     "nature": "officielle"
+    }
+   ],
+   "nb_articles": 1,
+   "nb_sources": 1,
+   "statut": "pressenti"
+  },
   {
    "id": "p0d51fd82db0",
    "sorte": "pressenti",

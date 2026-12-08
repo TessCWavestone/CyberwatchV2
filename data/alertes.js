@@ -1,86 +1,6 @@
 window.VEILLE_ALERTES = {
- "mise_a_jour": "2026-12-07T19:28+00:00",
+ "mise_a_jour": "2026-12-08T11:08+00:00",
  "alertes": [
-  {
-   "id": "k85feb7d48ce",
-   "type": "proposition",
-   "texte": "",
-   "inconnu": false,
-   "zone": "Grèce",
-   "detecte_le": "2026-11-09",
-   "maj_le": "2026-11-09",
-   "date": "2026-11-09",
-   "fin": "2026-12-07",
-   "version": "2026-11-09-1000",
-   "version_maj": "2026-11-09-1000",
-   "articles": [
-    {
-     "id": "9e2d3c0dd564",
-     "titre": "Νομοθεσία 09.11.2026 Σε διαβούλευση το νομοσχέδιο για τη χρήση Τεχνητής Νοημοσύνης στην αγορά εργασίας Ενίσχυση της διαφάνειας στην αλγοριθμική διαχείριση της εργασίας και επιβολή ανθρώπινης εποπτείας στη λήψη σημαντικών αποφάσεων",
-     "langue": "el",
-     "trad": {
-      "en": {
-       "titre": "Legislation 09.11.2026 In consultation with the Law on the Use of Artificial Intelligence in the Labour Market Strengthening transparency in algorithmic labour management and imposing human supervision in making important decisions"
-      },
-      "fr": {
-       "titre": "Législation 09.11.2026 En consultation avec la loi sur l'utilisation de l'intelligence artificielle sur le marché du travail Renforcer la transparence dans la gestion algorithmique du travail et imposer une supervision humaine dans la prise de décisions importantes"
-      }
-     },
-     "lien": "https://www.lawspot.gr/nomika-nea/se-diabouleuse-to-nomoskhedio-gia-te-khrese-tekhnetes-noemosunes-sten-agora-ergasias/",
-     "source": "Lawspot — législation",
-     "zone": "Grèce",
-     "date": "2026-11-09",
-     "detecte_le": "2026-11-09",
-     "version": "2026-11-09-1000",
-     "statut": "consultation",
-     "nature": "presse",
-     "a_verifier": true
-    }
-   ],
-   "nb_articles": 1,
-   "a_verifier": true,
-   "active": true
-  },
-  {
-   "id": "k0ba12006753",
-   "type": "proposition",
-   "texte": "",
-   "inconnu": false,
-   "zone": "Danemark",
-   "detecte_le": "2026-11-09",
-   "maj_le": "2026-11-09",
-   "date": "2026-11-02",
-   "fin": "2026-12-07",
-   "version": "2026-11-09-1000",
-   "version_maj": "2026-11-09-1000",
-   "articles": [
-    {
-     "id": "237bd314f26c",
-     "titre": "Udkast til bekendtgørelse om udpegning af markedsovervågningsmyndigheder for visse af de forbudte former for AI-praksis og gennemsigtighedsforpligtelserne i henhold til AI-loven",
-     "langue": "da",
-     "trad": {
-      "en": {
-       "titre": "Draft notice on the designation of market surveillance authorities for certain prohibited forms of AI-praksis and transparency obligations under AI-loven"
-      },
-      "fr": {
-       "titre": "Projet de communication sur la désignation d'autorités de surveillance du marché pour certaines formes interdites de AI-praksis et obligations de transparence au titre de AI-loven"
-      }
-     },
-     "lien": "https://hoeringsportalen.dk/Hearing/Details/71733",
-     "source": "Høringsportalen — consultations (numérique, justice, santé)",
-     "zone": "Danemark",
-     "date": "2026-11-02",
-     "detecte_le": "2026-11-09",
-     "version": "2026-11-09-1000",
-     "statut": "consultation",
-     "nature": "officielle",
-     "a_verifier": true
-    }
-   ],
-   "nb_articles": 1,
-   "a_verifier": true,
-   "active": true
-  },
   {
    "id": "k45f4d752832",
    "type": "echeance",
@@ -139,6 +59,7 @@ window.VEILLE_ALERTES = {
     "b241a110efeb",
     "1a63adf99d50",
     "20e0311aca88",
+    "800f145116b0",
     "972c08c416af",
     "a51c198f8174",
     "4e0d3921f1c7",
@@ -198,7 +119,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 77,
+   "nb_lies": 78,
    "active": true
   },
   {
@@ -258,6 +179,7 @@ window.VEILLE_ALERTES = {
     "b241a110efeb",
     "1a63adf99d50",
     "20e0311aca88",
+    "800f145116b0",
     "972c08c416af",
     "a51c198f8174",
     "4e0d3921f1c7",
@@ -317,7 +239,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 77,
+   "nb_lies": 78,
    "active": true
   },
   {
@@ -546,6 +468,7 @@ window.VEILLE_ALERTES = {
     "b241a110efeb",
     "1a63adf99d50",
     "20e0311aca88",
+    "800f145116b0",
     "972c08c416af",
     "a51c198f8174",
     "4e0d3921f1c7",
@@ -605,7 +528,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 77,
+   "nb_lies": 78,
    "active": true
   },
   {
@@ -716,6 +639,7 @@ window.VEILLE_ALERTES = {
     "b241a110efeb",
     "1a63adf99d50",
     "20e0311aca88",
+    "800f145116b0",
     "972c08c416af",
     "a51c198f8174",
     "4e0d3921f1c7",
@@ -775,7 +699,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 77,
+   "nb_lies": 78,
    "active": true
   },
   {
@@ -816,6 +740,7 @@ window.VEILLE_ALERTES = {
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "9f03f5965a33",
     "1a999c320fb8",
     "8585b70f5d12",
     "0e6a26a076b7",
@@ -826,6 +751,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
@@ -888,7 +814,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 71,
+   "nb_lies": 73,
    "active": true
   },
   {
@@ -1026,11 +952,14 @@ window.VEILLE_ALERTES = {
    "nb_articles": 6,
    "a_verifier": false,
    "lies": [
+    "b4019edb6688",
+    "18f6393a6102",
     "6556642d7163",
     "6fce379b348d",
     "873b6dbd7ec4",
     "b423521157e9",
     "4bcd1a61dcf5",
+    "122f3d640a5f",
     "458cfaad4bd2",
     "1aa7a856da9b",
     "592a69308ff9",
@@ -1056,6 +985,7 @@ window.VEILLE_ALERTES = {
     "65f1af6bc747",
     "21490a6f9177",
     "3184862c2743",
+    "3d32c64b07d3",
     "6b06c10888d9",
     "6c7d7cbb6885",
     "403d3c77f9be",
@@ -1068,6 +998,7 @@ window.VEILLE_ALERTES = {
     "70686ef59960",
     "fce32e65c7fc",
     "430048f97cc6",
+    "b63b867910d9",
     "9a90e564b411",
     "44cbedf38fef",
     "f8a6c66ac981",
@@ -1100,14 +1031,9 @@ window.VEILLE_ALERTES = {
     "6c84ea1c687d",
     "62fe5804abe4",
     "f027c5aea361",
-    "68359659ea8b",
-    "6f8f34192614",
-    "11e044621e6f",
-    "313241488e16",
-    "ffd5f1345202",
-    "ad97fa526195"
+    "68359659ea8b"
    ],
-   "nb_lies": 127,
+   "nb_lies": 132,
    "active": false
   },
   {
@@ -1226,8 +1152,11 @@ window.VEILLE_ALERTES = {
     "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
+    "3dad06d65041",
+    "n2d6db16903c",
     "ncc540653e2c",
     "n91c73070142",
+    "n570dd65e55a",
     "bf2661f2861a",
     "n3610900ef0d",
     "nccbaa76e4b8",
@@ -1283,12 +1212,9 @@ window.VEILLE_ALERTES = {
     "n74b05a40c9a",
     "n9be1102cea8",
     "n960579842d3",
-    "n221e0f6e9e6",
-    "n7172eaa00e7",
-    "nea67054bb06",
-    "neabda431a4a"
+    "n221e0f6e9e6"
    ],
-   "nb_lies": 197,
+   "nb_lies": 200,
    "active": false
   },
   {
@@ -1415,11 +1341,14 @@ window.VEILLE_ALERTES = {
    "nb_articles": 6,
    "a_verifier": false,
    "lies": [
+    "b4019edb6688",
+    "18f6393a6102",
     "6556642d7163",
     "6fce379b348d",
     "873b6dbd7ec4",
     "b423521157e9",
     "4bcd1a61dcf5",
+    "122f3d640a5f",
     "458cfaad4bd2",
     "1aa7a856da9b",
     "592a69308ff9",
@@ -1446,6 +1375,7 @@ window.VEILLE_ALERTES = {
     "65f1af6bc747",
     "21490a6f9177",
     "3184862c2743",
+    "3d32c64b07d3",
     "6b06c10888d9",
     "6c7d7cbb6885",
     "403d3c77f9be",
@@ -1458,6 +1388,7 @@ window.VEILLE_ALERTES = {
     "70686ef59960",
     "fce32e65c7fc",
     "430048f97cc6",
+    "b63b867910d9",
     "9a90e564b411",
     "44cbedf38fef",
     "f8a6c66ac981",
@@ -1489,14 +1420,9 @@ window.VEILLE_ALERTES = {
     "5a78439e33f4",
     "12ca8d705453",
     "6c84ea1c687d",
-    "62fe5804abe4",
-    "68359659ea8b",
-    "11e044621e6f",
-    "313241488e16",
-    "ffd5f1345202",
-    "ad97fa526195"
+    "62fe5804abe4"
    ],
-   "nb_lies": 127,
+   "nb_lies": 132,
    "active": false
   },
   {
@@ -1647,6 +1573,7 @@ window.VEILLE_ALERTES = {
     "b241a110efeb",
     "1a63adf99d50",
     "20e0311aca88",
+    "800f145116b0",
     "972c08c416af",
     "a51c198f8174",
     "4e0d3921f1c7",
@@ -1704,7 +1631,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 75,
+   "nb_lies": 76,
    "active": false
   },
   {
@@ -1799,11 +1726,14 @@ window.VEILLE_ALERTES = {
    "nb_articles": 4,
    "a_verifier": false,
    "lies": [
+    "b4019edb6688",
+    "18f6393a6102",
     "6556642d7163",
     "6fce379b348d",
     "873b6dbd7ec4",
     "b423521157e9",
     "4bcd1a61dcf5",
+    "122f3d640a5f",
     "458cfaad4bd2",
     "1aa7a856da9b",
     "592a69308ff9",
@@ -1830,6 +1760,7 @@ window.VEILLE_ALERTES = {
     "65f1af6bc747",
     "21490a6f9177",
     "3184862c2743",
+    "3d32c64b07d3",
     "6b06c10888d9",
     "6c7d7cbb6885",
     "403d3c77f9be",
@@ -1842,6 +1773,7 @@ window.VEILLE_ALERTES = {
     "70686ef59960",
     "fce32e65c7fc",
     "430048f97cc6",
+    "b63b867910d9",
     "9a90e564b411",
     "44cbedf38fef",
     "f8a6c66ac981",
@@ -1873,14 +1805,9 @@ window.VEILLE_ALERTES = {
     "5a78439e33f4",
     "12ca8d705453",
     "6c84ea1c687d",
-    "62fe5804abe4",
-    "f027c5aea361",
-    "68359659ea8b",
-    "6f8f34192614",
-    "11e044621e6f",
-    "313241488e16"
+    "62fe5804abe4"
    ],
-   "nb_lies": 129,
+   "nb_lies": 134,
    "active": false
   },
   {
@@ -2082,8 +2009,11 @@ window.VEILLE_ALERTES = {
     "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
+    "3dad06d65041",
+    "n2d6db16903c",
     "ncc540653e2c",
     "n91c73070142",
+    "n570dd65e55a",
     "bf2661f2861a",
     "n3610900ef0d",
     "nccbaa76e4b8",
@@ -2137,12 +2067,9 @@ window.VEILLE_ALERTES = {
     "n74b05a40c9a",
     "n9be1102cea8",
     "n960579842d3",
-    "n221e0f6e9e6",
-    "n7172eaa00e7",
-    "nea67054bb06",
-    "neabda431a4a"
+    "n221e0f6e9e6"
    ],
-   "nb_lies": 197,
+   "nb_lies": 200,
    "active": false
   },
   {
@@ -2234,6 +2161,7 @@ window.VEILLE_ALERTES = {
    "nb_articles": 4,
    "a_verifier": false,
    "lies": [
+    "9f03f5965a33",
     "73e81466154b",
     "1a999c320fb8",
     "8585b70f5d12",
@@ -2245,6 +2173,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
@@ -2303,7 +2232,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 68,
+   "nb_lies": 70,
    "active": false
   },
   {
@@ -2455,6 +2384,7 @@ window.VEILLE_ALERTES = {
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "9f03f5965a33",
     "73e81466154b",
     "1a999c320fb8",
     "8585b70f5d12",
@@ -2466,6 +2396,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
@@ -2527,7 +2458,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 71,
+   "nb_lies": 73,
    "active": false
   },
   {
@@ -2568,6 +2499,7 @@ window.VEILLE_ALERTES = {
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "9f03f5965a33",
     "73e81466154b",
     "1a999c320fb8",
     "8585b70f5d12",
@@ -2579,6 +2511,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
@@ -2640,7 +2573,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 71,
+   "nb_lies": 73,
    "active": false
   },
   {
@@ -2679,6 +2612,7 @@ window.VEILLE_ALERTES = {
    "nb_articles": 1,
    "a_verifier": true,
    "lies": [
+    "9f03f5965a33",
     "73e81466154b",
     "1a999c320fb8",
     "8585b70f5d12",
@@ -2690,6 +2624,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
@@ -2751,7 +2686,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 71,
+   "nb_lies": 73,
    "active": false
   },
   {
@@ -2814,6 +2749,7 @@ window.VEILLE_ALERTES = {
    "nb_articles": 2,
    "a_verifier": false,
    "lies": [
+    "9f03f5965a33",
     "73e81466154b",
     "1a999c320fb8",
     "8585b70f5d12",
@@ -2825,6 +2761,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
@@ -2885,7 +2822,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 70,
+   "nb_lies": 72,
    "active": false
   },
   {
@@ -3000,6 +2937,7 @@ window.VEILLE_ALERTES = {
     "b241a110efeb",
     "1a63adf99d50",
     "20e0311aca88",
+    "800f145116b0",
     "972c08c416af",
     "a51c198f8174",
     "4e0d3921f1c7",
@@ -3057,7 +2995,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 76,
+   "nb_lies": 77,
    "active": false
   },
   {
@@ -3154,6 +3092,7 @@ window.VEILLE_ALERTES = {
     "b241a110efeb",
     "1a63adf99d50",
     "20e0311aca88",
+    "800f145116b0",
     "972c08c416af",
     "a51c198f8174",
     "4e0d3921f1c7",
@@ -3213,7 +3152,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 77,
+   "nb_lies": 78,
    "active": false
   },
   {
@@ -3291,8 +3230,11 @@ window.VEILLE_ALERTES = {
     "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
+    "3dad06d65041",
+    "n2d6db16903c",
     "ncc540653e2c",
     "n91c73070142",
+    "n570dd65e55a",
     "bf2661f2861a",
     "n3610900ef0d",
     "nccbaa76e4b8",
@@ -3346,12 +3288,9 @@ window.VEILLE_ALERTES = {
     "n7a21f04709d",
     "n74b05a40c9a",
     "n9be1102cea8",
-    "n960579842d3",
-    "n221e0f6e9e6",
-    "n7172eaa00e7",
-    "nea67054bb06"
+    "n960579842d3"
    ],
-   "nb_lies": 200,
+   "nb_lies": 203,
    "active": false
   },
   {
@@ -3394,6 +3333,7 @@ window.VEILLE_ALERTES = {
     "en": "Austria: NISG 2026 applies from 1 October 2026 – registration by 31 December 2026. The WKO notes that NISG 2026 (NIS2 transposition, published in the BGBl on 23 December…"
    },
    "lies": [
+    "9f03f5965a33",
     "73e81466154b",
     "1a999c320fb8",
     "8585b70f5d12",
@@ -3405,6 +3345,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
@@ -3467,7 +3408,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 72,
+   "nb_lies": 74,
    "active": false
   },
   {
@@ -3510,6 +3451,7 @@ window.VEILLE_ALERTES = {
     "en": "…the Federal Cybersecurity Office by 31 December 2026 and submit a self-declaration by 30 September 2027; registration arrangements and some requirements are still to be set by regulation.…"
    },
    "lies": [
+    "9f03f5965a33",
     "73e81466154b",
     "1a999c320fb8",
     "8585b70f5d12",
@@ -3521,6 +3463,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
@@ -3583,7 +3526,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 72,
+   "nb_lies": 74,
    "active": false
   },
   {
@@ -3626,6 +3569,7 @@ window.VEILLE_ALERTES = {
     "en": "…prior suspicion, and the sanctioning procedure). The clarifications come ahead of the 31 October 2026 deadline for adopting baseline security measures (determination 379907/2025), which ends…"
    },
    "lies": [
+    "9f03f5965a33",
     "73e81466154b",
     "1a999c320fb8",
     "8585b70f5d12",
@@ -3637,6 +3581,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
@@ -3699,7 +3644,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 72,
+   "nb_lies": 74,
    "active": false
   },
   {
@@ -3762,8 +3707,11 @@ window.VEILLE_ALERTES = {
     "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
+    "3dad06d65041",
+    "n2d6db16903c",
     "ncc540653e2c",
     "n91c73070142",
+    "n570dd65e55a",
     "bf2661f2861a",
     "n3610900ef0d",
     "nccbaa76e4b8",
@@ -3817,12 +3765,9 @@ window.VEILLE_ALERTES = {
     "df8cb77f3b3e",
     "n7a21f04709d",
     "n74b05a40c9a",
-    "n9be1102cea8",
-    "n960579842d3",
-    "n221e0f6e9e6",
-    "n7172eaa00e7"
+    "n9be1102cea8"
    ],
-   "nb_lies": 201,
+   "nb_lies": 204,
    "active": false
   },
   {
@@ -3925,6 +3870,7 @@ window.VEILLE_ALERTES = {
     "b241a110efeb",
     "1a63adf99d50",
     "20e0311aca88",
+    "800f145116b0",
     "972c08c416af",
     "a51c198f8174",
     "4e0d3921f1c7",
@@ -3984,7 +3930,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 78,
+   "nb_lies": 79,
    "active": false
   },
   {
@@ -4047,6 +3993,7 @@ window.VEILLE_ALERTES = {
     "b241a110efeb",
     "1a63adf99d50",
     "20e0311aca88",
+    "800f145116b0",
     "972c08c416af",
     "a51c198f8174",
     "4e0d3921f1c7",
@@ -4106,7 +4053,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 78,
+   "nb_lies": 79,
    "active": false
   },
   {
@@ -4187,6 +4134,7 @@ window.VEILLE_ALERTES = {
     "b241a110efeb",
     "1a63adf99d50",
     "20e0311aca88",
+    "800f145116b0",
     "972c08c416af",
     "a51c198f8174",
     "4e0d3921f1c7",
@@ -4246,7 +4194,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 78,
+   "nb_lies": 79,
    "active": false
   },
   {
@@ -4350,8 +4298,11 @@ window.VEILLE_ALERTES = {
     "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
+    "3dad06d65041",
+    "n2d6db16903c",
     "ncc540653e2c",
     "n91c73070142",
+    "n570dd65e55a",
     "bf2661f2861a",
     "n3610900ef0d",
     "nccbaa76e4b8",
@@ -4405,12 +4356,9 @@ window.VEILLE_ALERTES = {
     "df8cb77f3b3e",
     "n7a21f04709d",
     "n74b05a40c9a",
-    "n9be1102cea8",
-    "n960579842d3",
-    "n221e0f6e9e6",
-    "n7172eaa00e7"
+    "n9be1102cea8"
    ],
-   "nb_lies": 201,
+   "nb_lies": 204,
    "active": false
   },
   {
@@ -4474,8 +4422,11 @@ window.VEILLE_ALERTES = {
     "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
+    "3dad06d65041",
+    "n2d6db16903c",
     "ncc540653e2c",
     "n91c73070142",
+    "n570dd65e55a",
     "bf2661f2861a",
     "n3610900ef0d",
     "nccbaa76e4b8",
@@ -4529,12 +4480,9 @@ window.VEILLE_ALERTES = {
     "df8cb77f3b3e",
     "n7a21f04709d",
     "n74b05a40c9a",
-    "n9be1102cea8",
-    "n960579842d3",
-    "n221e0f6e9e6",
-    "n7172eaa00e7"
+    "n9be1102cea8"
    ],
-   "nb_lies": 201,
+   "nb_lies": 204,
    "active": false
   },
   {
@@ -4598,8 +4546,11 @@ window.VEILLE_ALERTES = {
     "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
+    "3dad06d65041",
+    "n2d6db16903c",
     "ncc540653e2c",
     "n91c73070142",
+    "n570dd65e55a",
     "bf2661f2861a",
     "n3610900ef0d",
     "nccbaa76e4b8",
@@ -4653,12 +4604,9 @@ window.VEILLE_ALERTES = {
     "df8cb77f3b3e",
     "n7a21f04709d",
     "n74b05a40c9a",
-    "n9be1102cea8",
-    "n960579842d3",
-    "n221e0f6e9e6",
-    "n7172eaa00e7"
+    "n9be1102cea8"
    ],
-   "nb_lies": 201,
+   "nb_lies": 204,
    "active": false
   },
   {
@@ -4722,8 +4670,11 @@ window.VEILLE_ALERTES = {
     "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
+    "3dad06d65041",
+    "n2d6db16903c",
     "ncc540653e2c",
     "n91c73070142",
+    "n570dd65e55a",
     "bf2661f2861a",
     "n3610900ef0d",
     "nccbaa76e4b8",
@@ -4777,12 +4728,9 @@ window.VEILLE_ALERTES = {
     "df8cb77f3b3e",
     "n7a21f04709d",
     "n74b05a40c9a",
-    "n9be1102cea8",
-    "n960579842d3",
-    "n221e0f6e9e6",
-    "n7172eaa00e7"
+    "n9be1102cea8"
    ],
-   "nb_lies": 201,
+   "nb_lies": 204,
    "active": false
   },
   {
@@ -5001,6 +4949,7 @@ window.VEILLE_ALERTES = {
     "en": "…sets a phased timeline for entities registered in 2026 (baseline security measures by 31 July 2027, CSIRT contact by end-2026); 127437/2026 requires NIS entities to report their 'relevant…"
    },
    "lies": [
+    "9f03f5965a33",
     "73e81466154b",
     "1a999c320fb8",
     "8585b70f5d12",
@@ -5012,6 +4961,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
@@ -5074,7 +5024,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 72,
+   "nb_lies": 74,
    "active": false
   },
   {
@@ -5116,6 +5066,7 @@ window.VEILLE_ALERTES = {
     "en": "…Ministry of Digital Affairs register by 3 October 2026, implement security measures by 3 April 2027, and essential entities must complete a first audit by 3 April 2028; administrative…"
    },
    "lies": [
+    "9f03f5965a33",
     "73e81466154b",
     "1a999c320fb8",
     "8585b70f5d12",
@@ -5127,6 +5078,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
@@ -5189,7 +5141,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 72,
+   "nb_lies": 74,
    "active": false
   },
   {
@@ -5231,6 +5183,7 @@ window.VEILLE_ALERTES = {
     "en": "…security measures by 3 April 2027, and essential entities must complete a first audit by 3 April 2028; administrative fines can only be imposed after that date. The law establishes…"
    },
    "lies": [
+    "9f03f5965a33",
     "73e81466154b",
     "1a999c320fb8",
     "8585b70f5d12",
@@ -5242,6 +5195,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
@@ -5304,7 +5258,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 72,
+   "nb_lies": 74,
    "active": false
   },
   {
@@ -5422,6 +5376,7 @@ window.VEILLE_ALERTES = {
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "9f03f5965a33",
     "73e81466154b",
     "1a999c320fb8",
     "8585b70f5d12",
@@ -5433,6 +5388,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
@@ -5494,7 +5450,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 71,
+   "nb_lies": 73,
    "active": false
   },
   {
@@ -5644,8 +5600,11 @@ window.VEILLE_ALERTES = {
     "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
+    "3dad06d65041",
+    "n2d6db16903c",
     "ncc540653e2c",
     "n91c73070142",
+    "n570dd65e55a",
     "bf2661f2861a",
     "n3610900ef0d",
     "nccbaa76e4b8",
@@ -5699,12 +5658,9 @@ window.VEILLE_ALERTES = {
     "df8cb77f3b3e",
     "n7a21f04709d",
     "n74b05a40c9a",
-    "n9be1102cea8",
-    "n960579842d3",
-    "n221e0f6e9e6",
-    "n7172eaa00e7"
+    "n9be1102cea8"
    ],
-   "nb_lies": 195,
+   "nb_lies": 198,
    "active": false
   },
   {
@@ -5743,6 +5699,7 @@ window.VEILLE_ALERTES = {
    "a_verifier": true,
    "echeance": "2027-04-18",
    "lies": [
+    "9f03f5965a33",
     "73e81466154b",
     "1a999c320fb8",
     "8585b70f5d12",
@@ -5754,6 +5711,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "8e5e366e1dff",
@@ -5815,7 +5773,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 71,
+   "nb_lies": 73,
    "active": false
   },
   {
@@ -5874,8 +5832,11 @@ window.VEILLE_ALERTES = {
     "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
+    "3dad06d65041",
+    "n2d6db16903c",
     "ncc540653e2c",
     "n91c73070142",
+    "n570dd65e55a",
     "bf2661f2861a",
     "n3610900ef0d",
     "nccbaa76e4b8",
@@ -5929,12 +5890,9 @@ window.VEILLE_ALERTES = {
     "n7a21f04709d",
     "n74b05a40c9a",
     "n9be1102cea8",
-    "n960579842d3",
-    "n221e0f6e9e6",
-    "n7172eaa00e7",
-    "nea67054bb06"
+    "n960579842d3"
    ],
-   "nb_lies": 200,
+   "nb_lies": 203,
    "active": false
   },
   {
@@ -6109,8 +6067,11 @@ window.VEILLE_ALERTES = {
     "6fd3a124c698",
     "n99a2f861a5d",
     "nac4292b8f62",
+    "3dad06d65041",
+    "n2d6db16903c",
     "ncc540653e2c",
     "n91c73070142",
+    "n570dd65e55a",
     "bf2661f2861a",
     "n3610900ef0d",
     "nccbaa76e4b8",
@@ -6164,12 +6125,9 @@ window.VEILLE_ALERTES = {
     "n7a21f04709d",
     "n74b05a40c9a",
     "n9be1102cea8",
-    "n960579842d3",
-    "n221e0f6e9e6",
-    "n7172eaa00e7",
-    "nea67054bb06"
+    "n960579842d3"
    ],
-   "nb_lies": 200,
+   "nb_lies": 203,
    "active": false
   },
   {
@@ -6449,6 +6407,7 @@ window.VEILLE_ALERTES = {
     "b241a110efeb",
     "1a63adf99d50",
     "20e0311aca88",
+    "800f145116b0",
     "a51c198f8174",
     "4e0d3921f1c7",
     "4a12feee644a",
@@ -6506,7 +6465,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 74,
+   "nb_lies": 75,
    "active": false
   },
   {
@@ -6634,6 +6593,7 @@ window.VEILLE_ALERTES = {
    "nb_articles": 1,
    "a_verifier": false,
    "lies": [
+    "9f03f5965a33",
     "73e81466154b",
     "1a999c320fb8",
     "8585b70f5d12",
@@ -6645,6 +6605,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "3901c91188d7",
@@ -6706,7 +6667,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 71,
+   "nb_lies": 73,
    "active": false
   },
   {
@@ -6792,6 +6753,7 @@ window.VEILLE_ALERTES = {
     "en": "...and technical President UKE extends the deadline until 30 November 2026 to submit candidates to the National Council for..."
    },
    "lies": [
+    "9f03f5965a33",
     "73e81466154b",
     "1a999c320fb8",
     "8585b70f5d12",
@@ -6803,6 +6765,7 @@ window.VEILLE_ALERTES = {
     "f512dce5627f",
     "5e4995151120",
     "9166e287d713",
+    "3d32c64b07d3",
     "ee17cf2f3fcd",
     "f25f99dd226e",
     "3901c91188d7",
@@ -6864,7 +6827,7 @@ window.VEILLE_ALERTES = {
     "74ace7ed70ab",
     "8a675041e196"
    ],
-   "nb_lies": 71,
+   "nb_lies": 73,
    "active": false
   },
   {
@@ -6909,6 +6872,213 @@ window.VEILLE_ALERTES = {
     "0473e89d481e"
    ],
    "nb_lies": 5,
+   "active": false
+  },
+  {
+   "id": "ka41a7af9140",
+   "type": "echeance",
+   "texte": "CRA",
+   "inconnu": false,
+   "zone": "Espagne",
+   "detecte_le": "2026-10-26",
+   "maj_le": "2026-10-26",
+   "date": "2026-10-23",
+   "fin": "2026-11-23",
+   "version": "2026-10-26-1112",
+   "version_maj": "2026-10-26-1112",
+   "articles": [
+    {
+     "id": "3dad06d65041",
+     "titre": "Ciberseguridad desde fábrica: qué exige Europa a los sistemas de seguridad",
+     "langue": "es",
+     "trad": {
+      "en": {
+       "titre": "Cybersecurity from factory: what Europe requires of safety systems"
+      },
+      "fr": {
+       "titre": "Cybersécurité de l'usine : ce que l'Europe exige des systèmes de sécurité"
+      }
+     },
+     "lien": "https://www.redseguridad.com/especialidades-tic/normativa-y-certificacion/ciberseguridad-desde-fabrica-que-exige-europa-a-los-sistemas-de-seguridad_20261023.html",
+     "source": "Red Seguridad (revue cyber espagnole)",
+     "zone": "Espagne",
+     "date": "2026-10-23",
+     "detecte_le": "2026-10-26",
+     "version": "2026-10-26-1112",
+     "nature": "presse",
+     "a_verifier": true
+    }
+   ],
+   "nb_articles": 1,
+   "a_verifier": true,
+   "echeance": "2027-12-11",
+   "extrait": {
+    "es": "…así que la aplicación general no llega hasta el 11 de diciembre de 2027 . Pero hay dos plazos anteriores: junio de 2026…",
+    "en": "... so the general application doesn't come until 11 December 2027. But there are two earlier deadlines: June 2026..."
+   },
+   "lies": [
+    "838b1fb127c6",
+    "11369dd99e46",
+    "3a7f33f38ef4",
+    "d9f940457de6",
+    "08454282b33e",
+    "30e0cd457c70",
+    "742960bf7f83",
+    "3fabc61fb704",
+    "n9c1bd10be59",
+    "nddc78c0edaf",
+    "n75b8d26db85",
+    "nf6241740052",
+    "nf8b50bcda54",
+    "n45f392ee373",
+    "nb1609366e05",
+    "nd503eae114c",
+    "nd7880a166ce",
+    "n5db72f6a667",
+    "6fd3a124c698",
+    "n99a2f861a5d",
+    "nac4292b8f62",
+    "n2d6db16903c",
+    "ncc540653e2c",
+    "n91c73070142",
+    "n570dd65e55a",
+    "bf2661f2861a",
+    "n3610900ef0d",
+    "nccbaa76e4b8",
+    "76d182555694",
+    "87c49a51d1fb",
+    "nfbcd07cd1e8",
+    "n871d50d5c2c",
+    "nf0c95a92ecc",
+    "ncd62bac5db9",
+    "n419d1da8147",
+    "nb758cc7fe2d",
+    "nc7fe3d40940",
+    "n1340dcd4f1e",
+    "n65cd070da06",
+    "n91e9b45d92d",
+    "n632d8003592",
+    "nd0e10e495d4",
+    "nff72156c141",
+    "n9896dcb03b1",
+    "n05ae4d48ba0",
+    "nf9bb9f506dd",
+    "nc1d632dc073",
+    "nbb2e4c59af8",
+    "n117319b2335",
+    "n9c72e1f985c",
+    "n40c1624fa4e",
+    "ne641ef1e9df",
+    "n1b90e60f3b9",
+    "na9a0c4116ff",
+    "n6c994506fe3",
+    "nc5451513a3e",
+    "e786e437b828",
+    "18cacb70284c",
+    "ne74c791a486",
+    "n9070b6c6fcf",
+    "nb22f3914f6d",
+    "281ba3fd745a",
+    "n809fbc840f5",
+    "nfb2f35dc4cf",
+    "n8ddbd243fd2",
+    "92ef850b974d",
+    "n5849c577435",
+    "n59c3b20ee4c",
+    "nbb1aba15c24",
+    "n33751b180d2",
+    "n1d5e30a42d9",
+    "nf0417419a04",
+    "n5544db3d087",
+    "n5888405deb7",
+    "na88fd82ddc2",
+    "df8cb77f3b3e",
+    "n7a21f04709d",
+    "n74b05a40c9a",
+    "n9be1102cea8",
+    "n960579842d3"
+   ],
+   "nb_lies": 203,
+   "active": false
+  },
+  {
+   "id": "k85feb7d48ce",
+   "type": "proposition",
+   "texte": "",
+   "inconnu": false,
+   "zone": "Grèce",
+   "detecte_le": "2026-11-09",
+   "maj_le": "2026-11-09",
+   "date": "2026-11-09",
+   "fin": "2026-12-07",
+   "version": "2026-11-09-1000",
+   "version_maj": "2026-11-09-1000",
+   "articles": [
+    {
+     "id": "9e2d3c0dd564",
+     "titre": "Νομοθεσία 09.11.2026 Σε διαβούλευση το νομοσχέδιο για τη χρήση Τεχνητής Νοημοσύνης στην αγορά εργασίας Ενίσχυση της διαφάνειας στην αλγοριθμική διαχείριση της εργασίας και επιβολή ανθρώπινης εποπτείας στη λήψη σημαντικών αποφάσεων",
+     "langue": "el",
+     "trad": {
+      "en": {
+       "titre": "Legislation 09.11.2026 In consultation with the Law on the Use of Artificial Intelligence in the Labour Market Strengthening transparency in algorithmic labour management and imposing human supervision in making important decisions"
+      },
+      "fr": {
+       "titre": "Législation 09.11.2026 En consultation avec la loi sur l'utilisation de l'intelligence artificielle sur le marché du travail Renforcer la transparence dans la gestion algorithmique du travail et imposer une supervision humaine dans la prise de décisions importantes"
+      }
+     },
+     "lien": "https://www.lawspot.gr/nomika-nea/se-diabouleuse-to-nomoskhedio-gia-te-khrese-tekhnetes-noemosunes-sten-agora-ergasias/",
+     "source": "Lawspot — législation",
+     "zone": "Grèce",
+     "date": "2026-11-09",
+     "detecte_le": "2026-11-09",
+     "version": "2026-11-09-1000",
+     "statut": "consultation",
+     "nature": "presse",
+     "a_verifier": true
+    }
+   ],
+   "nb_articles": 1,
+   "a_verifier": true,
+   "active": false
+  },
+  {
+   "id": "k0ba12006753",
+   "type": "proposition",
+   "texte": "",
+   "inconnu": false,
+   "zone": "Danemark",
+   "detecte_le": "2026-11-09",
+   "maj_le": "2026-11-09",
+   "date": "2026-11-02",
+   "fin": "2026-12-07",
+   "version": "2026-11-09-1000",
+   "version_maj": "2026-11-09-1000",
+   "articles": [
+    {
+     "id": "237bd314f26c",
+     "titre": "Udkast til bekendtgørelse om udpegning af markedsovervågningsmyndigheder for visse af de forbudte former for AI-praksis og gennemsigtighedsforpligtelserne i henhold til AI-loven",
+     "langue": "da",
+     "trad": {
+      "en": {
+       "titre": "Draft notice on the designation of market surveillance authorities for certain prohibited forms of AI-praksis and transparency obligations under AI-loven"
+      },
+      "fr": {
+       "titre": "Projet de communication sur la désignation d'autorités de surveillance du marché pour certaines formes interdites de AI-praksis et obligations de transparence au titre de AI-loven"
+      }
+     },
+     "lien": "https://hoeringsportalen.dk/Hearing/Details/71733",
+     "source": "Høringsportalen — consultations (numérique, justice, santé)",
+     "zone": "Danemark",
+     "date": "2026-11-02",
+     "detecte_le": "2026-11-09",
+     "version": "2026-11-09-1000",
+     "statut": "consultation",
+     "nature": "officielle",
+     "a_verifier": true
+    }
+   ],
+   "nb_articles": 1,
+   "a_verifier": true,
    "active": false
   },
   {
@@ -6970,6 +7140,7 @@ window.VEILLE_ALERTES = {
     "b241a110efeb",
     "1a63adf99d50",
     "20e0311aca88",
+    "800f145116b0",
     "972c08c416af",
     "a51c198f8174",
     "4a12feee644a",
@@ -7028,7 +7199,7 @@ window.VEILLE_ALERTES = {
     "93541a6b0c64",
     "8ec25e1d0626"
    ],
-   "nb_lies": 77,
+   "nb_lies": 78,
    "active": false
   },
   {

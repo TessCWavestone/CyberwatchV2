@@ -7301,6 +7301,34 @@ window.VEILLE_VERSIONS = {
    "sources_lues": 274,
    "sources_actives": 298,
    "declenchement": "schedule"
+  },
+  {
+   "id": "2026-12-08-1108",
+   "date": "2026-12-08T11:08+00:00",
+   "nb_total": 2073,
+   "nb_nouveaux": 14,
+   "nouveaux": [
+    "ef859c4cad30",
+    "b4019edb6688",
+    "02b7e5de6446",
+    "18f6393a6102",
+    "6a2d9ffbe50f",
+    "1077e3b1f262",
+    "ae27f0e96b82",
+    "9586490047eb",
+    "6e06d597c21e",
+    "9f03f5965a33",
+    "611dde94932c",
+    "3c96580f25a4",
+    "n2d6db16903c",
+    "n570dd65e55a"
+   ],
+   "rattrapage": "",
+   "nb_essentiel": 403,
+   "nb_ecartes": 379,
+   "sources_lues": 279,
+   "sources_actives": 298,
+   "declenchement": "workflow_dispatch"
   }
  ]
 };

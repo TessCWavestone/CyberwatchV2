@@ -13,6 +13,7 @@ on:
       - style.css
       - script.js
       - slides.js
+      - slides_exec.js
       - vendor/**
       - assets/**
       - collecte/preparer_site.sh

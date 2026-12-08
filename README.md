@@ -7,6 +7,42 @@ entre **L'essentiel**, **très pertinent**, **pertinent**, **à surveiller** et
 et en anglais, produit le PDF de la veille, puis met le site à jour. Pas de clé
 API, pas d'abonnement, pas d'IA générative, rien à payer.
 
+## Version 12 (03/12/2026) — briefing exécutif (PowerPoint, charte Wavestone)
+
+Troisième support de slides, à côté de « Synthétique » et « Complet » : **Briefing exécutif**, en anglais,
+pour le RSSI et le Head of Compliance. Toujours gratuit : généré dans le navigateur avec PptxGenJS, sans IA
+ni serveur, au clic, pour la période et les pays choisis (même mot de passe que les autres supports).
+
+- **Environ 18 slides** : couverture ; agenda illustré (4 parties : focus, vue régionale, signaux plus larges, ce que vous avez peut-être manqué) ; 0. périmètre et sélection (publications lues → pertinentes → points clés →
+  avec date à venir) ; 1. résumé exécutif (4 sujets prioritaires : pourquoi c'est important, date clé,
+  amende, priorité) ; intercalaire ; 2. focus « pourquoi l'entreprise est concernée » (chaîne d'applicabilité,
+  carte « Applicability ») ; 3. focus calendrier, risques, sanctions ou position réglementaire, décision ;
+  intercalaire ; 4 à 7. EMEA, Amérique du Nord, APAC, LATAM (carte **modifiable**, une forme par pays, et
+  jusqu'à 4 sujets) ; intercalaire « Wider signals » ; 8. actualités plus larges et signaux à suivre ; intercalaire
+  « What you may have missed » et 1 à 2 slides : jusqu'à 10 sujets des 4 mois précédant la période, encore en cours
+  ou en vigueur (date de détection, texte et pays, « why it matters », date clé, statut) ; page de fin.
+  Sources : les points clés de ces 4 mois, complétés si besoin par les articles très pertinents sur un texte suivi
+  (utile pour les mois antérieurs aux points clés) ; un seul sujet par texte et par pays.
+- **Règles fixes, rien d'inventé** (`slides_exec.js`, en tête de fichier) : les sujets sont les points clés
+  de la période ; priorité = score (texte suivi, référentiel, type de point clé, source officielle, échéance
+  sous 90 jours, amende, « à vérifier ») ; « pourquoi c'est important » et amende maximale viennent du
+  référentiel des textes applicables ; l'applicabilité n'est jamais affirmée (« Potentially applicable » si
+  le référentiel juge le texte très pertinent, sinon « To be confirmed ») ; une région sans point clé reste
+  volontairement vide ; au plus 2 sujets sur un même texte par vue.
+- **Charte** : couleurs du design system Wavestone uniquement, formes carrées, tuiles-icônes, intercalaires
+  avec photo en cercle (photos, icônes et pictogramme repris du design system Wavestone ; photos Unsplash), images dans
+  `assets/slides/images_exec.js` (chargé seulement pour ce support).
+- Textes coupés à la taille de leur cadre (pas d'ajustement automatique PowerPoint, qui ne s'applique qu'après une modification) : aucun texte ne déborde ni ne se superpose à l'ouverture.
+- Support destiné au client : aucune mention interne (« To verify », « contenu IA », source non officielle) ; ces points
+  baissent seulement la priorité du sujet.
+- **Score visible (usage interne)** : une slide masquée « Priority scoring » après le résumé exécutif (sujet, score,
+  points obtenus, priorité, sujet retenu en focus). Une slide masquée n'apparaît pas en mode présentation : à supprimer avant
+  d'envoyer le fichier au client si besoin.
+- Titres limités à une ligne (58 caractères) : ils ne passent jamais sous les blocs.
+- Fichiers : `slides_exec.js` et `assets/slides/images_exec.js` (nouveaux) ; `script.js` (option dans la
+  fenêtre « Support de slides ») ; `collecte/preparer_site.sh` et `.github/workflows/site-statique.yml`
+  (copie de `slides_exec.js` dans le site publié).
+
 ## Version 5.2 (07/10/2026) — capter les textes que l'on ne connaît pas encore
 
 - **Sans dépendre des mots** : un texte officiel avec un signal réglementaire (proposition, projet, adoption,

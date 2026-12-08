@@ -15,6 +15,7 @@ mkdir -p "$cible/data"
 cp index.html style.css script.js "$cible/"
 # bouton « Support de slides » (générateur, bibliothèque PptxGenJS, images du modèle)
 cp slides.js "$cible/" 2>/dev/null || true
+cp slides_exec.js "$cible/" 2>/dev/null || true   # v12 : briefing exécutif (même principe, charte Wavestone)
 cp -r vendor assets "$cible/" 2>/dev/null || true
 cp data/*.js "$cible/data/"
 cp data/*.pdf "$cible/data/" 2>/dev/null || true

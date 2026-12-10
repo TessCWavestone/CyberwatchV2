@@ -1354,6 +1354,15 @@
     return d.join('');
   }
 
+  // polygone d'outre-mer d'un pays européen : centre hors du cadre Europe élargi (Açores, Canaries et Svalbard restent rattachés)
+  function outreMer(poly) {
+    var n = 0, lo = 0, la = 0;
+    (poly[0] || []).forEach(function (pt) { lo += pt[0]; la += pt[1]; n++; });
+    if (!n) return false;
+    lo /= n; la /= n;
+    return lo < -32 || lo > 45 || la < 27;
+  }
+
   var RAMPE = ['#e4ecf3', '#c4d7ea', '#95b7d8', '#5f8fc0', '#336aa0', '#1a4670'];
   var SEUILS = [0, 1, 3, 6, 11, 21];
   function classe(n) { var i = 0; while (i + 1 < SEUILS.length && n >= SEUILS[i + 1]) i++; return i; }
@@ -1408,6 +1417,16 @@
       PAYS.forEach(function (p) {
         if (p.id === 10) return;  // Antarctique
         var z = ZONE_PAR_ISO[p.id];
+        // 10/12/2026 : pour un pays européen, l'outre-mer (Guyane, Antilles, La Réunion, Mayotte, Caraïbes néerlandaises…)
+        // fait partie du même pays dans le fond de carte ; il est dessiné en gris neutre, non cliquable, pour que la
+        // France n'apparaisse pas en Amérique latine. Seule la métropole porte les articles du pays.
+        if (z && ZONES[z].x !== undefined) {
+          var om = p.polys.filter(outreMer);
+          if (om.length) {
+            svg.appendChild(svgEl('path', { d: cheminPays({ polys: om }, proj, vue !== 'europe', ech, x0, y0), 'class': 'pays pays-autre' }));
+            p = { id: p.id, polys: p.polys.filter(function (poly) { return !outreMer(poly); }) };
+          }
+        }
         var path = svgEl('path', { d: cheminPays(p, proj, vue !== 'europe', ech, x0, y0), 'class': 'pays ' + (z ? 'pays-suivi' : 'pays-autre') });
         if (z) {
           path.setAttribute('tabindex', '0'); path.setAttribute('role', 'button'); path.setAttribute('aria-label', nomZone(z));
